@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12365a"><meta name="description" content="Quiz pédagogique Histoire-Géographie Terminale, Lycée de Niakhène.">
+<style>*{box-sizing:border-box} :root{--navy:#12365a;--blue:#1e6091;--gold:#e2ad52;--ink:#1d2938;--muted:#667587;--line:#e2e8ef;--paper:#f4f7fb}body{margin:0;background:var(--paper);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}.top{height:auto;min-height:76px;background:var(--navy);color:white;padding:14px max(20px,calc((100vw - 1080px)/2));display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:12px}.brand strong{display:block;font-size:15px}.brand small{display:block;color:#c7d5e3;margin-top:3px}.crest{width:42px;height:42px;border:1px solid #8da8c2;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#f4c46d}main{max-width:1040px;margin:28px auto;padding:0 18px;min-height:75vh}.view{display:none}.view.active{display:block}.hero{background:linear-gradient(120deg,#12365a,#1e6091);border-radius:24px;color:white;padding:clamp(28px,6vw,64px);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff30;border-radius:50%;right:-100px;top:-100px;box-shadow:0 0 0 35px #ffffff0a,0 0 0 75px #ffffff0a}.eyebrow{color:#b27a22;text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:800}.hero .eyebrow{color:#f3c875}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:18px 0}.hero h1 em{font-style:normal;color:#f3c875}.hero p{max-width:530px;color:#d9e5ef;line-height:1.6}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}button{font:inherit;cursor:pointer;border:0;border-radius:11px;padding:12px 17px;font-weight:700}.primary{background:var(--navy);color:white}.hero .primary{background:#f0bd63;color:#172c40}.outline{background:transparent;border:1px solid #9db2c6;color:var(--navy)}.hero .outline{color:white;border-color:#a9c0d4}.ghost{background:#ffffff18;color:white;border:1px solid #ffffff50}.wide{width:100%;margin-top:12px}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.tiles article,.notice,.question-card,.result-card,.section-head,.stats{background:white;border:1px solid var(--line);border-radius:16px;padding:20px}.tiles article span{color:#c28b34;font-size:12px;font-weight:800}.tiles h3{margin:8px 0}.tiles p,.notice p,.section-head p{color:var(--muted);line-height:1.55;font-size:14px}.notice{border-left:4px solid var(--gold)}.notice p{margin-bottom:0}.section-head{margin-bottom:18px}.section-head h2{margin:8px 0}.back{background:#edf2f7;color:var(--navy);padding:9px 12px;margin-right:12px}.field{margin:14px 0}.field label{display:block;font-weight:700;font-size:13px;margin-bottom:7px}input,select{width:100%;padding:13px;border:1px solid #ccd6e0;border-radius:10px;background:white;font:inherit}.selector{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.mode{background:#e9eef4;color:#42536a}.mode.selected{background:var(--navy);color:white}.stats{margin-top:18px;color:var(--muted)}.quizbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;font-weight:700;font-size:13px}.progress{height:7px;background:#dce4ed;border-radius:10px;overflow:hidden;margin-bottom:18px}.progress i{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}.question-card{padding:clamp(20px,5vw,38px)}.question-card h2{font-size:clamp(21px,4vw,30px);line-height:1.3;margin:14px 0 24px}.answers{display:grid;gap:10px}.answer{background:#f6f8fb;border:1px solid #dce4ed;text-align:left;color:var(--ink);display:flex;gap:12px;align-items:center}.answer .letter{background:#e4ebf2;border-radius:8px;padding:7px 10px;color:var(--navy)}.answer.chosen{border-color:#1e6091;background:#edf6fc}.answer.correct{border-color:#23845a;background:#eaf7f0}.answer.wrong{border-color:#bf4a4a;background:#fff0f0}.feedback{margin:18px 0;padding:15px;border-radius:10px;background:#edf6fc;line-height:1.5;font-size:14px}.result-card{text-align:center;padding:32px}.score{font-size:56px;font-weight:900;color:var(--navy);margin:15px}.result-card p{color:var(--muted)}.review{text-align:left;margin:22px 0}.review-item{border-top:1px solid var(--line);padding:12px 0;text-align:left;font-size:13px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.table-wrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:12px}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);white-space:nowrap}th{background:#eef3f8;color:var(--navy)}.syllabus{background:white;border:1px solid var(--line);border-radius:14px;padding:18px;line-height:1.6}.syllabus h4{color:var(--navy)}footer{max-width:1040px;margin:0 auto;padding:20px 18px;color:#748294;font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}@media(max-width:650px){.tiles{grid-template-columns:1fr}.top{padding:12px 16px}.brand strong{font-size:13px}.brand small{font-size:11px}.hero{border-radius:18px}.hero-actions>*{flex:1}.toolbar>*{width:100%}}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom,0px));background:#12365a;color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;font-size:14px;z-index:20;max-width:90vw;box-shadow:0 6px 24px #0003}
+.toast[hidden]{display:none}button:disabled{opacity:.5;cursor:not-allowed}.answer{width:100%}
+</style><title>Quiz Histoire-Géographie · Lycée de Niakhène</title></head>
+<body><header class="top"><div class="brand"><div class="crest">HG</div><div><strong>Quiz Histoire-Géographie</strong><small>Lycée de Niakhène · 2026/2027</small></div></div></header>
+<main>
+<section id="home" class="view active">
+<div class="hero"><span class="eyebrow">Seconde · Première · Terminale · 2026/2027</span><h1>Révise. Entraîne-toi.<br><em>Prépare le BAC.</em></h1><p>Une plateforme de révision conçue par ton professeur d’Histoire-Géographie.</p><div class="hero-actions"><button class="primary" data-go="student">Espace élève</button><button class="outline" data-go="teacher">Espace enseignant</button></div></div>
+<div class="tiles"><article class="lvl" data-level="Seconde" style="cursor:pointer"><h3>Seconde</h3><p>Séries L et S · bases du programme</p></article><article class="lvl" data-level="Première" style="cursor:pointer"><h3>Première</h3><p>Séries L et S · approfondissement</p></article><article class="lvl" data-level="Terminale" style="cursor:pointer"><h3>Terminale</h3><p>Séries L et S · préparation au BAC</p></article></div>
+
+</section>
+<section id="student" class="view">
+<div class="section-head"><button class="back" data-go="home">← Accueil</button><span class="eyebrow">Espace élève</span><h2>Choisis ton entraînement</h2></div>
+<div class="field"><label>Nom et prénom</label><input id="studentName" placeholder="Saisis ton nom"></div>
+<div class="field"><label>Classe</label><select id="studentClass"><option>Seconde L</option><option>Seconde S</option><option>Première L</option><option>Première S</option><option>Terminale L</option><option>Terminale S</option></select></div>
+<div class="selector"><button class="mode selected" data-mode="all">Toutes les matières</button><button class="mode" data-mode="Histoire">Histoire</button><button class="mode" data-mode="Géographie">Géographie</button></div>
+<div class="field"><label>Nombre de questions</label><select id="count"><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="20">20 questions</option><option value="all">Toutes les questions disponibles</option></select></div>
+<button class="primary wide" id="startQuiz">Commencer le quiz</button>
+<div id="studentStats" class="stats"></div></section>
+<section id="quiz" class="view"><div class="quizbar"><button class="back" data-go="student">Quitter</button><span id="progress">Question 1/10</span><span id="timer">00:00</span></div><div class="progress"><i id="progressFill"></i></div><div class="question-card"><div class="eyebrow" id="qmeta">Histoire · Leçon</div><h2 id="questionText"></h2><div id="answers" class="answers"></div><div id="feedback" class="feedback" hidden></div><button class="primary wide" id="nextQuestion" disabled>Valider la réponse</button></div></section>
+<section id="result" class="view"><div class="result-card"><span class="eyebrow">Résultat de l'entraînement</span><div class="score" id="score">0/10</div><h2 id="resultTitle">Entraînement terminé</h2><p id="resultText"></p><div id="review"></div><button class="primary wide" id="again">Recommencer</button><button class="outline wide" data-go="student">Retour à l’espace élève</button></div></section>
+<section id="teacher" class="view"><div class="section-head"><button class="back" data-go="home">← Accueil</button><span class="eyebrow">Espace enseignant</span><h2>Suivi pédagogique</h2><p>Consulte les résultats enregistrés sur cet appareil et exporte-les pour ton suivi de classe.</p></div><div class="stats" id="teacherStats"></div><div class="field"><label>Filtrer par classe</label><select id="filterClass"><option value="">Toutes les classes</option><option>Seconde L</option><option>Seconde S</option><option>Première L</option><option>Première S</option><option>Terminale L</option><option>Terminale S</option></select></div><div class="toolbar"><button class="primary" id="exportCsv">Exporter les résultats (CSV)</button><button class="outline" id="clearResults">Effacer les résultats locaux</button></div><div class="table-wrap"><table><thead><tr><th>Élève</th><th>Classe</th><th>Date</th><th>Matière</th><th>Score</th></tr></thead><tbody id="resultsRows"></tbody></table></div><h3>Programme de référence</h3><p style="color:#667587;font-size:14px">Les leçons de Seconde et de Première seront ajoutées avec leurs questions.</p><div class="syllabus"><h4>Terminale · Histoire</h4><ul id="historyLessons"></ul><h4>Terminale · Géographie</h4><ul id="geoLessons"></ul></div></section>
+</main><footer>© 2026/2027 · Lycée de Niakhène · Professeur d’Histoire-Géographie <span>Version de démonstration pédagogique</span></footer>
+<div id="toast" class="toast" hidden role="status"></div><script>const QUESTIONS = [
+  {
+    "id": "h1",
+    "matiere": "Histoire",
+    "lecon": "Les conséquences de la guerre et les règlements du conflit",
+    "question": "En quelle année les capitulations de l’Allemagne et du Japon sont-elles signées ?",
+    "options": [
+      "1944",
+      "1945",
+      "1946",
+      "1947"
+    ],
+    "answer": 1,
+    "explanation": "On situe la capitulation allemande au 8 mai 1945 et celle du Japon au 2 septembre 1945."
+  },
+  {
+    "id": "h2",
+    "matiere": "Histoire",
+    "lecon": "Les conséquences de la guerre et les règlements du conflit",
+    "question": "Quelle conférence interalliée se tient du 4 au 11 février 1945 ?",
+    "options": [
+      "Téhéran",
+      "Potsdam",
+      "Yalta",
+      "San Francisco"
+    ],
+    "answer": 2,
+    "explanation": "La conférence de Yalta se déroule du 4 au 11 février 1945."
+  },
+  {
+    "id": "h3",
+    "matiere": "Histoire",
+    "lecon": "Les conséquences de la guerre et les règlements du conflit",
+    "question": "Quelle organisation est créée à San Francisco en 1945 ?",
+    "options": [
+      "L’OTAN",
+      "L’ONU",
+      "Le FMI",
+      "La BIRD"
+    ],
+    "answer": 1,
+    "explanation": "La Charte des Nations Unies est signée à San Francisco le 26 juin 1945 et entre en vigueur le 24 octobre 1945."
+  },
+  {
+    "id": "h4",
+    "matiere": "Histoire",
+    "lecon": "Les relations Est/Ouest",
+    "question": "Quel événement marque symboliquement la division de l’Europe dans le discours de Churchill du 5 mars 1946 ?",
+    "options": [
+      "Le rideau de fer",
+      "Le plan Marshall",
+      "Le blocus de Cuba",
+      "La conférence de Bandung"
+    ],
+    "answer": 0,
+    "explanation": "Le cours indique que Churchill dénonce le « rideau de fer » le 5 mars 1946."
+  },
+  {
+    "id": "h5",
+    "matiere": "Histoire",
+    "lecon": "Les formes de la décolonisation",
+    "question": "Comment définit-on la décolonisation pacifique ?",
+    "options": [
+      "Une indépendance obtenue par une guerre prolongée",
+      "Une indépendance obtenue après des négociations",
+      "Une indépendance imposée par l’ONU",
+      "Une indépendance obtenue par annexion"
+    ],
+    "answer": 1,
+    "explanation": "La décolonisation pacifique repose sur des négociations entre la métropole et la colonie."
+  },
+  {
+    "id": "g1",
+    "matiere": "Géographie",
+    "lecon": "Le système-monde : des espaces interdépendants",
+    "question": "Quel phénomène désigne la mise en relation des régions du monde par des flux de toute nature ?",
+    "options": [
+      "La mondialisation",
+      "La décentralisation",
+      "La désertification",
+      "La déforestation"
+    ],
+    "answer": 0,
+    "explanation": "Le cours définit la mondialisation comme le processus de mise en relation des différentes régions du monde par la multiplication des flux."
+  },
+  {
+    "id": "g2",
+    "matiere": "Géographie",
+    "lecon": "Le système-monde : des espaces interdépendants",
+    "question": "Quel moyen de transport assure la plus grande part des échanges mondiaux de marchandises ?",
+    "options": [
+      "Le transport aérien",
+      "Le transport ferroviaire",
+      "Le transport maritime",
+      "Le transport routier"
+    ],
+    "answer": 2,
+    "explanation": "Le cours souligne la place dominante de la voie maritime et parle de maritimisation de l’espace mondial."
+  },
+  {
+    "id": "g3",
+    "matiere": "Géographie",
+    "lecon": "Atouts et handicaps de la nature en Amérique du Nord",
+    "question": "Quels sont les trois pays qui composent l’espace nord-américain ?",
+    "options": [
+      "États-Unis, Canada et Cuba",
+      "États-Unis, Canada et Mexique",
+      "Canada, Mexique et Brésil",
+      "États-Unis, Mexique et Guatemala"
+    ],
+    "answer": 1,
+    "explanation": "Le cours présente l’espace nord-américain comme comprenant les États-Unis, le Canada et le Mexique."
+  },
+  {
+    "id": "g4",
+    "matiere": "Géographie",
+    "lecon": "Atouts et handicaps de la nature en Amérique du Nord",
+    "question": "Quel ensemble de reliefs est présenté comme un ancien massif situé à l’est des États-Unis ?",
+    "options": [
+      "Les Rocheuses",
+      "Les Appalaches",
+      "Les Andes",
+      "Les Alpes"
+    ],
+    "answer": 1,
+    "explanation": "Les Appalaches sont décrites comme une vieille chaîne de montagnes de l’ère primaire localisée à l’est des États-Unis."
+  },
+  {
+    "id": "g5",
+    "matiere": "Géographie",
+    "lecon": "Atouts et handicaps de la nature en Amérique du Nord",
+    "question": "Combien de lacs composent les Grands Lacs cités dans la leçon ?",
+    "options": [
+      "Trois",
+      "Quatre",
+      "Cinq",
+      "Six"
+    ],
+    "answer": 2,
+    "explanation": "Le cours en cite cinq : Supérieur, Michigan, Huron, Érié et Ontario."
+  },
+  {
+    "id": "g6",
+    "matiere": "Géographie",
+    "lecon": "Les problèmes et perspectives de développement du continent africain",
+    "question": "Quel organisme international figure parmi les sources de données sur l’Afrique et le monde en géographie de Terminale ?",
+    "options": [
+      "La Banque mondiale",
+      "L’UNESCO uniquement",
+      "L’OMC uniquement",
+      "La FAO uniquement"
+    ],
+    "answer": 0,
+    "explanation": "Le document 1 de la leçon 15 mentionne notamment la Banque mondiale, la CNUCED et le FMI."
+  },
+  {
+    "id": "g7",
+    "matiere": "Géographie",
+    "lecon": "Le Sénégal : la question de l’eau",
+    "question": "La question de l’eau au Sénégal apparaît sous quel numéro de leçon dans le programme de géographie ?",
+    "options": [
+      "Leçon 15",
+      "Leçon 16",
+      "Leçon 17",
+      "Leçon 18"
+    ],
+    "answer": 2,
+    "explanation": "Dans le programme de géographie de Terminale, la question de l’eau correspond à la leçon 17."
+  }
+];
+</script><script>const NIV=["Terminale L","Terminale S"];QUESTIONS.forEach(q=>q.niveaux=q.niveaux||NIV);let mem=[];function getRes(){try{return JSON.parse(localStorage.getItem("hgResults")||"[]")}catch(e){return mem}}function setRes(r){mem=r;try{localStorage.setItem("hgResults",JSON.stringify(r))}catch(e){}}
+let toastTimer;function toast(m){const t=$("#toast");t.textContent=m;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,3500)}
+const $=s=>document.querySelector(s);let mode="all",pool=[],index=0,score=0,selected=null,started=0,tick=null,answersLog=[];
+function go(id){document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));$("#"+id).classList.add("active");window.scrollTo(0,0);if(id==="teacher")renderTeacher()}
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
+document.querySelectorAll(".mode").forEach(b=>b.addEventListener("click",()=>{mode=b.dataset.mode;document.querySelectorAll(".mode").forEach(x=>x.classList.toggle("selected",x===b))}));
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+$("#startQuiz").onclick=()=>{if(!$("#studentName").value.trim()){toast("Saisis ton nom avant de commencer.");return}let cls=$("#studentClass").value;let p=QUESTIONS.filter(q=>q.niveaux.includes(cls)&&(mode==="all"||q.matiere===mode));pool=shuffle(p);let n=$("#count").value;if(n!=="all")pool=pool.slice(0,Number(n));if(!pool.length){toast("Les questions pour "+cls+" sont en préparation.");return}index=0;score=0;answersLog=[];started=Date.now();go("quiz");renderQuestion();clearInterval(tick);tick=setInterval(()=>$("#timer").textContent=fmt(Math.floor((Date.now()-started)/1000)),1000)};
+function fmt(s){return String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
+function renderQuestion(){let q=pool[index];selected=null;$("#progress").textContent=`Question ${index+1}/${pool.length}`;$("#progressFill").style.width=((index)/pool.length*100)+"%";$("#qmeta").textContent=q.matiere+" · "+q.lecon;$("#questionText").textContent=q.question;$("#answers").innerHTML="";$("#feedback").hidden=true;$("#nextQuestion").disabled=true;$("#nextQuestion").textContent="Valider la réponse";q.options.forEach((o,i)=>{let b=document.createElement("button");b.className="answer";b.innerHTML=`<span class="letter">${"ABCD"[i]}</span><span></span>`;b.querySelector("span:last-child").textContent=o;b.onclick=()=>{selected=i;document.querySelectorAll(".answer").forEach(x=>x.classList.remove("chosen"));b.classList.add("chosen");$("#nextQuestion").disabled=false};$("#answers").appendChild(b)})}
+$("#nextQuestion").onclick=()=>{let q=pool[index];if(selected===null)return;let ok=selected===q.answer;if(ok)score++;answersLog.push({q,selected,ok});document.querySelectorAll(".answer").forEach((b,i)=>{b.disabled=true;if(i===q.answer)b.classList.add("correct");else if(i===selected)b.classList.add("wrong")});$("#feedback").hidden=false;$("#feedback").textContent=(ok?"Bonne réponse. ":"Réponse incorrecte. ")+q.explanation;$("#nextQuestion").textContent=index===pool.length-1?"Voir mon résultat":"Question suivante";$("#nextQuestion").onclick=()=>{index++;if(index<pool.length){$("#nextQuestion").onclick=validateNext;renderQuestion()}else finish()};};
+function validateNext(){let q=pool[index];if(selected===null)return;let ok=selected===q.answer;if(ok)score++;answersLog.push({q,selected,ok});document.querySelectorAll(".answer").forEach((b,i)=>{b.disabled=true;if(i===q.answer)b.classList.add("correct");else if(i===selected)b.classList.add("wrong")});$("#feedback").hidden=false;$("#feedback").textContent=(ok?"Bonne réponse. ":"Réponse incorrecte. ")+q.explanation;$("#nextQuestion").textContent=index===pool.length-1?"Voir mon résultat":"Question suivante";$("#nextQuestion").onclick=()=>{index++;if(index<pool.length){$("#nextQuestion").onclick=validateNext;renderQuestion()}else finish()}}
+function finish(){clearInterval(tick);let elapsed=fmt(Math.floor((Date.now()-started)/1000));let pct=Math.round(score/pool.length*100);$("#score").textContent=`${score}/${pool.length}`;$("#resultTitle").textContent=pct>=80?"Très bon travail":pct>=50?"Des acquis à consolider":"Il faut reprendre les leçons";$("#resultText").textContent=`${$("#studentName").value} · ${$("#studentClass").value} · ${pct}% de réussite · durée : ${elapsed}`;$("#review").innerHTML="";answersLog.forEach(({q,ok})=>{let d=document.createElement("div");d.className="review-item";d.textContent=(ok?"✓ ":"✗ ")+q.question+" — "+q.explanation;$("#review").appendChild(d)});let res=getRes();res.push({name:$("#studentName").value.trim(),classe:$("#studentClass").value,matiere:mode==="all"?"Mixte":mode,date:new Date().toLocaleString("fr-FR"),score:`${score}/${pool.length}`,percent:pct,duration:elapsed});setRes(res);$("#progressFill").style.width="100%";go("result")}
+$("#again").onclick=()=>{$("#startQuiz").click()};
+function renderTeacher(){let f=$("#filterClass").value;let r=getRes().filter(x=>!f||x.classe===f);$("#teacherStats").textContent=`${r.length} entraînement(s) enregistré(s) sur cet appareil${f?" pour "+f:""}.`;$("#resultsRows").innerHTML="";r.slice().reverse().forEach(x=>{let tr=document.createElement("tr");[x.name,x.classe,x.date,x.matiere,x.score].forEach(v=>{let td=document.createElement("td");td.textContent=v;tr.appendChild(td)});$("#resultsRows").appendChild(tr)});if(!r.length)$("#resultsRows").innerHTML='<tr><td colspan="5">Aucun résultat pour le moment.</td></tr>'}
+$("#exportCsv").onclick=async()=>{let r=getRes();if(!r.length){toast("Aucun résultat à exporter.");return}let cols=["name","classe","date","matiere","score","percent","duration"];let csv=[cols.join(";"),...r.map(x=>cols.map(k=>'"'+String(x[k]??"").replaceAll('"','""')+'"').join(";"))].join("\n");try{const u=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}));const l=document.createElement("a");l.href=u;l.download="resultats_quiz_bac_hg.csv";document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}catch(e){toast("Export impossible sur cet appareil.")}};
+let clearArmed=false,clearTimer=null;$("#clearResults").onclick=()=>{const b=$("#clearResults");if(!clearArmed){clearArmed=true;b.textContent="Confirmer l’effacement";clearTimeout(clearTimer);clearTimer=setTimeout(()=>{clearArmed=false;b.textContent="Effacer les résultats locaux"},4000);return}clearArmed=false;clearTimeout(clearTimer);b.textContent="Effacer les résultats locaux";try{localStorage.removeItem("hgResults")}catch(e){}mem=[];renderTeacher()};
+const hist=["Les conséquences de la guerre et les règlements du conflit","Les relations Est/Ouest","Le monde au lendemain de la Deuxième Guerre mondiale (1945-1990)","Les formes de la décolonisation","Les civilisations négro-africaines","La Chine de 1945 aux années 1990"];
+const geo=["Le système-monde : des espaces interdépendants","Atouts et handicaps de la nature","Populations, villes et sociétés","La construction de l’espace économique : États-Unis, Canada et Mexique","Le modèle économique américain : caractéristiques et problèmes","Milieux naturels et populations en Europe","La construction européenne : réalités et perspectives","Étude économique alternée entre la France et l’Allemagne","Les facteurs d’émergence et leurs limites en Asie-Pacifique","Le modèle économique japonais : caractéristiques et problèmes","Les problèmes démographiques de la Chine","Le modèle de développement économique et social de la Chine","Milieux naturels et populations en Amérique latine","Le Brésil : une puissance du tiers-monde","Les problèmes et perspectives de développement du continent africain","Le Sénégal : milieux naturels et populations","La question de l’eau","Les problèmes économiques et les politiques de développement"];
+function fillList(id,arr){arr.forEach(x=>{let li=document.createElement("li");li.textContent=x;$("#"+id).appendChild(li)})}fillList("historyLessons",hist);fillList("geoLessons",geo);
+
+function updInfo(){let c=$("#studentClass").value,n=QUESTIONS.filter(q=>q.niveaux.includes(c)&&(mode==="all"||q.matiere===mode)).length;$("#studentStats").textContent=n?n+" question(s) disponible(s) pour "+c+".":"Les questions pour "+c+" sont en préparation."}
+$("#studentClass").addEventListener("change",updInfo);document.querySelectorAll(".mode").forEach(b=>b.addEventListener("click",updInfo));
+$("#filterClass").addEventListener("change",renderTeacher);
+document.querySelectorAll(".lvl").forEach(a=>a.addEventListener("click",()=>{$("#studentClass").value=a.dataset.level+" L";updInfo();go("student")}));
+updInfo();
+</script></body></html>
