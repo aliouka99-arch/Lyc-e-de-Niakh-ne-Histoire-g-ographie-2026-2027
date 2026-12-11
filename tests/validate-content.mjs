@@ -48,4 +48,28 @@ for (const q of local) {
   assert.ok(Array.isArray(q.options) && q.options.length >= 2, `Options locales invalides : ${q.id}`);
   assert.ok((Number.isInteger(q.bonne_reponse) && q.bonne_reponse >= 0 && q.bonne_reponse < q.options.length) || q.options.includes(q.bonne_reponse), `Bonne réponse locale invalide : ${q.id}`);
 }
+// Contrôle syntaxique de l'application principale et des ressources installables.
+const mainHtml = fs.readFileSync("index.html", "utf8");
+const inlineScripts = [...mainHtml.matchAll(/<script(?:\\s[^>]*)?>([\\s\\S]*?)<\\/script>/gi)]
+  .map(match => match[1])
+  .filter(code => code.trim());
+assert.ok(inlineScripts.length > 0, "Script de l'application principale absent");
+for (const [i, code] of inlineScripts.entries()) {
+  assert.doesNotThrow(() => new vm.Script(code), `Syntaxe JavaScript invalide dans index.html (script ${i + 1})`);
+}
+assert.ok(mainHtml.includes('rel="manifest"'), "Manifeste PWA non référencé dans index.html");
+assert.ok(mainHtml.includes("service-worker.js"), "Service worker non enregistré dans index.html");
+const resourcesHtml = html;
+assert.ok(resourcesHtml.includes('rel="manifest"'), "Manifeste PWA non référencé dans ressources.html");
+assert.ok(resourcesHtml.includes("service-worker.js"), "Service worker non enregistré dans ressources.html");
+const manifest = JSON.parse(fs.readFileSync("manifest.webmanifest", "utf8"));
+assert.equal(manifest.start_url, "./index.html", "Point d'entrée PWA incorrect");
+assert.ok(manifest.icons?.some(icon => icon.src === "./icon.svg"), "Icône PWA absente");
+const worker = fs.readFileSync("service-worker.js", "utf8");
+assert.doesNotThrow(() => new vm.Script(worker), "Syntaxe du service worker invalide");
+for (const asset of ["index.html", "ressources.html", "questions.js", "manifest.webmanifest", "icon.svg"]) {
+  assert.ok(fs.existsSync(asset), `Ressource PWA manquante : ${asset}`);
+}
+const localIds = local.map(q => q.id);
+assert.equal(new Set(localIds).size, local.length, "Identifiants de questions locales dupliqués");
 console.log(JSON.stringify({status:"ok",lessons:report.lessons.length,fiches:report.fiches.length,quizzes:report.quizzes.length,quizQuestions:questionCount,localQuestions:local.length,timelines:report.timelines.length}, null, 2));
