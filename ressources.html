@@ -203,7 +203,7 @@ function lessons(){
     '<button class="go alt" data-a="read" data-v="'+l.id+'">'+(P.read[l.id]?"✓ Leçon lue (retirer)":"Marquer comme lue")+'</button>'+
     (ms.length?'<h2>Quiz de cette leçon</h2>'+ms.map(m=>'<button class="th" data-a="qs" data-v="'+m.id+'"><span>'+m.name+'</span><small>'+(P.best[m.id]!=null?P.best[m.id]+" %":m.qs.length+" q.")+'</small></button>').join(""):'');}
   return '<div class="chips">'+[["H","Histoire"],["G","Géographie"]].map(([k,t])=>'<button class="chip" data-a="subj" data-v="'+k+'" aria-pressed="'+(S.subj===k)+'">'+t+'</button>').join("")+'</div><h2>Programme de Terminale</h2>'+
-  lst(S.subj).map(l=>'<button class="lk" data-a="les" data-v="'+l.id+'"><b>'+l.n+'</b><span>'+l.t+'</span><em>'+(P.read[l.id]?"✓":"")+'</em></button>').join("");
+  <div class="note"><b>Repère sur les sources :</b> cette plateforme reprend les 10 leçons d’histoire et les 18 chapitres de géographie du fascicule Histoire-Géographie 2018-2019. Elle ajoute 9 fiches complémentaires en histoire (H11 à H19) consacrées aux civilisations négro-africaines et au monde musulman. Ces compléments ne sont pas présentés comme des extraits du fascicule.</div>lst(S.subj).map(l=>'<button class="lk" data-a="les" data-v="'+l.id+'"><b>'+l.n+'</b><span>'+l.t+'</span><em>'+(P.read[l.id]?"✓":"")+'</em></button>').join("");
 }
 function quiz(){
   const z=S.qz;
