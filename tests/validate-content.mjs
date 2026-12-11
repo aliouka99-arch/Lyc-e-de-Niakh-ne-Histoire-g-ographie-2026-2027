@@ -58,6 +58,7 @@ for (const q of local) {
   const answerIsIndex = Number.isInteger(q.bonne_reponse) && q.bonne_reponse >= 0 && q.bonne_reponse < q.options.length;
   const answerIsText = typeof q.bonne_reponse === "string" && q.options.filter(v => v.trim() === q.bonne_reponse.trim()).length === 1;
   assert.ok(answerIsIndex || answerIsText, `Bonne réponse locale absente ou ambiguë : ${q.id}`);
+  assert.ok(typeof q.explication === "string" && q.explication.trim().length >= 20, `Explication pédagogique absente ou trop courte : ${q.id}`);
 }
 // Contrôle syntaxique de l'application principale et des ressources installables.
 const mainHtml = fs.readFileSync("index.html", "utf8");
