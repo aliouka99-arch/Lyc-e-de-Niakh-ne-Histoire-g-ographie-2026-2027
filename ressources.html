@@ -235,7 +235,7 @@ function onu(){return '<h2>Dossier : l’Organisation des Nations Unies</h2>'+ON
 function prog(){
   const row=(s,n)=>{const a=lst(s),d=a.filter(l=>P.read[l.id]).length;return '<p><b>'+n+'</b> : '+d+' / '+a.length+' leçons lues</p><div class="pb"><i style="width:'+d/a.length*100+'%"></i></div>'};
   const b=M.filter(m=>P.best[m.id]!=null);
-  return '<h2>Mes leçons</h2>'+row("H","Histoire")+row("G","Géographie")+'<h2>Mes meilleurs scores</h2>'+(b.length?b.map(m=>'<div class="lk"><span>'+m.name+'</span><em>'+P.best[m.id]+' %</em></div>').join(""):'<div class="note">Aucun quiz terminé pour l’instant.</div>')+'<button class="go alt" data-a="reset">Effacer ma progression</button>';
+  return '<h2>Mes leçons</h2>'+row("H","Histoire")+row("G","Géographie")+'<h2>Mes meilleurs scores</h2>'+(b.length?b.map(m=>'<div class="lk"><span>'+m.name+'</span><em>'+P.best[m.id]+' %</em></div>').join(""):'<div class="note">Aucun quiz terminé pour l’instant.</div>')+'<div class="note">Cette progression est enregistrée uniquement sur cet appareil et ce navigateur. Elle ne se synchronise pas avec l’espace élève et peut être perdue si les données du navigateur sont effacées.</div><button class="go alt" data-a="reset">Effacer ma progression</button>';
 }
 function R(k){
   const v={lec:lessons,qui:quiz,fri:frise,onu:onu,pro:prog}[S.tab]();
