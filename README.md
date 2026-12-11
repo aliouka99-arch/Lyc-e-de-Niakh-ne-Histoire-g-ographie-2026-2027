@@ -11,9 +11,9 @@
 
 ## Contenu pédagogique
 
-La banque principale comporte actuellement **152 questions** :
+La banque principale comporte actuellement **162 questions** :
 - 85 questions d’histoire ;
-- 67 questions de géographie ;
+- 77 questions de géographie ;
 - une explication pédagogique associée à chaque question.
 
 L’espace ressources comprend 37 leçons et fiches, des séries de quiz et des frises chronologiques. Les contenus complémentaires sont distingués des leçons directement tirées des fascicules de référence.
