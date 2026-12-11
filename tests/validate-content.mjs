@@ -1,0 +1,50 @@
+import fs from "node:fs";
+import vm from "node:vm";
+import assert from "node:assert/strict";
+
+const html = fs.readFileSync("ressources.html", "utf8");
+const scriptMatch = html.match(/<script>([\\s\\S]*?)<\\/script>/);
+assert.ok(scriptMatch, "Script de la page ressources absent");
+let appScript = scriptMatch[1];
+const eventStart = appScript.indexOf('document.addEventListener("click"');
+assert.ok(eventStart > 0, "Gestionnaire d'interaction introuvable");
+appScript = appScript.slice(0, eventStart);
+const context = { document: { getElementById: () => ({}) }, console, Math };
+vm.createContext(context);
+const report = vm.runInContext(appScript + `
+  ({
+    lessons: L.map(x => x.id),
+    fiches: Object.keys(FICHES),
+    quizzes: M.map(m => ({id:m.id, questions:m.qs})),
+    timelines: Object.keys(FR)
+  })
+`, context);
+
+assert.equal(report.lessons.length, 37, "Le programme doit contenir 37 leçons");
+assert.equal(new Set(report.lessons).size, 37, "Identifiants de leçons dupliqués");
+assert.equal(report.fiches.length, 37, "Chaque leçon doit avoir une fiche");
+for (const id of report.lessons) assert.ok(report.fiches.includes(id), `Fiche manquante : ${id}`);
+assert.ok(report.quizzes.length >= 15, "Les séries de quiz attendues sont absentes");
+let questionCount = 0;
+for (const quiz of report.quizzes) {
+  assert.ok(quiz.questions.length > 0, `Quiz vide : ${quiz.id}`);
+  for (const q of quiz.questions) {
+    questionCount++;
+    assert.ok(Array.isArray(q) && q.length >= 5, `Question mal formée dans ${quiz.id}`);
+    const options = q.slice(1,5);
+    assert.equal(new Set(options).size, 4, `Options dupliquées dans ${quiz.id}`);
+    assert.ok(options.includes(q[1]), `Réponse attendue absente des options dans ${quiz.id}`);
+  }
+}
+assert.ok(report.quizzes.some(q => q.id === "onu"), "Quiz ONU absent");
+const qjs = fs.readFileSync("questions.js", "utf8");
+const qctx = {window:{}};
+vm.createContext(qctx);
+vm.runInContext(qjs, qctx);
+const local = qctx.window.LOCAL_QUESTIONS;
+assert.equal(local.length, 116, "La banque locale doit contenir 116 questions");
+for (const q of local) {
+  assert.ok(Array.isArray(q.options) && q.options.length >= 2, `Options locales invalides : ${q.id}`);
+  assert.ok((Number.isInteger(q.bonne_reponse) && q.bonne_reponse >= 0 && q.bonne_reponse < q.options.length) || q.options.includes(q.bonne_reponse), `Bonne réponse locale invalide : ${q.id}`);
+}
+console.log(JSON.stringify({status:"ok",lessons:report.lessons.length,fiches:report.fiches.length,quizzes:report.quizzes.length,quizQuestions:questionCount,localQuestions:local.length,timelines:report.timelines.length}, null, 2));
