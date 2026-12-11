@@ -44,9 +44,18 @@ vm.createContext(qctx);
 vm.runInContext(qjs, qctx);
 const local = qctx.window.LOCAL_QUESTIONS;
 assert.equal(local.length, 116, "La banque locale doit contenir 116 questions");
+const localTexts = local.map(q => String(q.question || "").trim().toLocaleLowerCase("fr"));
+assert.equal(new Set(localTexts).size, local.length, "Énoncés locaux dupliqués");
 for (const q of local) {
-  assert.ok(Array.isArray(q.options) && q.options.length >= 2, `Options locales invalides : ${q.id}`);
-  assert.ok((Number.isInteger(q.bonne_reponse) && q.bonne_reponse >= 0 && q.bonne_reponse < q.options.length) || q.options.includes(q.bonne_reponse), `Bonne réponse locale invalide : ${q.id}`);
+  assert.ok(typeof q.question === "string" && q.question.trim(), `Énoncé local vide : ${q.id}`);
+  assert.ok(typeof q.matiere === "string" && q.matiere.trim(), `Matière locale absente : ${q.id}`);
+  assert.ok(typeof q.theme === "string" && q.theme.trim(), `Thème local absent : ${q.id}`);
+  assert.ok(Array.isArray(q.options) && q.options.length === 4, `Une question locale doit proposer exactement quatre choix : ${q.id}`);
+  assert.ok(q.options.every(v => typeof v === "string" && v.trim()), `Choix vide ou invalide : ${q.id}`);
+  assert.equal(new Set(q.options.map(v => v.trim().toLocaleLowerCase("fr"))).size, q.options.length, `Choix dupliqués : ${q.id}`);
+  const answerIsIndex = Number.isInteger(q.bonne_reponse) && q.bonne_reponse >= 0 && q.bonne_reponse < q.options.length;
+  const answerIsText = typeof q.bonne_reponse === "string" && q.options.filter(v => v.trim() === q.bonne_reponse.trim()).length === 1;
+  assert.ok(answerIsIndex || answerIsText, `Bonne réponse locale absente ou ambiguë : ${q.id}`);
 }
 // Contrôle syntaxique de l'application principale et des ressources installables.
 const mainHtml = fs.readFileSync("index.html", "utf8");
@@ -66,6 +75,11 @@ for (const [i, code] of inlineScripts.entries()) {
 }
 assert.ok(mainHtml.includes('rel="manifest"'), "Manifeste PWA non référencé dans index.html");
 assert.ok(mainHtml.includes("service-worker.js"), "Service worker non enregistré dans index.html");
+for (const action of ["register", "login", "save_result", "my_results", "logout", "admin_stats"]) {
+  assert.ok(mainHtml.includes('"'+action+'"') || mainHtml.includes("action:"+action), `Action portail absente du frontend : ${action}`);
+}
+assert.ok(mainHtml.includes("niakhene_student"), "Persistance de session élève absente");
+assert.ok(mainHtml.includes("quizDetails"), "Détails de réponses du quiz non collectés");
 const resourcesHtml = html;
 assert.ok(resourcesHtml.includes('rel="manifest"'), "Manifeste PWA non référencé dans ressources.html");
 assert.ok(resourcesHtml.includes("service-worker.js"), "Service worker non enregistré dans ressources.html");
