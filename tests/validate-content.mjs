@@ -45,7 +45,7 @@ const qctx = {window:{}};
 vm.createContext(qctx);
 vm.runInContext(qjs, qctx);
 const local = qctx.window.LOCAL_QUESTIONS;
-assert.equal(local.length, 144, "La banque locale doit contenir 144 questions");
+assert.equal(local.length, 152, "La banque locale doit contenir 152 questions");
 const localTexts = local.map(q => String(q.question || "").trim().toLocaleLowerCase("fr"));
 assert.equal(new Set(localTexts).size, local.length, "Énoncés locaux dupliqués");
 for (const q of local) {
