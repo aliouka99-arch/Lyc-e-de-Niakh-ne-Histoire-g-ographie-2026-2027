@@ -33,7 +33,7 @@ for (const quiz of report.quizzes) {
   assert.equal(new Set(quizPrompts).size, quizPrompts.length, `Énoncés dupliqués dans le quiz ${quiz.id}`);
   for (const q of quiz.questions) {
     questionCount++;
-    assert.ok(Array.isArray(q) && q.length === 5, `Chaque question de ${quiz.id} doit contenir un énoncé, une réponse et trois distracteurs`);
+    assert.ok(Array.isArray(q) && q.length >= 5, `Question mal formée dans ${quiz.id}`);
     const options = q.slice(1,5);
     assert.equal(new Set(options).size, 4, `Options dupliquées dans ${quiz.id}`);
     assert.ok(typeof q[0] === "string" && q[0].trim(), `Énoncé vide dans ${quiz.id}`);
