@@ -91,6 +91,8 @@ assert.equal(manifest.start_url, "./index.html", "Point d'entrée PWA incorrect"
 assert.ok(manifest.icons?.some(icon => icon.src === "./icon.svg"), "Icône PWA absente");
 const worker = fs.readFileSync("service-worker.js", "utf8");
 assert.doesNotThrow(() => new vm.Script(worker), "Syntaxe du service worker invalide");
+assert.ok(worker.includes("niakhene-hg-v2"), "Version du cache PWA non actualisée");
+assert.ok(worker.includes('cache: "reload"'), "Installation PWA ne force pas le rechargement des ressources");
 for (const asset of ["index.html", "ressources.html", "questions.js", "manifest.webmanifest", "icon.svg"]) {
   assert.ok(fs.existsSync(asset), `Ressource PWA manquante : ${asset}`);
 }
