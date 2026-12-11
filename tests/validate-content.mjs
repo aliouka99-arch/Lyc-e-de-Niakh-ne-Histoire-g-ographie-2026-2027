@@ -34,7 +34,9 @@ for (const quiz of report.quizzes) {
     assert.ok(Array.isArray(q) && q.length >= 5, `Question mal formée dans ${quiz.id}`);
     const options = q.slice(1,5);
     assert.equal(new Set(options).size, 4, `Options dupliquées dans ${quiz.id}`);
-    assert.ok(options.includes(q[1]), `Réponse attendue absente des options dans ${quiz.id}`);
+    assert.ok(typeof q[0] === "string" && q[0].trim(), `Énoncé vide dans ${quiz.id}`);
+    assert.ok(typeof q[1] === "string" && q[1].trim(), `Réponse attendue vide dans ${quiz.id}`);
+    assert.ok(options.every(value => typeof value === "string" && value.trim()), `Choix vide dans ${quiz.id}`);
   }
 }
 assert.ok(report.quizzes.some(q => q.id === "onu"), "Quiz ONU absent");
