@@ -3,9 +3,10 @@ import vm from "node:vm";
 import assert from "node:assert/strict";
 
 const html = fs.readFileSync("ressources.html", "utf8");
-const scriptMatch = html.match(/<script>([\\s\\S]*?)<\\/script>/);
-assert.ok(scriptMatch, "Script de la page ressources absent");
-let appScript = scriptMatch[1];
+const scriptStart = html.indexOf("<script>");
+const scriptEnd = html.indexOf("</script>", scriptStart);
+assert.ok(scriptStart >= 0 && scriptEnd > scriptStart, "Script de la page ressources absent");
+let appScript = html.slice(scriptStart + 8, scriptEnd);
 const eventStart = appScript.indexOf('document.addEventListener("click"');
 assert.ok(eventStart > 0, "Gestionnaire d'interaction introuvable");
 appScript = appScript.slice(0, eventStart);
