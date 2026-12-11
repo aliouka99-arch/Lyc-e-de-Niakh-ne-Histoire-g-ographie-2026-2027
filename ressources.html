@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102b46">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <title>HG Terminale – Fiches, quiz et frises</title>
 <style>
 :root{--bg:#f6f7f3;--card:#fff;--ink:#16221a;--mut:#5d6b61;--line:#d5dcd1;--g:#0a7b3e;--gl:#e1f2e8;--y:#f2c230;--r:#c8312b;--rl:#fbe5e3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -256,4 +259,5 @@ document.addEventListener("click",e=>{
   else if(a==="reset"){if(b.dataset.c){P={read:{},best:{}};save()}else{b.dataset.c=1;b.textContent="Toucher à nouveau pour confirmer";return}}
   R();
 });
-R();</script></body></html>
+R();</script><script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(() => {})); }</script>
+</body></html>
