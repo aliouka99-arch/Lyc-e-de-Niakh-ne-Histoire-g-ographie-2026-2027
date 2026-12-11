@@ -50,9 +50,16 @@ for (const q of local) {
 }
 // Contrôle syntaxique de l'application principale et des ressources installables.
 const mainHtml = fs.readFileSync("index.html", "utf8");
-const inlineScripts = [...mainHtml.matchAll(/<script(?:\\s[^>]*)?>([\\s\\S]*?)<\\/script>/gi)]
-  .map(match => match[1])
-  .filter(code => code.trim());
+const inlineScripts = [];
+let scan = 0;
+while ((scan = mainHtml.indexOf("<script", scan)) >= 0) {
+  const openEnd = mainHtml.indexOf(">", scan);
+  const close = mainHtml.indexOf("</script>", openEnd);
+  if (openEnd < 0 || close < 0) break;
+  const tag = mainHtml.slice(scan, openEnd);
+  if (!tag.includes("src=")) inlineScripts.push(mainHtml.slice(openEnd + 1, close));
+  scan = close + 9;
+}
 assert.ok(inlineScripts.length > 0, "Script de l'application principale absent");
 for (const [i, code] of inlineScripts.entries()) {
   assert.doesNotThrow(() => new vm.Script(code), `Syntaxe JavaScript invalide dans index.html (script ${i + 1})`);
