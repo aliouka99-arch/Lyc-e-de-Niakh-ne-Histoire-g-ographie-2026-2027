@@ -239,7 +239,7 @@ function prog(){
 }
 function R(k){
   const v={lec:lessons,qui:quiz,fri:frise,onu:onu,pro:prog}[S.tab]();
-  $.innerHTML='<div class="band"></div><h1>HG Terminale</h1><p class="sub">IA de Thiès / Lycée de Niakhène / M. KA · 2026/2027</p><p class="sub"><a href="index.html" style="color:var(--g);font-weight:700">← Retour à l’application principale</a></p>'+v+'<nav>'+TABS.map(t=>'<button data-a="tab" data-v="'+t[0]+'" aria-current="'+(S.tab===t[0])+'">'+t[1]+'</button>').join("")+'</nav>';
+  $.innerHTML='<div class="band"></div><div class="hd"><h1>HG Terminale</h1><strong>Sénégal</strong></div><p class="sub">Lycée de Niakhène / M. KA · 2026/2027</p><p class="sub"><a href="index.html" style="color:var(--g);font-weight:700">← Retour à l’application principale</a></p>'+v+'<nav>'+TABS.map(t=>'<button data-a="tab" data-v="'+t[0]+'" aria-current="'+(S.tab===t[0])+'">'+t[1]+'</button>').join("")+'</nav>';
   if(!k)window.scrollTo(0,0);
 }
 function ask(z){z.o=shuf(z.Q[z.i].slice(1,5));z.ans=null}
