@@ -1,0 +1,67 @@
+name: Construire l'APK Android
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'ressources.html'
+      - 'questions.js'
+      - 'manifest.webmanifest'
+      - 'icon.svg'
+      - 'service-worker.js'
+      - 'package.json'
+      - 'capacitor.config.json'
+      - '.github/workflows/android-apk.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le projet
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Installer les dépendances
+        run: npm install
+
+      - name: Préparer les fichiers web
+        run: |
+          mkdir -p www
+          cp index.html ressources.html questions.js manifest.webmanifest icon.svg service-worker.js www/
+
+      - name: Générer le projet Android
+        run: npx cap add android
+
+      - name: Synchroniser Capacitor
+        run: npx cap sync android
+
+      - name: Configurer Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Construire l'APK installable
+        working-directory: android
+        run: ./gradlew assembleDebug
+
+      - name: Publier l'APK dans les téléchargements GitHub
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-latest
+          name: APK Android – Quiz BAC HG Niakhène
+          body: |
+            Version Android installable de Quiz BAC Histoire-Géographie / Lycée de Niakhène / 2026-2027.
+            APK de test signé en mode debug. Pour installation directe sur Android.
+          files: android/app/build/outputs/apk/debug/app-debug.apk
+          make_latest: false
+          overwrite_files: true
