@@ -25,7 +25,7 @@ main{padding:20px 16px 50px}
 <select id="a"></select><select id="y"></select><select id="d"><option value="">Histoire + Géo</option><option>Histoire</option><option>Géographie</option></select>
 <select id="t"><option value="">Dissertation + Commentaire</option><option>Dissertation</option><option>Commentaire</option></select>
 <input id="q" placeholder="Mot-clé (Algérie, Allemagne, Asie-Pacifique…)"></div>
-<div id="n"></div><div id="l"></div><section id="fiche" class="c hidden" aria-live="polite"><div class="sheet-actions"><button type="button" onclick="window.print()">Imprimer cette fiche</button> <button type="button" onclick="fermerFiche()">Fermer</button></div><div id="fichecontenu"></div></section>
+<div id="n"></div><div id="l"></div>
 </main><footer>Source : Office du Baccalauréat (compilation 2016-2024) ; Inspections d'Académie de Dakar, Diourbel, Fatick, Kaolack, Kolda, Louga, Matam, Rufisque, Saint-Louis, Thiès (2023-2024) ; Lycée d'Excellence Birago Diop (2025).</footer>
 <script>
 // [catégorie, organisme, année, H/G, D/C, sujet]
@@ -118,7 +118,21 @@ const E=[
 [X,"Lycée d'Excellence Birago Diop",2025,"G","C","L'Union européenne entre puissance et fragilités (PIB, taux de couverture énergétique, guerre commerciale)."],
 [X,"Lycée Camille Corot (France, corrigé)",2008,"H","D","Émancipation des peuples colonisés et contestation de l'ordre mondial : composition avec corrigé détaillé."]
 ];
-const P={};
+const PDFS={
+ "Office du BAC|2016":"bac-2016.pdf","Office du BAC|2017":"bac-2017.pdf",
+ "Office du BAC|2018":"bac-2018.pdf","Office du BAC|2019":"bac-2019.pdf",
+ "Office du BAC|2020":"bac-2020.pdf","Office du BAC|2021":"bac-2021.pdf",
+ "Office du BAC|2022":"bac-2022.pdf","Office du BAC|2023":"bac-2023.pdf",
+ "Office du BAC|2024":"bac-2024.pdf",
+ "IA Dakar|2024":"dakar-2024-sujet.pdf",
+ "IA Diourbel|2024":"diourbel-2024.pdf","IA Fatick|2024":"fatick-2024.pdf",
+ "IA Kaolack|2024":"kaolack-2024.pdf","IA Kolda|2024":"kolda-2024.pdf",
+ "IA Kolda (BAC blanc 2024-2025)|2025":"kolda-2025.pdf",
+ "IA Louga|2024":"louga-2024.pdf","IA Matam|2024":"matam-2024.pdf",
+ "IA Rufisque|2024":"rufisque-2024.pdf","IA Saint-Louis|2024":"saint-louis-2024.pdf",
+ "IA Thiès|2024":"thies-2024.pdf",
+ "Lycée Camille Corot (France, corrigé)|2008":"corot-2008-corrige.pdf"
+};
 const $=i=>document.getElementById(i),A=$("a"),Y=$("y");
 A.innerHTML='<option value="">Tous les sujets</option><option>'+B+'</option><option>'+X+'</option>';
 const orgs=[...new Set(E.map(e=>e[1]))];
@@ -131,17 +145,11 @@ function r(){
   &&(!d||(e[3]=="H"?"Histoire":"Géographie")==d)&&(!t||(e[4]=="D"?"Dissertation":"Commentaire")==t)
   &&(!q||(e.join(" ")).toLowerCase().includes(q)));
  $("n").textContent=R.length+" sujet(s)";
- $("l").innerHTML=R.map((e,i)=>'<div class="c"><div class="m">'+e[0]+" · "+e[1]+" · "+e[2]+'</div><b>'+(e[3]=="H"?"Histoire":"Géographie")+" – "+(e[4]=="D"?"Dissertation":"Commentaire")+'</b><span>'+e[5]+'</span><div><button class="pd" type="button" data-fiche="'+E.indexOf(e)+'">Voir / imprimer la fiche</button></div></div>').join("");
+ $("l").innerHTML=R.map(e=>{
+  const pdf=PDFS[e[1]+"|"+e[2]];
+  const action=pdf?'<a class="pd" href="'+pdf+'" target="_blank" rel="noopener">Voir le fichier PDF</a>':'<span class="muted">PDF non disponible pour ce sujet</span>';
+  return '<div class="c"><div class="m">'+e[0]+" · "+e[1]+" · "+e[2]+'</div><b>'+(e[3]=="H"?"Histoire":"Géographie")+" – "+(e[4]=="D"?"Dissertation":"Commentaire")+'</b><span>'+e[5]+'</span><div>'+action+'</div></div>';
+ }).join("");
 }
-function fermerFiche(){$("fiche").classList.add("hidden");$("l").classList.remove("hidden");}
-$("l").addEventListener("click",function(ev){
- const b=ev.target.closest("[data-fiche]");if(!b)return;
- const e=E[Number(b.dataset.fiche)];if(!e)return;
- $("fichecontenu").innerHTML='<div class="m">'+e[0]+' · '+e[1]+' · '+e[2]+'</div>'
- +'<h2>'+(e[3]=="H"?"Histoire":"Géographie")+' – '+(e[4]=="D"?"Dissertation":"Commentaire")+'</h2>'
- +'<p>'+e[5]+'</p><p><strong>Source indiquée dans la compilation :</strong> '+(e[0]==B?"Office du Baccalauréat":"Inspection / établissement mentionné dans la compilation")+'</p>'
- +'<p class="small">Cette fiche reprend les informations descriptives présentes dans la compilation. Elle ne remplace pas le sujet officiel intégral ni un corrigé.</p>';
- $("l").classList.add("hidden");$("fiche").classList.remove("hidden");window.scrollTo(0,0);
-});
 ["a","o","y","d","t"].forEach(i=>$(i).onchange=r);$("q").oninput=r;r();
 </script></body></html>
