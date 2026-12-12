@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annales BAC et BAC blancs HG | Lycée de Niakhène</title>
+<style>
+:root{--navy:#102b46;--blue:#1d5d8f;--gold:#e4ad45;--paper:#f4f7fa;--ink:#172536;--muted:#64748b;--line:#dce4ec;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(125deg,#102b46,#1d5d8f);color:#fff;padding:22px 18px 18px}header .w,main{max-width:1040px;margin:auto}
+.sl{font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:#f4d28e;font-weight:700;display:flex;justify-content:space-between}
+header h1{font-size:clamp(1.35rem,4vw,2rem);margin:8px 0}header p{color:#d8e5f0;margin:4px 0 12px}
+.back{display:inline-block;background:var(--gold);color:#2c210d;border-radius:10px;padding:10px 14px;font-weight:750;text-decoration:none}
+main{padding:20px 16px 50px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-bottom:10px}
+.f select,.f input{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:var(--ink);font:inherit}
+.c{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px 16px;margin:10px 0;box-shadow:0 4px 16px #102b4608}
+.m{font-size:.8rem;color:var(--blue);font-weight:700}.c b{display:block;margin:3px 0}.c span{font-size:.93rem}
+#n{color:var(--muted);font-size:.88rem;margin:6px 0}footer{text-align:center;color:var(--muted);padding:20px 12px;font-size:.82rem}
+@media print{.f,.back{display:none}.c{break-inside:avoid}}
+</style></head><body>
+<header><div class="w"><div class="sl"><span>Lycée de Niakhène</span><span>Sénégal</span></div>
+<h1>Annales BAC et BAC blancs · Histoire-Géographie</h1>
+<p>BAC général (2016-2024) et BAC blancs / compositions par Inspection d’Académie.</p>
+<a class="back" href="index.html">← Retour à l’accueil</a></div></header>
+<main>
+<div class="f">
+<select id="a"></select><select id="y"></select><select id="d"><option value="">Histoire + Géo</option><option>Histoire</option><option>Géographie</option></select>
+<select id="t"><option value="">Dissertation + Commentaire</option><option>Dissertation</option><option>Commentaire</option></select>
+<input id="q" placeholder="Mot-clé (Algérie, Allemagne, Asie-Pacifique…)"></div>
+<div id="n"></div><div id="l"></div>
+</main><footer>Source : Office du Baccalauréat (compilation 2016-2024) ; Inspections d'Académie de Dakar, Diourbel, Fatick, Kaolack, Kolda, Louga, Matam, Rufisque, Saint-Louis, Thiès (2023-2024) ; Lycée d'Excellence Birago Diop (2025).</footer>
+<script>
+// [catégorie, organisme, année, H/G, D/C, sujet]
+const B="BAC général",X="BAC blanc / Composition";
+const E=[
+[B,"Office du BAC",2016,"H","D","Le Proche-Orient depuis la proclamation de l'État hébreu : la recherche de la paix, acteurs et rôles. Corrigé disponible."],
+[B,"Office du BAC",2016,"H","C","Discours de Nkrumah à l'ONU (23/09/1960) : auteur, puissances coloniales en Afrique, rôle de l'ONU dans la décolonisation."],
+[B,"Office du BAC",2016,"G","D","Chine : réformes depuis les années 1970, paradoxes du modèle, impact sur l'évolution économique récente."],
+[B,"Office du BAC",2016,"G","C","Dynamique démographique au Sénégal (structure par âges, politique de population, estimation 2025)."],
+[B,"Office du BAC",2017,"H","D","Rôle du mouvement communiste dans la décolonisation (Jdanov, Mao)."],
+[B,"Office du BAC",2017,"H","C","Proclamation du 1er novembre 1954 (FLN) : organisation, contexte, portée historique."],
+[B,"Office du BAC",2017,"G","D","Union européenne : trois réalisations, difficultés, perspectives avec le Brexit."],
+[B,"Office du BAC",2017,"G","C","Le Japon : moteur de l'Asie-Pacifique, problèmes démographiques et concurrence."],
+[B,"Office du BAC",2018,"H","D","Traits communs et pluralité des civilisations négro-africaines, évolution face aux apports extérieurs (Kesteloot)."],
+[B,"Office du BAC",2018,"H","C","Non-alignement : discours de Modibo Keïta et de Nasser à Belgrade (1961)."],
+[B,"Office du BAC",2018,"G","D","Afrique subsaharienne : « mutations spectaculaires », obstacles au développement, perspectives d'émergence."],
+[B,"Office du BAC",2018,"G","C","Chine – États-Unis : le rattrapage est-il possible ? (PIB, solde commercial, stratégies chinoises)."],
+[B,"Office du BAC",2019,"H","D","Émancipation de l'Asie du Sud et du Sud-Est (1945-1955), rivalités Ouest-Est, contribution à l'indépendance de l'Afrique."],
+[B,"Office du BAC",2019,"H","C","L'anticolonialisme américain : Dulles (1953) et lettre d'Eisenhower à Ngo Dinh Diem (1954)."],
+[B,"Office du BAC",2019,"G","D","Afrique subsaharienne : mutations spectaculaires, obstacles, perspectives d'émergence."],
+[B,"Office du BAC",2019,"G","C","Économie du Sénégal : résultats mitigés des politiques de développement."],
+[B,"Office du BAC",2020,"H","D","Origine du problème palestinien, formes de résistance palestinienne et leurs limites, solution à deux États."],
+[B,"Office du BAC",2020,"H","C","L'URSS et la question algérienne pendant la coexistence pacifique."],
+[B,"Office du BAC",2020,"G","D","Le Japon : leader de l'Asie-Pacifique menacé (démographie, concurrence), défis."],
+[B,"Office du BAC",2020,"G","C","L'Allemagne : un modèle économique solide mais menacé (PIB/hab., population 2030, stratégies)."],
+[B,"Office du BAC",2021,"H","D","Décolonisation : facteurs et étude comparée de l'Inde et de l'Algérie."],
+[B,"Office du BAC",2021,"H","C","Crise de Suez (1956), Nasser, position de l'Égypte dans les relations israélo-arabes."],
+[B,"Office du BAC",2021,"G","D","Union européenne : crises (euro, réfugiés, Brexit, Covid-19), stratégies et leadership mondial."],
+[B,"Office du BAC",2021,"G","C","Le Japon détrôné par la Chine."],
+[B,"Office du BAC",2022,"H","D","Attitude de la France face aux revendications de 1945, Loi-cadre Defferre (1956) et décolonisation de l'Afrique noire."],
+[B,"Office du BAC",2022,"H","C","Politique étrangère américaine et décolonisation."],
+[B,"Office du BAC",2022,"G","D","Système-monde : rivalités États-Unis / Chine pour le leadership (Montbrial)."],
+[B,"Office du BAC",2022,"G","C","L'Union européenne : pôle majeur du système-monde face à de multiples défis."],
+[B,"Office du BAC",2023,"H","C","L'ONU après 70 ans : organisation, rôle dans la décolonisation, bilan."],
+[B,"Office du BAC",2023,"H","D","Internationalisation de la lutte d'indépendance de l'Algérie et impact sur la décolonisation."],
+[B,"Office du BAC",2023,"G","D","Asie-Pacifique : performances, contraintes, relance sous l'impulsion de la Chine."],
+[B,"Office du BAC",2023,"G","C","L'économie sénégalaise en attente des promesses du pétrole."],
+[B,"Office du BAC",2024,"H","D","Sociétés négro-africaines et contacts avec l'Occident (Ki-Zerbo, Alain Marie)."],
+[B,"Office du BAC",2024,"H","C","Décolonisation : réactions des métropoles française et britannique."],
+[B,"Office du BAC",2024,"G","D","Trajectoires économiques de l'Afrique et de l'Asie, insertion de l'Afrique dans la mondialisation."],
+[B,"Office du BAC",2024,"G","C","Intégration européenne : performances et défis démographiques et socio-économiques."],
+
+[X,"IA Dakar",2024,"H","D","Deux causes de nature différente de la décolonisation ; deux formes d'émancipation en Asie (Jdanov, 1947). Grille de correction."],
+[X,"IA Dakar",2024,"H","C","Inde, Israël, Indochine, Algérie : contexte, émancipation d'un pays, portée de la guerre d'Indochine sur l'Algérie. Grille."],
+[X,"IA Dakar",2024,"G","D","Asie-Pacifique : deux facteurs d'émergence, deux limites de la croissance (M. Ferro, Banque mondiale). Grille."],
+[X,"IA Dakar",2024,"G","C","L'Allemagne dans l'UE : pays limitrophes et dates d'adhésion, soldes commerciaux Allemagne/France/Espagne, force et faiblesse. Grille."],
+[X,"IA Diourbel",2024,"H","D","Origines du nationalisme algérien et évolution de la question depuis le retour de De Gaulle."],
+[X,"IA Diourbel",2024,"H","C","Lettres de reconnaissance mutuelle Arafat – Rabin (9/09/1993), obstacles à la paix."],
+[X,"IA Diourbel",2024,"G","D","Asie-Pacifique : trois facteurs d'émergence, trois faiblesses."],
+[X,"IA Diourbel",2024,"G","C","L'Allemagne dans une Europe aux défis multiples : leadership, taux de couverture 2017-2022, forces et faiblesses."],
+[X,"IA Fatick",2024,"H","D","Deux facteurs de la décolonisation ; caractère violent de la décolonisation dans les colonies françaises."],
+[X,"IA Fatick",2024,"H","C","Discours de Sadate à la Knesset (20/11/1977) : contexte, portée pour la paix israélo-arabe."],
+[X,"IA Fatick",2024,"G","D","Allemagne : fondements de la puissance, limites du modèle économique."],
+[X,"IA Fatick",2024,"G","C","Asie-Pacifique : entre performances et tensions économiques (PIB 2004-2024, IDE)."],
+[X,"IA Kaolack",2024,"H","D","Jérusalem de 1947 à 1967 ; impuissance de l'ONU dans la guerre Israël-Hamas (2023)."],
+[X,"IA Kaolack",2024,"H","C","Appel de Youssef Ben Khedda (19/03/1962) : guerre d'Algérie, rôle de De Gaulle."],
+[X,"IA Kaolack",2024,"G","D","Asie-Pacifique : facteurs d'émergence, défis climatique et démographique."],
+[X,"IA Kaolack",2024,"G","C","Allemagne et Japon : deux modèles en crise (PIB, solde commercial, stratégies de sortie de crise)."],
+[X,"IA Kolda",2024,"H","D","Place de l'Asie dans la décolonisation ; question algérienne 1956-1962 ; réforme en Afrique noire (1944-1958)."],
+[X,"IA Kolda",2024,"H","C","Question palestinienne : plan de partage 1947, Israël 1948, État de Palestine, HAMAS, tentatives de paix 1978-2003."],
+[X,"IA Kolda",2024,"G","D","Étapes de la construction européenne, puissance de l'UE, enjeux du Brexit."],
+[X,"IA Kolda",2024,"G","C","Un monde en recomposition : États-Unis, Chine, Allemagne, Japon (tranches d'âge, fragilités, stratégies américaines)."],
+[X,"IA Kolda (BAC blanc 2024-2025)",2025,"H","D","Origine du problème palestinien après 1945 ; les deux formes de décolonisation dans ce dossier (Hollande, Knesset 2013)."],
+[X,"IA Kolda (BAC blanc 2024-2025)",2025,"H","C","Discours de Hô Chi Minh après Genève (1954) : acteurs, origines de la guerre d'Indochine, portée."],
+[X,"IA Kolda (BAC blanc 2024-2025)",2025,"G","D","Asie-Pacifique : facteurs de décollage, problèmes physique et politique, rivalité sino-américaine dans l'Indo-Pacifique."],
+[X,"IA Kolda (BAC blanc 2024-2025)",2025,"G","C","Impacts de la guerre économique : États-Unis / UE, mesures de Trump, tarifs douaniers."],
+[X,"IA Louga",2024,"H","D","Causes de la guerre d'Algérie (malaises social et politique), conséquences : 1954 et 1958."],
+[X,"IA Louga",2024,"H","C","OLP et accords d'Oslo (1993) : contexte, facteurs, solution à deux États."],
+[X,"IA Louga",2024,"G","D","Place économique de l'Asie-Pacifique ; deux contraintes à son décollage."],
+[X,"IA Louga",2024,"G","C","Allemagne et Japon : taux de variation du PIB 2010-2023, deux modèles face à un contexte difficile."],
+[X,"IA Matam",2024,"H","D","Rôle de la Chine et de l'URSS dans la décolonisation ; rapprochement Chine-Occident."],
+[X,"IA Matam",2024,"H","C","Décolonisation de l'Afrique noire anglaise et française (N'krumah, Defferre, de Gaulle)."],
+[X,"IA Matam",2024,"G","D","Convoitise de l'Afrique, marginalisation du continent, stratégies d'insertion."],
+[X,"IA Matam",2024,"G","C","Allemagne et Chine : deux géants économiques aux pieds d'argile."],
+[X,"IA Rufisque",2024,"H","D","Création d'Israël, crise israélo-arabe fin 1960-début 1970, processus de paix depuis les années 1990."],
+[X,"IA Rufisque",2024,"H","C","De Gaulle et la décolonisation : réformes 1946-1956, proposition de Communauté, Sénégal 1958-1960."],
+[X,"IA Rufisque",2024,"G","D","Puissance économique de l'Asie-Pacifique et de l'UE ; problèmes socioéconomiques."],
+[X,"IA Rufisque",2024,"G","C","Allemagne et Japon, deux puissances régionales (indice de vieillissement, dépendance énergétique, défis)."],
+[X,"IA Saint-Louis",2024,"H","D","Origine du conflit israélo-palestinien, enjeu des accords d'Oslo, obstacles à la solution à deux États."],
+[X,"IA Saint-Louis",2024,"H","C","Guerre d'Algérie : « Toussaint rouge », retour de De Gaulle, accords d'Évian (Lacouture)."],
+[X,"IA Saint-Louis",2024,"G","D","Asie-Pacifique : facteurs d'émergence, menaces de nature différente."],
+[X,"IA Saint-Louis",2024,"G","C","L'Allemagne dans une Europe aux défis multiples : entre puissance et fragilité (part du PIB de l'UE, soldes commerciaux)."],
+[X,"IA Thiès",2024,"H","C","L'émancipation de l'Asie du Sud-Est (Duroselle et Kaspi) : Inde, Indochine, décolonisation « ratée »."],
+[X,"IA Thiès",2024,"H","D","Création d'Israël, guerre des Six Jours, obstacles à la solution à deux États (Biden, 2023)."],
+[X,"IA Thiès",2024,"G","C","L'économie allemande à la traîne (population 2030, croissance et IDE, paradoxe du leadership)."],
+[X,"IA Thiès",2024,"G","D","Vieillissement de l'Europe : faibles croissance démographique et conséquences économiques."],
+[X,"Lycée d'Excellence Birago Diop",2025,"H","D","Raisons de l'implication des deux Grands dans les luttes d'indépendance ; cas de l'Indochine."],
+[X,"Lycée d'Excellence Birago Diop",2025,"H","C","Algérie : FLN, GPRA, de Gaulle et les Français d'Algérie jusqu'en 1962."],
+[X,"Lycée d'Excellence Birago Diop",2025,"G","D","Plan « America First » du second mandat de Donald Trump : raisons, implications, stratégies."],
+[X,"Lycée d'Excellence Birago Diop",2025,"G","C","L'Union européenne entre puissance et fragilités (PIB, taux de couverture énergétique, guerre commerciale)."],
+[X,"Lycée Camille Corot (France, corrigé)",2008,"H","D","Émancipation des peuples colonisés et contestation de l'ordre mondial : composition avec corrigé détaillé."]
+];
+const $=i=>document.getElementById(i),A=$("a"),Y=$("y");
+A.innerHTML='<option value="">Tous les sujets</option><option>'+B+'</option><option>'+X+'</option>';
+const orgs=[...new Set(E.map(e=>e[1]))];
+const O=document.createElement("select");O.id="o";O.innerHTML='<option value="">Toutes les académies / organismes</option>'+orgs.map(o=>"<option>"+o+"</option>").join("");
+A.after(O);
+Y.innerHTML='<option value="">Toutes années</option>'+[...new Set(E.map(e=>e[2]))].sort((a,b)=>b-a).map(y=>"<option>"+y+"</option>").join("");
+function r(){
+ const q=$("q").value.toLowerCase(),d=$("d").value,t=$("t").value;
+ const R=E.filter(e=>(!A.value||e[0]==A.value)&&(!O.value||e[1]==O.value)&&(!Y.value||e[2]==Y.value)
+  &&(!d||(e[3]=="H"?"Histoire":"Géographie")==d)&&(!t||(e[4]=="D"?"Dissertation":"Commentaire")==t)
+  &&(!q||(e.join(" ")).toLowerCase().includes(q)));
+ $("n").textContent=R.length+" sujet(s)";
+ $("l").innerHTML=R.map(e=>'<div class="c"><div class="m">'+e[0]+" · "+e[1]+" · "+e[2]+'</div><b>'+(e[3]=="H"?"Histoire":"Géographie")+" – "+(e[4]=="D"?"Dissertation":"Commentaire")+'</b><span>'+e[5]+'</span></div>').join("");
+}
+["a","o","y","d","t"].forEach(i=>$(i).onchange=r);$("q").oninput=r;r();
+</script></body></html>
