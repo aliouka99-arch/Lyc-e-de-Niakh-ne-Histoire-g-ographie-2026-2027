@@ -1,11 +1,11 @@
-# Quiz BAC Histoire-Géographie — Lycée de Niakhène
+# BAC HG RÉUSSITE — Histoire-Géographie · Lycée de Niakhène
 
 **Année scolaire : 2026–2027**  
 **Responsable pédagogique : M. KA**
 
 ## Accès à l’application
 
-- [Ouvrir le quiz BAC](https://aliouka99-arch.github.io/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/)
+- [Ouvrir BAC HG RÉUSSITE](https://aliouka99-arch.github.io/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/)
 - [Ouvrir les fiches, cours et frises](https://aliouka99-arch.github.io/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/ressources.html)
 - [Consulter le code source](https://github.com/aliouka99-arch/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027)
 
