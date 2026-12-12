@@ -1,7 +1,7 @@
 {
-  "name": "Quiz BAC Histoire-Géographie — Lycée de Niakhène",
-  "short_name": "Quiz BAC HG",
-  "description": "Révisions, leçons, quiz et frises chronologiques pour les élèves de Terminale du Lycée de Niakhène.",
+  "name": "BAC HG RÉUSSITE — Histoire-Géographie, Lycée de Niakhène",
+  "short_name": "BAC HG RÉUSSITE",
+  "description": "Apprendre, s’entraîner et réussir le baccalauréat en Histoire-Géographie au Lycée de Niakhène.",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
