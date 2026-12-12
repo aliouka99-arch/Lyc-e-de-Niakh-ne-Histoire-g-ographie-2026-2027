@@ -1867,7 +1867,7 @@ window.LOCAL_QUESTIONS = [
       "Elle met fin aux échanges commerciaux"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule définit la mondialisation comme un processus de mise en relation généralisée et d’intensification des échanges et des flux entre les différentes parties du monde.",
+    "explication": "Le cours définit la mondialisation comme un processus de mise en relation généralisée et d’intensification des échanges et des flux entre les différentes parties du monde.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -1875,7 +1875,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g6_2",
     "matiere": "Géographie",
     "theme": "Leçon 1 · Le système-monde",
-    "question": "Dans l’organisation du système-monde présentée dans le fascicule, que désigne le centre ?",
+    "question": "Dans l’organisation du système-monde présentée dans le cours, que désigne le centre ?",
     "options": [
       "Un espace dominant qui impulse et commande l’économie mondiale",
       "Un espace isolé des échanges",
@@ -1883,7 +1883,7 @@ window.LOCAL_QUESTIONS = [
       "Un espace dominé par les périphéries"
     ],
     "bonne_reponse": 0,
-    "explication": "Le centre désigne l’espace dominant. Dans le fascicule, la Triade constitue le centre qui impulse et commande l’économie mondiale.",
+    "explication": "Le centre désigne l’espace dominant. Dans le cours, la Triade constitue le centre qui impulse et commande l’économie mondiale.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -1891,7 +1891,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g6_3",
     "matiere": "Géographie",
     "theme": "Leçon 1 · Le système-monde",
-    "question": "Quelles sont les deux grandes catégories de périphéries distinguées dans le fascicule ?",
+    "question": "Quelles sont les deux grandes catégories de périphéries distinguées dans le cours ?",
     "options": [
       "La périphérie intégrée et la périphérie marginalisée",
       "La périphérie industrielle et la périphérie maritime",
@@ -1899,7 +1899,7 @@ window.LOCAL_QUESTIONS = [
       "La périphérie froide et la périphérie chaude"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule distingue une périphérie intégrée, constituée principalement de pays émergents, et une périphérie marginalisée, qui regroupe des pays en développement.",
+    "explication": "Le cours distingue une périphérie intégrée, constituée principalement de pays émergents, et une périphérie marginalisée, qui regroupe des pays en développement.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -1907,7 +1907,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g6_4",
     "matiere": "Géographie",
     "theme": "Leçon 1 · Le système-monde",
-    "question": "Quels acteurs de la mondialisation sont cités dans le document du fascicule ?",
+    "question": "Quels acteurs de la mondialisation sont cités dans le document du cours ?",
     "options": [
       "Les firmes multinationales, les États et les ONG, entre autres",
       "Uniquement les États et les banques centrales",
@@ -1923,7 +1923,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g6_5",
     "matiere": "Géographie",
     "theme": "Leçon 1 · Le système-monde",
-    "question": "Quelles monnaies le fascicule associe-t-il à la puissance de la Triade ?",
+    "question": "Quelles monnaies le cours associe-t-il à la puissance de la Triade ?",
     "options": [
       "Le dollar, l’euro et le yen",
       "Le dollar, le yuan et le rouble",
@@ -1931,7 +1931,7 @@ window.LOCAL_QUESTIONS = [
       "Le yen, le rand et la roupie"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule associe la puissance monétaire de la Triade au dollar américain, à l’euro et au yen japonais.",
+    "explication": "Le cours associe la puissance monétaire de la Triade au dollar américain, à l’euro et au yen japonais.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2003,7 +2003,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g10_1",
     "matiere": "Géographie",
     "theme": "Leçon 10 · Le modèle économique japonais",
-    "question": "Dans quelle situation économique le Japon se trouve-t-il en 1945 selon le fascicule ?",
+    "question": "Dans quelle situation économique le Japon se trouve-t-il en 1945 selon le cours ?",
     "options": [
       "Dans une situation économique dramatique",
       "Dans une période de forte croissance",
@@ -2011,7 +2011,7 @@ window.LOCAL_QUESTIONS = [
       "Dans une phase d’expansion coloniale"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule décrit un Japon fortement détruit en 1945 : installations portuaires anéanties, transports intérieurs endommagés et capacité industrielle réduite.",
+    "explication": "Le cours décrit un Japon fortement détruit en 1945 : installations portuaires anéanties, transports intérieurs endommagés et capacité industrielle réduite.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2019,7 +2019,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g10_2",
     "matiere": "Géographie",
     "theme": "Leçon 10 · Le modèle économique japonais",
-    "question": "Sur quels principes économiques repose le modèle japonais selon le fascicule ?",
+    "question": "Sur quels principes économiques repose le modèle japonais selon le cours ?",
     "options": [
       "La propriété privée, l’initiative privée et la libre concurrence",
       "La collectivisation générale et la planification intégrale",
@@ -2027,7 +2027,7 @@ window.LOCAL_QUESTIONS = [
       "La propriété exclusivement publique"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule rattache le modèle japonais aux principes du libéralisme : propriété privée des moyens de production, initiative privée et libre concurrence.",
+    "explication": "Le cours rattache le modèle japonais aux principes du libéralisme : propriété privée des moyens de production, initiative privée et libre concurrence.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2059,7 +2059,7 @@ window.LOCAL_QUESTIONS = [
       "2002"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule indique que la politique de l’enfant unique est adoptée en 1979 pour contrôler et maîtriser la croissance démographique.",
+    "explication": "Le cours indique que la politique de l’enfant unique est adoptée en 1979 pour contrôler et maîtriser la croissance démographique.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2075,7 +2075,7 @@ window.LOCAL_QUESTIONS = [
       "Le 12 décembre 2013"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule précise que le 29 octobre 2015, les autorités chinoises annoncent la fin de la politique de l’enfant unique et autorisent tous les couples à avoir un deuxième enfant.",
+    "explication": "Le cours précise que le 29 octobre 2015, les autorités chinoises annoncent la fin de la politique de l’enfant unique et autorisent tous les couples à avoir un deuxième enfant.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2083,7 +2083,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g11_3",
     "matiere": "Géographie",
     "theme": "Leçon 11 · Les problèmes démographiques de la Chine",
-    "question": "À quoi correspond la « population flottante » évoquée dans le fascicule chinois ?",
+    "question": "À quoi correspond la « population flottante » évoquée dans le cours chinois ?",
     "options": [
       "Aux nombreux migrants, notamment ruraux, qui se déplacent vers les villes",
       "Aux touristes étrangers de passage",
@@ -2091,7 +2091,7 @@ window.LOCAL_QUESTIONS = [
       "Aux fonctionnaires mutés à l’étranger"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule estime la population flottante à plus de 200 millions de personnes et la relie notamment aux migrations rurales vers les centres urbains.",
+    "explication": "Le cours estime la population flottante à plus de 200 millions de personnes et la relie notamment aux migrations rurales vers les centres urbains.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2107,7 +2107,7 @@ window.LOCAL_QUESTIONS = [
       "L’opposition entre les villes portuaires et les îles étrangères"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule souligne les écarts de développement entre la Chine orientale industrialisée et riche et les régions intérieures agricoles et pauvres.",
+    "explication": "Le cours souligne les écarts de développement entre la Chine orientale industrialisée et riche et les régions intérieures agricoles et pauvres.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2115,7 +2115,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g16_1",
     "matiere": "Géographie",
     "theme": "Leçon 16 · Milieux naturels et populations du Sénégal",
-    "question": "Dans quelle direction les densités de population diminuent-elles fortement au Sénégal selon le fascicule ?",
+    "question": "Dans quelle direction les densités de population diminuent-elles fortement au Sénégal selon le cours ?",
     "options": [
       "De l’ouest vers l’est",
       "Du nord vers le sud",
@@ -2123,7 +2123,7 @@ window.LOCAL_QUESTIONS = [
       "De l’est vers l’ouest"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule indique que les densités décroissent fortement de l’ouest vers l’est, avec une forte concentration dans les régions occidentales.",
+    "explication": "Le cours indique que les densités décroissent fortement de l’ouest vers l’est, avec une forte concentration dans les régions occidentales.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2139,7 +2139,7 @@ window.LOCAL_QUESTIONS = [
       "Saint-Louis, Louga et Thiès"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule qualifie les régions de Tambacounda, Bakel et Kédougou de presque « déserts humains », en raison de leurs faibles densités.",
+    "explication": "Le cours qualifie les régions de Tambacounda, Bakel et Kédougou de presque « déserts humains », en raison de leurs faibles densités.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2155,7 +2155,7 @@ window.LOCAL_QUESTIONS = [
       "Les bassins de la Falémé, du Saloum et du Sine"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule identifie trois bassins hydrographiques principaux pour les eaux de surface : le Sénégal, la Gambie et la Casamance.",
+    "explication": "Le cours identifie trois bassins hydrographiques principaux pour les eaux de surface : le Sénégal, la Gambie et la Casamance.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2171,7 +2171,7 @@ window.LOCAL_QUESTIONS = [
       "Elles sont nulles dans tout le sud"
     ],
     "bonne_reponse": 0,
-    "explication": "Selon le fascicule, les quantités de pluie diminuent du sud vers le nord. La moitié septentrionale du pays connaît un déficit pluviométrique persistant.",
+    "explication": "Selon le cours, les quantités de pluie diminuent du sud vers le nord. La moitié septentrionale du pays connaît un déficit pluviométrique persistant.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2179,7 +2179,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g17_3",
     "matiere": "Géographie",
     "theme": "Leçon 17 · La question de l’eau au Sénégal",
-    "question": "Quelle est la moyenne annuelle des précipitations au Sénégal indiquée dans le fascicule ?",
+    "question": "Quelle est la moyenne annuelle des précipitations au Sénégal indiquée dans le cours ?",
     "options": [
       "Environ 600 mm",
       "Environ 150 mm",
@@ -2187,7 +2187,7 @@ window.LOCAL_QUESTIONS = [
       "Environ 3 000 mm"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule estime la moyenne annuelle des pluies à environ 600 mm, soit un volume estimé à 120 milliards de mètres cubes.",
+    "explication": "Le cours estime la moyenne annuelle des pluies à environ 600 mm, soit un volume estimé à 120 milliards de mètres cubes.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2203,7 +2203,7 @@ window.LOCAL_QUESTIONS = [
       "Le lac de Buyo"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fleuve Sénégal alimente le lac de Guiers, dont le fascicule indique une capacité de 600 millions de mètres cubes. Il contribue à l’approvisionnement de Dakar, Thiès et Rufisque.",
+    "explication": "Le fleuve Sénégal alimente le lac de Guiers, dont le cours indique une capacité de 600 millions de mètres cubes. Il contribue à l’approvisionnement de Dakar, Thiès et Rufisque.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2211,7 +2211,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g17_5",
     "matiere": "Géographie",
     "theme": "Leçon 17 · La question de l’eau au Sénégal",
-    "question": "Quelle longueur le fascicule attribue-t-il au fleuve Sénégal ?",
+    "question": "Quelle longueur le cours attribue-t-il au fleuve Sénégal ?",
     "options": [
       "1 750 km",
       "300 km",
@@ -2219,7 +2219,7 @@ window.LOCAL_QUESTIONS = [
       "2 500 km"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule indique que le fleuve Sénégal est long de 1 750 km et que son bassin couvre environ 350 000 km² au Mali, en Mauritanie et au Sénégal.",
+    "explication": "Le cours indique que le fleuve Sénégal est long de 1 750 km et que son bassin couvre environ 350 000 km² au Mali, en Mauritanie et au Sénégal.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2227,7 +2227,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g18_1",
     "matiere": "Géographie",
     "theme": "Leçon 18 · Les problèmes économiques du Sénégal",
-    "question": "Quelle part de la population active le secteur agricole emploie-t-il selon les données 2024 du fascicule ?",
+    "question": "Quelle part de la population active le secteur agricole emploie-t-il selon les données 2024 du cours ?",
     "options": [
       "21,6 %",
       "12,6 %",
@@ -2235,7 +2235,7 @@ window.LOCAL_QUESTIONS = [
       "55,8 %"
     ],
     "bonne_reponse": 0,
-    "explication": "Les données 2024 présentées dans le fascicule indiquent que l’agriculture emploie 21,6 % de la population active, tout en contribuant à 18,2 % du PIB.",
+    "explication": "Les données 2024 présentées dans le cours indiquent que l’agriculture emploie 21,6 % de la population active, tout en contribuant à 18,2 % du PIB.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2243,7 +2243,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g18_2",
     "matiere": "Géographie",
     "theme": "Leçon 18 · Les problèmes économiques du Sénégal",
-    "question": "Quel problème majeur touche le sous-secteur de la pêche au Sénégal selon le fascicule ?",
+    "question": "Quel problème majeur touche le sous-secteur de la pêche au Sénégal selon le cours ?",
     "options": [
       "L’épuisement des ressources halieutiques",
       "La disparition des eaux continentales",
@@ -2251,7 +2251,7 @@ window.LOCAL_QUESTIONS = [
       "La surproduction de poissons"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule cite notamment l’épuisement des ressources halieutiques, le gaspillage et la cherté du carburant parmi les difficultés du secteur de la pêche.",
+    "explication": "Le cours cite notamment l’épuisement des ressources halieutiques, le gaspillage et la cherté du carburant parmi les difficultés du secteur de la pêche.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2259,7 +2259,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g18_3",
     "matiere": "Géographie",
     "theme": "Leçon 18 · Les problèmes économiques du Sénégal",
-    "question": "Quelle part de la population active le secteur tertiaire emploie-t-il selon les données 2024 du fascicule ?",
+    "question": "Quelle part de la population active le secteur tertiaire emploie-t-il selon les données 2024 du cours ?",
     "options": [
       "55,8 %",
       "18,2 %",
@@ -2267,7 +2267,7 @@ window.LOCAL_QUESTIONS = [
       "35,1 %"
     ],
     "bonne_reponse": 0,
-    "explication": "Selon les données 2024 du fascicule, les activités tertiaires emploient 55,8 % de la population active et contribuent à 56,5 % du PIB.",
+    "explication": "Selon les données 2024 du cours, les activités tertiaires emploient 55,8 % de la population active et contribuent à 56,5 % du PIB.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2283,7 +2283,7 @@ window.LOCAL_QUESTIONS = [
       "La fermeture du pays au commerce extérieur"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule présente la période 1983-2000 comme une phase de désengagement de l’État, sous l’effet notamment des politiques d’ajustement structurel du FMI et de la Banque mondiale.",
+    "explication": "Le cours présente la période 1983-2000 comme une phase de désengagement de l’État, sous l’effet notamment des politiques d’ajustement structurel du FMI et de la Banque mondiale.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2291,7 +2291,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g15_1",
     "matiere": "Géographie",
     "theme": "Leçon 15 · Développement du continent africain",
-    "question": "Quel constat ressort des données commerciales africaines présentées pour 2024 dans le fascicule ?",
+    "question": "Quel constat ressort des données commerciales africaines présentées pour 2024 dans le cours ?",
     "options": [
       "Les importations dépassent les exportations",
       "Les exportations dépassent largement les importations",
@@ -2299,7 +2299,7 @@ window.LOCAL_QUESTIONS = [
       "L’Afrique n’importe aucun produit"
     ],
     "bonne_reponse": 0,
-    "explication": "Dans le tableau 2024 du fascicule, les importations africaines (725,7 milliards de dollars) dépassent les exportations (626,95 milliards), ce qui traduit un déficit commercial.",
+    "explication": "Dans le tableau 2024 du cours, les importations africaines (725,7 milliards de dollars) dépassent les exportations (626,95 milliards), ce qui traduit un déficit commercial.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2307,7 +2307,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g2a_1",
     "matiere": "Géographie",
     "theme": "Leçon 2 · Atouts et handicaps de l’espace nord-américain",
-    "question": "Quels sont les trois pays qui composent l’espace nord-américain dans le fascicule ?",
+    "question": "Quels sont les trois pays qui composent l’espace nord-américain dans le cours ?",
     "options": [
       "Les États-Unis, le Canada et le Mexique",
       "Les États-Unis, le Brésil et le Mexique",
@@ -2315,7 +2315,7 @@ window.LOCAL_QUESTIONS = [
       "Les États-Unis, le Canada et le Venezuela"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule définit l’espace nord-américain comme un ensemble de trois pays : les États-Unis, le Canada et le Mexique.",
+    "explication": "Le cours définit l’espace nord-américain comme un ensemble de trois pays : les États-Unis, le Canada et le Mexique.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2331,7 +2331,7 @@ window.LOCAL_QUESTIONS = [
       "Le phosphate"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule explique que les réserves de charbon des Appalaches ont contribué au décollage industriel de l’Est des États-Unis à partir du XIXe siècle.",
+    "explication": "Le cours explique que les réserves de charbon des Appalaches ont contribué au décollage industriel de l’Est des États-Unis à partir du XIXe siècle.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2347,7 +2347,7 @@ window.LOCAL_QUESTIONS = [
       "L’océan Indien et l’Atlantique"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule souligne que l’espace nord-américain est ouvert sur le monde extérieur par l’océan Atlantique à l’est et l’océan Pacifique à l’ouest.",
+    "explication": "Le cours souligne que l’espace nord-américain est ouvert sur le monde extérieur par l’océan Atlantique à l’est et l’océan Pacifique à l’ouest.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2355,7 +2355,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g9a_1",
     "matiere": "Géographie",
     "theme": "Leçon 9 · Les facteurs d’émergence de l’Asie-Pacifique",
-    "question": "Quel pays constitue la puissance affirmée de l’Asie-Pacifique membre de la Triade selon le fascicule ?",
+    "question": "Quel pays constitue la puissance affirmée de l’Asie-Pacifique membre de la Triade selon le cours ?",
     "options": [
       "Le Japon",
       "La Thaïlande",
@@ -2363,7 +2363,7 @@ window.LOCAL_QUESTIONS = [
       "Les Philippines"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule présente le Japon comme la puissance affirmée de l’Asie-Pacifique et comme membre de la Triade.",
+    "explication": "Le cours présente le Japon comme la puissance affirmée de l’Asie-Pacifique et comme membre de la Triade.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2371,7 +2371,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g9a_2",
     "matiere": "Géographie",
     "theme": "Leçon 9 · Les facteurs d’émergence de l’Asie-Pacifique",
-    "question": "Quels pays ou territoires sont classés parmi les « dragons » asiatiques dans le fascicule ?",
+    "question": "Quels pays ou territoires sont classés parmi les « dragons » asiatiques dans le cours ?",
     "options": [
       "La Corée du Sud, Hong Kong, Singapour et Taïwan",
       "La Chine, le Japon, le Laos et le Cambodge",
@@ -2379,7 +2379,7 @@ window.LOCAL_QUESTIONS = [
       "Le Brunei, le Timor oriental, le Laos et la Birmanie"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule classe la Corée du Sud, Hong Kong, Singapour et Taïwan parmi les puissances secondaires appelées « dragons ».",
+    "explication": "Le cours classe la Corée du Sud, Hong Kong, Singapour et Taïwan parmi les puissances secondaires appelées « dragons ».",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2387,7 +2387,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g9a_3",
     "matiere": "Géographie",
     "theme": "Leçon 9 · Les facteurs d’émergence de l’Asie-Pacifique",
-    "question": "Quels pays le fascicule classe-t-il parmi les « tigres » émergents intégrés ?",
+    "question": "Quels pays le cours classe-t-il parmi les « tigres » émergents intégrés ?",
     "options": [
       "L’Indonésie, la Malaisie, les Philippines, la Thaïlande et le Vietnam, entre autres",
       "Le Japon et la Corée du Sud uniquement",
@@ -2395,7 +2395,7 @@ window.LOCAL_QUESTIONS = [
       "La France, l’Allemagne et l’Italie"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule range notamment l’Indonésie, la Malaisie, les Philippines, la Thaïlande et le Vietnam parmi les pays émergents intégrés appelés « tigres ».",
+    "explication": "Le cours range notamment l’Indonésie, la Malaisie, les Philippines, la Thaïlande et le Vietnam parmi les pays émergents intégrés appelés « tigres ».",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2403,7 +2403,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g9a_4",
     "matiere": "Géographie",
     "theme": "Leçon 9 · Les facteurs d’émergence de l’Asie-Pacifique",
-    "question": "Quel détroit Singapour contrôle-t-il, selon le fascicule ?",
+    "question": "Quel détroit Singapour contrôle-t-il, selon le cours ?",
     "options": [
       "Le détroit de Malacca",
       "Le détroit de Gibraltar",
@@ -2411,7 +2411,7 @@ window.LOCAL_QUESTIONS = [
       "Le détroit de Magellan"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule souligne la position stratégique de Singapour, qui contrôle le détroit de Malacca et une route maritime reliant l’Europe et le Moyen-Orient.",
+    "explication": "Le cours souligne la position stratégique de Singapour, qui contrôle le détroit de Malacca et une route maritime reliant l’Europe et le Moyen-Orient.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2419,7 +2419,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g9a_5",
     "matiere": "Géographie",
     "theme": "Leçon 9 · Les facteurs d’émergence de l’Asie-Pacifique",
-    "question": "Quelle part de la superficie de l’Asie-Pacifique est couverte par les montagnes et les plateaux selon le fascicule ?",
+    "question": "Quelle part de la superficie de l’Asie-Pacifique est couverte par les montagnes et les plateaux selon le cours ?",
     "options": [
       "65 %",
       "20 %",
@@ -2427,7 +2427,7 @@ window.LOCAL_QUESTIONS = [
       "90 %"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule indique que les montagnes et les plateaux couvrent 65 % de la superficie, ce qui réduit l’étendue des terres cultivables.",
+    "explication": "Le cours indique que les montagnes et les plateaux couvrent 65 % de la superficie, ce qui réduit l’étendue des terres cultivables.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2435,7 +2435,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g15a_1",
     "matiere": "Géographie",
     "theme": "Leçon 15 · Développement du continent africain",
-    "question": "Quel est l’objectif principal de la ZLECAf selon le fascicule ?",
+    "question": "Quel est l’objectif principal de la ZLECAf selon le cours ?",
     "options": [
       "Supprimer progressivement 90 % des droits de douane sur les marchandises et stimuler les échanges africains",
       "Créer une monnaie unique immédiatement pour tous les pays africains",
@@ -2451,7 +2451,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g15a_2",
     "matiere": "Géographie",
     "theme": "Leçon 15 · Développement du continent africain",
-    "question": "En quelle année la ZLECAf entre-t-elle en vigueur selon le fascicule ?",
+    "question": "En quelle année la ZLECAf entre-t-elle en vigueur selon le cours ?",
     "options": [
       "2021",
       "2015",
@@ -2467,7 +2467,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g15a_3",
     "matiere": "Géographie",
     "theme": "Leçon 15 · Développement du continent africain",
-    "question": "Quel problème ressort du commerce extérieur africain en 2024 dans le tableau du fascicule ?",
+    "question": "Quel problème ressort du commerce extérieur africain en 2024 dans le tableau du cours ?",
     "options": [
       "Un déficit commercial, car les importations dépassent les exportations",
       "Un excédent commercial important",
@@ -2483,7 +2483,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g16a_1",
     "matiere": "Géographie",
     "theme": "Leçon 16 · Milieux naturels et populations du Sénégal",
-    "question": "Quelle est la durée de la saison des pluies au Sénégal selon le résumé du fascicule ?",
+    "question": "Quelle est la durée de la saison des pluies au Sénégal selon le résumé du cours ?",
     "options": [
       "De juillet à octobre",
       "De novembre à juin",
@@ -2491,7 +2491,7 @@ window.LOCAL_QUESTIONS = [
       "De mai à décembre"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule distingue une longue saison sèche de novembre à juin et un hivernage de juillet à octobre.",
+    "explication": "Le cours distingue une longue saison sèche de novembre à juin et un hivernage de juillet à octobre.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2515,7 +2515,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g16a_3",
     "matiere": "Géographie",
     "theme": "Leçon 16 · Milieux naturels et populations du Sénégal",
-    "question": "Quelle proportion de la population sénégalaise a moins de 15 ans en 2024 dans le tableau du fascicule ?",
+    "question": "Quelle proportion de la population sénégalaise a moins de 15 ans en 2024 dans le tableau du cours ?",
     "options": [
       "40,69 %",
       "3,42 %",
@@ -2523,7 +2523,7 @@ window.LOCAL_QUESTIONS = [
       "55,8 %"
     ],
     "bonne_reponse": 0,
-    "explication": "Le tableau sociodémographique du fascicule indique que les 0-14 ans représentent 40,69 % de la population en 2024.",
+    "explication": "Le tableau sociodémographique du cours indique que les 0-14 ans représentent 40,69 % de la population en 2024.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2531,7 +2531,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g17a_1",
     "matiere": "Géographie",
     "theme": "Leçon 17 · La question de l’eau au Sénégal",
-    "question": "Quel est le principal problème de l’eau au Sénégal selon le fascicule ?",
+    "question": "Quel est le principal problème de l’eau au Sénégal selon le cours ?",
     "options": [
       "La disponibilité et la mobilisation des ressources, inégalement réparties",
       "L’absence totale d’eaux souterraines",
@@ -2539,7 +2539,7 @@ window.LOCAL_QUESTIONS = [
       "Une quantité d’eau uniformément insuffisante dans toutes les régions"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule souligne que le potentiel hydrique pourrait couvrir les besoins, mais que les ressources sont inégalement réparties et parfois difficiles à mobiliser.",
+    "explication": "Le cours souligne que le potentiel hydrique pourrait couvrir les besoins, mais que les ressources sont inégalement réparties et parfois difficiles à mobiliser.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2563,7 +2563,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g17a_3",
     "matiere": "Géographie",
     "theme": "Leçon 17 · La question de l’eau au Sénégal",
-    "question": "Quel objectif majeur est associé au barrage de Manantali dans le fascicule ?",
+    "question": "Quel objectif majeur est associé au barrage de Manantali dans le cours ?",
     "options": [
       "Régulariser le débit du fleuve Sénégal et produire de l’électricité",
       "Arrêter la remontée de la langue salée dans le delta",
@@ -2579,7 +2579,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g18a_1",
     "matiere": "Géographie",
     "theme": "Leçon 18 · Les problèmes économiques et les politiques de développement du Sénégal",
-    "question": "Quels sont les trois axes stratégiques du Plan Sénégal émergent présentés dans le fascicule ?",
+    "question": "Quels sont les trois axes stratégiques du Plan Sénégal émergent présentés dans le cours ?",
     "options": [
       "Transformation structurelle et croissance ; capital humain et développement durable ; gouvernance, paix et sécurité",
       "Agriculture ; tourisme ; pêche exclusivement",
@@ -2587,7 +2587,1031 @@ window.LOCAL_QUESTIONS = [
       "Privatisation totale ; fermeture commerciale ; suppression des services publics"
     ],
     "bonne_reponse": 0,
-    "explication": "Le fascicule présente trois axes : transformation structurelle de l’économie et croissance ; capital humain, protection sociale et développement durable ; gouvernance, institutions, paix et sécurité.",
+    "explication": "Le cours présente trois axes : transformation structurelle de l’économie et croissance ; capital humain, protection sociale et développement durable ; gouvernance, institutions, paix et sécurité.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_nc_1",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · II.A Coexistence pacifique et détente",
+    "question": "Quelle conférence de 1955 fait naître les pays non alignés ?",
+    "options": [
+      "Bandung",
+      "Yalta",
+      "Genève",
+      "Potsdam"
+    ],
+    "bonne_reponse": 0,
+    "explication": "De 1953 à 1962, les deux blocs restent rivaux mais évitent la guerre directe : c’est la coexistence pacifique. Première raison : l’équilibre de la terreur. Depuis l’essai soviétique de 1949, les États-Unis n’ont plus le monopole de l’arme atomique ; une guerre directe détruirait les deux camps. Deuxième raison : les changements politiques, avec la mort de Staline (1953), Khrouchtchev qui défend la coexistence des deux systèmes et Eisenhower qui veut préserver la paix.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_1",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Quand l’Allemagne nazie capitule-t-elle ?",
+    "options": [
+      "Le 8 mai 1945",
+      "Le 2 septembre 1945",
+      "Le 6 juin 1944",
+      "Le 9 août 1945"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_2",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Combien de morts la Seconde Guerre mondiale a-t-elle faits ?",
+    "options": [
+      "50 à 60 millions",
+      "5 à 6 millions",
+      "15 à 20 millions",
+      "100 à 120 millions"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La Seconde Guerre mondiale est le conflit le plus meurtrier de l’histoire : 50 à 60 millions de morts. Cela s’explique par les progrès de la technologie militaire, les bombardements massifs, l’usage de la science à des fins de guerre (bombe atomique, gazage des Juifs), la durée (6 ans) et l’extension des combats sur trois continents. Elle laisse un déséquilibre entre hommes et femmes, une espérance de vie en recul et, dans certains pays, une politique de baby-boom.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_3",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Quel pays voit son PNB chuter de 48 % ?",
+    "options": [
+      "Les Pays-Bas",
+      "La France",
+      "L’URSS",
+      "La Grande-Bretagne"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Sur le plan matériel, la guerre coûte environ 1000 milliards de dépenses militaires et 2000 milliards de dégâts. Usines et voies de communication détruites paralysent les échanges et font chuter la production : le PNB baisse de 48 % aux Pays-Bas, 46 % en Italie, 44 % en France, 13 % en URSS et 9 % en Grande-Bretagne. L’Europe est endettée et subit l’inflation, alors que les États-Unis, le Canada, l’Afrique du Sud et l’URSS en profitent.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_4",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Quels accords de 1944 réorganisent le système monétaire international ?",
+    "options": [
+      "Bretton Woods",
+      "Yalta",
+      "Potsdam",
+      "Dumbarton Oaks"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Ils créent la BIRD et le FMI. Sur le plan matériel, la guerre coûte environ 1000 milliards de dépenses militaires et 2000 milliards de dégâts. Usines et voies de communication détruites paralysent les échanges et font chuter la production : le PNB baisse de 48 % aux Pays-Bas, 46 % en Italie, 44 % en France, 13 % en URSS et 9 % en Grande-Bretagne. L’Europe est endettée et subit l’inflation, alors que les États-Unis, le Canada, l’Afrique du Sud et l’URSS en profitent.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_5",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "À quelle date Hiroshima est-elle bombardée ?",
+    "options": [
+      "Le 6 août 1945",
+      "Le 9 août 1945",
+      "Le 2 septembre 1945",
+      "Le 8 mai 1945"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La guerre bafoue aussi la morale : les camps (Auschwitz, Treblinka, Sobibor, Belzec) exterminent Juifs, Tziganes et Slaves, et les bombes d’Hiroshima (6 août 1945, 130 000 morts) et de Nagasaki (9 août, 70 000 morts) choquent l’opinion. Politiquement, l’Europe, ruinée, perd sa domination au profit des États-Unis et de l’URSS, opposés sur tous les plans ; les colonies réclament leur indépendance.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_6",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Qui qualifie la bombe atomique de « dernier degré de la sauvagerie » ?",
+    "options": [
+      "Albert Camus",
+      "Jean-Paul Sartre",
+      "André Malraux",
+      "Léopold Sédar Senghor"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La Seconde Guerre mondiale est le conflit le plus meurtrier de l’histoire : 50 à 60 millions de morts. Cela s’explique par les progrès de la technologie militaire, les bombardements massifs, l’usage de la science à des fins de guerre (bombe atomique, gazage des Juifs), la durée (6 ans) et l’extension des combats sur trois continents. Elle laisse un déséquilibre entre hommes et femmes, une espérance de vie en recul et, dans certains pays, une politique de baby-boom.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_7",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Que décide la conférence de Téhéran (1943) ?",
+    "options": [
+      "L’ouverture d’un second front à l’Ouest",
+      "La division de Berlin",
+      "Le plan Marshall",
+      "La création de l’OTAN"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_8",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Quelles dates marquent la conférence de Yalta ?",
+    "options": [
+      "Du 4 au 11 février 1945",
+      "Du 17 juillet au 2 août 1945",
+      "Du 28 novembre au 1er décembre 1943",
+      "Juillet 1947"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_9",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Que sont les « 4 D » ?",
+    "options": [
+      "Démilitarisation, dénazification, désindustrialisation, démocratisation",
+      "Défaite, division, dette, désarmement",
+      "Dollar, dette, dépression, déflation",
+      "Décolonisation, développement, droit, démocratie"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La Seconde Guerre mondiale est le conflit le plus meurtrier de l’histoire : 50 à 60 millions de morts. Cela s’explique par les progrès de la technologie militaire, les bombardements massifs, l’usage de la science à des fins de guerre (bombe atomique, gazage des Juifs), la durée (6 ans) et l’extension des combats sur trois continents. Elle laisse un déséquilibre entre hommes et femmes, une espérance de vie en recul et, dans certains pays, une politique de baby-boom.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_10",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Quelle ligne devient la frontière entre l’Allemagne et la Pologne ?",
+    "options": [
+      "La ligne Oder-Neisse",
+      "La ligne Maginot",
+      "Le 38e parallèle",
+      "La ligne Curzon"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_11",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Qui représente les États-Unis, l’URSS et la Grande-Bretagne à Potsdam ?",
+    "options": [
+      "Truman, Staline, Attlee",
+      "Roosevelt, Staline, Churchill",
+      "Truman, Khrouchtchev, Churchill",
+      "Eisenhower, Staline, Attlee"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Sur le plan matériel, la guerre coûte environ 1000 milliards de dépenses militaires et 2000 milliards de dégâts. Usines et voies de communication détruites paralysent les échanges et font chuter la production : le PNB baisse de 48 % aux Pays-Bas, 46 % en Italie, 44 % en France, 13 % en URSS et 9 % en Grande-Bretagne. L’Europe est endettée et subit l’inflation, alors que les États-Unis, le Canada, l’Afrique du Sud et l’URSS en profitent.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_12",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Combien de zones d’occupation en Allemagne et à Berlin ?",
+    "options": [
+      "Quatre",
+      "Deux",
+      "Trois",
+      "Six"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_13",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Quel montant de réparations l’Allemagne doit-elle payer ?",
+    "options": [
+      "20 milliards",
+      "2 milliards",
+      "200 milliards",
+      "1000 milliards"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_h1l_14",
+    "matiere": "Histoire",
+    "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
+    "question": "Quelles sont les deux superpuissances issues de la guerre ?",
+    "options": [
+      "Les États-Unis et l’URSS",
+      "L’Allemagne et le Japon",
+      "La France et le Royaume-Uni",
+      "La Chine et l’Inde"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Sur le plan matériel, la guerre coûte environ 1000 milliards de dépenses militaires et 2000 milliards de dégâts. Usines et voies de communication détruites paralysent les échanges et font chuter la production : le PNB baisse de 48 % aux Pays-Bas, 46 % en Italie, 44 % en France, 13 % en URSS et 9 % en Grande-Bretagne. L’Europe est endettée et subit l’inflation, alors que les États-Unis, le Canada, l’Afrique du Sud et l’URSS en profitent.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_1",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quelle monnaie les Occidentaux introduisent-ils à Berlin-Ouest en 1948 ?",
+    "options": [
+      "Le deutsche mark",
+      "Le franc",
+      "Le rouble",
+      "Le dollar"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La première crise de Berlin montre comment l’Allemagne se coupe en deux. Les Occidentaux réunissent leurs zones et introduisent une nouvelle monnaie, le deutsche mark ; l’URSS s’y oppose et bloque, le 24 juin 1948, les accès à Berlin-Ouest. Les Américains et les Britanniques ravitaillent la ville par un pont aérien. Le blocus échoue et est levé le 12 mai 1949. La division devient officielle : RFA (23 mai 1949, capitale Bonn), RDA (7 octobre 1949, capitale Berlin-Est).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_2",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quand l’URSS lève-t-elle le blocus de Berlin ?",
+    "options": [
+      "Le 12 mai 1949",
+      "Le 24 juin 1948",
+      "Le 13 août 1961",
+      "Le 9 novembre 1989"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La première crise de Berlin montre comment l’Allemagne se coupe en deux. Les Occidentaux réunissent leurs zones et introduisent une nouvelle monnaie, le deutsche mark ; l’URSS s’y oppose et bloque, le 24 juin 1948, les accès à Berlin-Ouest. Les Américains et les Britanniques ravitaillent la ville par un pont aérien. Le blocus échoue et est levé le 12 mai 1949. La division devient officielle : RFA (23 mai 1949, capitale Bonn), RDA (7 octobre 1949, capitale Berlin-Est).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_3",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quand la République populaire de Chine est-elle proclamée ?",
+    "options": [
+      "Le 1er octobre 1949",
+      "Le 7 octobre 1949",
+      "Le 23 mai 1949",
+      "Le 25 juin 1950"
+    ],
+    "bonne_reponse": 0,
+    "explication": "En Asie, la guerre civile chinoise s’achève par la victoire de Mao : la République populaire est proclamée le 1er octobre 1949 et les nationalistes se réfugient à Taïwan. En Indochine, la France combat le Viêt-minh de Hô Chi Minh (1946-1954) ; la guerre devient internationale, car l’URSS et la Chine aident le Viêt-minh et les États-Unis financent la France. Les accords de Genève (juillet 1954) y mettent fin.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_4",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Environ combien de personnes quittent la RDA entre 1949 et 1961 ?",
+    "options": [
+      "2,7 millions",
+      "270 000",
+      "27 millions",
+      "500"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Mais deux crises montrent les limites de ce rapprochement. En 1961, la RDA perd environ 2,7 millions d’habitants partis vers la RFA, souvent des actifs qualifiés : pour arrêter cette hémorragie, elle construit avec l’appui de l’URSS le mur de Berlin (nuit du 12 au 13 août 1961). Les Occidentaux protestent sans intervenir.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_5",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Que décide Kennedy le 22 octobre 1962 ?",
+    "options": [
+      "Une quarantaine navale de Cuba",
+      "L’invasion de Cuba",
+      "Un pont aérien",
+      "Le retrait de l’OTAN"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Mais deux crises montrent les limites de ce rapprochement. En 1961, la RDA perd environ 2,7 millions d’habitants partis vers la RFA, souvent des actifs qualifiés : pour arrêter cette hémorragie, elle construit avec l’appui de l’URSS le mur de Berlin (nuit du 12 au 13 août 1961). Les Occidentaux protestent sans intervenir.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_6",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quels missiles américains sont retirés secrètement de Turquie ?",
+    "options": [
+      "Les Jupiter",
+      "Les Pershing II",
+      "Les SS-20",
+      "Les Scud"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Mais deux crises montrent les limites de ce rapprochement. En 1961, la RDA perd environ 2,7 millions d’habitants partis vers la RFA, souvent des actifs qualifiés : pour arrêter cette hémorragie, elle construit avec l’appui de l’URSS le mur de Berlin (nuit du 12 au 13 août 1961). Les Occidentaux protestent sans intervenir.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_7",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quel traité de 1963 interdit les essais nucléaires dans l’atmosphère, l’espace et sous l’eau ?",
+    "options": [
+      "Le traité de Moscou",
+      "Le TNP",
+      "SALT I",
+      "Le traité de Washington"
+    ],
+    "bonne_reponse": 0,
+    "explication": "De 1962 à 1975, la détente suit cette peur. Elle s’explique par les difficultés de chaque bloc (guerre du Vietnam, indépendance de De Gaulle qui quitte le commandement de l’OTAN en 1966, rupture URSS-Chine, Printemps de Prague écrasé en 1968) et par le coût de la course aux armements. Elle se manifeste par le téléphone rouge (1963), le traité de Moscou (1963), le TNP (1968), SALT I (1972), l’Ostpolitik de Brandt, l’entrée des deux Allemagnes à l’ONU (1973) et les accords d’Helsinki (1975).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_8",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quel traité de décembre 1987 élimine les missiles de portée intermédiaire ?",
+    "options": [
+      "Le traité de Washington",
+      "SALT II",
+      "Le traité de Rome",
+      "Les accords d’Helsinki"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Mikhaïl Gorbatchev arrive au pouvoir en mars 1985 dans un pays en stagnation économique. Il lance la perestroïka (restructuration de l’économie et du système) et la glasnost (transparence, liberté d’expression) et veut réduire les dépenses militaires. Avec Reagan, il signe en décembre 1987 le traité de Washington qui supprime les missiles terrestres de portée intermédiaire.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_9",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quand le mouvement des non-alignés est-il fondé ?",
+    "options": [
+      "À Belgrade, en 1961",
+      "À Bandung, en 1955",
+      "À Genève, en 1954",
+      "À Yalta, en 1945"
+    ],
+    "bonne_reponse": 0,
+    "explication": "De 1953 à 1962, les deux blocs restent rivaux mais évitent la guerre directe : c’est la coexistence pacifique. Première raison : l’équilibre de la terreur. Depuis l’essai soviétique de 1949, les États-Unis n’ont plus le monopole de l’arme atomique ; une guerre directe détruirait les deux camps. Deuxième raison : les changements politiques, avec la mort de Staline (1953), Khrouchtchev qui défend la coexistence des deux systèmes et Eisenhower qui veut préserver la paix.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_10",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quand Gorbatchev démissionne-t-il, mettant fin à l’URSS ?",
+    "options": [
+      "Le 25 décembre 1991",
+      "Le 9 novembre 1989",
+      "Le 3 octobre 1990",
+      "Le 14 mai 1955"
+    ],
+    "bonne_reponse": 0,
+    "explication": "À partir de 1989, les régimes communistes d’Europe de l’Est s’effondrent : le mur de Berlin tombe le 9 novembre 1989 et l’Allemagne est réunifiée le 3 octobre 1990. Le CAEM (juin 1991) et le pacte de Varsovie (juillet 1991) sont dissous. Dans l’URSS elle-même, des républiques proclament leur indépendance ; Gorbatchev démissionne le 25 décembre 1991 et l’URSS disparaît le lendemain. Le monde n’est plus bipolaire : les États-Unis restent la seule superpuissance.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_11",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quand la guerre civile grecque a-t-elle lieu ?",
+    "options": [
+      "De 1946 à 1949",
+      "De 1939 à 1945",
+      "De 1950 à 1953",
+      "De 1961 à 1962"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Entre 1947 et 1953, la guerre froide se manifeste par des crises où chaque Grand soutient un camp sans s’affronter directement. En Europe, la Grèce connaît une guerre civile (1946-1949) : les communistes sont battus par le gouvernement aidé par Londres puis Washington, ce qui est un succès pour l’Ouest. En février 1948, le coup de Prague place la Tchécoslovaquie sous contrôle communiste, donc dans le bloc soviétique. La Yougoslavie de Tito, elle, refuse de dépendre de Moscou et est exclue du Kominform.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_12",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Par combien de pays asiatiques la conférence de Bandung est-elle organisée ?",
+    "options": [
+      "Cinq",
+      "Deux",
+      "Dix",
+      "Vingt-neuf"
+    ],
+    "bonne_reponse": 0,
+    "explication": "De 1953 à 1962, les deux blocs restent rivaux mais évitent la guerre directe : c’est la coexistence pacifique. Première raison : l’équilibre de la terreur. Depuis l’essai soviétique de 1949, les États-Unis n’ont plus le monopole de l’arme atomique ; une guerre directe détruirait les deux camps. Deuxième raison : les changements politiques, avec la mort de Staline (1953), Khrouchtchev qui défend la coexistence des deux systèmes et Eisenhower qui veut préserver la paix.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_13",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quand le Kominform est-il dissous ?",
+    "options": [
+      "En 1956",
+      "En 1947",
+      "En 1961",
+      "En 1991"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Chaque camp organise sa riposte. Le 12 mars 1947, Truman annonce le containment (endiguement) : il faut empêcher le communisme de sétendre, et l’aide va d’abord à la Grèce et à la Turquie. À l’intérieur, McCarthy mène à partir de 1950 une chasse aux communistes (maccarthysme). L’URSS répond en créant le Kominform (septembre 1947) pour coordonner les partis communistes et par la doctrine Jdanov, qui oppose un camp « impérialiste » à un camp « démocratique ».",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_14",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quel pays réalise son premier essai nucléaire en 1960 ?",
+    "options": [
+      "La France",
+      "Le Royaume-Uni",
+      "La Chine",
+      "L’URSS"
+    ],
+    "bonne_reponse": 0,
+    "explication": "En Asie, la guerre civile chinoise s’achève par la victoire de Mao : la République populaire est proclamée le 1er octobre 1949 et les nationalistes se réfugient à Taïwan. En Indochine, la France combat le Viêt-minh de Hô Chi Minh (1946-1954) ; la guerre devient internationale, car l’URSS et la Chine aident le Viêt-minh et les États-Unis financent la France. Les accords de Genève (juillet 1954) y mettent fin.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_15",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quel sommet de 1955 réunit États-Unis, URSS, Royaume-Uni et France ?",
+    "options": [
+      "Le sommet de Genève",
+      "Le sommet de Vienne",
+      "Le sommet de Belgrade",
+      "Le sommet de Potsdam"
+    ],
+    "bonne_reponse": 0,
+    "explication": "En Asie, la guerre civile chinoise s’achève par la victoire de Mao : la République populaire est proclamée le 1er octobre 1949 et les nationalistes se réfugient à Taïwan. En Indochine, la France combat le Viêt-minh de Hô Chi Minh (1946-1954) ; la guerre devient internationale, car l’URSS et la Chine aident le Viêt-minh et les États-Unis financent la France. Les accords de Genève (juillet 1954) y mettent fin.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_16",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Où Khrouchtchev rencontre-t-il Kennedy en 1961 ?",
+    "options": [
+      "À Vienne",
+      "À Genève",
+      "À La Havane",
+      "À Moscou"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Cette période se traduit par des accords (armistice de Panmunjom, accords de Genève de 1954), des sommets (Genève 1955, visite de Khrouchtchev aux États-Unis en 1959, rencontre avec Kennedy à Vienne en 1961) et la rivalité scientifique (Spoutnik 1 en 1957).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_17",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quel événement d’avril 1961 est un échec pour Kennedy ?",
+    "options": [
+      "Le débarquement de la baie des Cochons",
+      "Le pont aérien de Berlin",
+      "Le blocus de Cuba",
+      "La guerre de Corée"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Mais deux crises montrent les limites de ce rapprochement. En 1961, la RDA perd environ 2,7 millions d’habitants partis vers la RFA, souvent des actifs qualifiés : pour arrêter cette hémorragie, elle construit avec l’appui de l’URSS le mur de Berlin (nuit du 12 au 13 août 1961). Les Occidentaux protestent sans intervenir.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_18",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Que font les troupes du pacte de Varsovie en août 1968 ?",
+    "options": [
+      "Elles mettent fin au Printemps de Prague",
+      "Elles envahissent l’Afghanistan",
+      "Elles construisent le mur de Berlin",
+      "Elles quittent la Tchécoslovaquie"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Militaire : l’OTAN (4 avril 1949) est l’alliance de l’Ouest autour des États-Unis ; la Grèce et la Turquie la rejoignent en 1952, la RFA en 1955. Les États-Unis ajoutent d’autres pactes pour encercler l’URSS : ANZUS (1951), OTASE (1954), Pacte de Bagdad (1955). À l’Est, le pacte de Varsovie (14 mai 1955) unit l’URSS et ses alliés ; il sert aussi à maintenir la discipline politique dans le bloc.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_19",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quel traité accompagne les accords SALT I en 1972 ?",
+    "options": [
+      "Le traité ABM",
+      "Le TNP",
+      "Le traité de Moscou",
+      "Le traité de Rome"
+    ],
+    "bonne_reponse": 0,
+    "explication": "De 1962 à 1975, la détente suit cette peur. Elle s’explique par les difficultés de chaque bloc (guerre du Vietnam, indépendance de De Gaulle qui quitte le commandement de l’OTAN en 1966, rupture URSS-Chine, Printemps de Prague écrasé en 1968) et par le coût de la course aux armements. Elle se manifeste par le téléphone rouge (1963), le traité de Moscou (1963), le TNP (1968), SALT I (1972), l’Ostpolitik de Brandt, l’entrée des deux Allemagnes à l’ONU (1973) et les accords d’Helsinki (1975).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_20",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quels principes les accords d’Helsinki (1975) consacrent-ils ?",
+    "options": [
+      "La sécurité et la coopération en Europe",
+      "Le désarmement nucléaire total",
+      "La réunification de l’Allemagne",
+      "La fin de l’OTAN"
+    ],
+    "bonne_reponse": 0,
+    "explication": "De 1962 à 1975, la détente suit cette peur. Elle s’explique par les difficultés de chaque bloc (guerre du Vietnam, indépendance de De Gaulle qui quitte le commandement de l’OTAN en 1966, rupture URSS-Chine, Printemps de Prague écrasé en 1968) et par le coût de la course aux armements. Elle se manifeste par le téléphone rouge (1963), le traité de Moscou (1963), le TNP (1968), SALT I (1972), l’Ostpolitik de Brandt, l’entrée des deux Allemagnes à l’ONU (1973) et les accords d’Helsinki (1975).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_21",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Que se passe-t-il à l’ambassade américaine de Téhéran en 1979 ?",
+    "options": [
+      "Une prise d’otages",
+      "Un coup d’État",
+      "Une signature d’accord",
+      "Un sommet Est-Ouest"
+    ],
+    "bonne_reponse": 0,
+    "explication": "En Corée, le pays est divisé au 38e parallèle : le Nord est soutenu par l’URSS (Kim Il-sung), le Sud par les États-Unis (Syngman Rhee). Le 25 juin 1950, le Nord envahit le Sud. Comme l’URSS boycotte alors le Conseil de sécurité, l’ONU condamne l’attaque et envoie une force internationale surtout américaine. La Chine intervient ensuite pour le Nord. Le front se stabilise autour du 38e parallèle et l’armistice de Panmunjom (27 juillet 1953) arrête les combats, mais aucun traité de paix n’est signé.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_22",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quand Ronald Reagan arrive-t-il au pouvoir ?",
+    "options": [
+      "En 1981",
+      "En 1975",
+      "En 1985",
+      "En 1979"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Mikhaïl Gorbatchev arrive au pouvoir en mars 1985 dans un pays en stagnation économique. Il lance la perestroïka (restructuration de l’économie et du système) et la glasnost (transparence, liberté d’expression) et veut réduire les dépenses militaires. Avec Reagan, il signe en décembre 1987 le traité de Washington qui supprime les missiles terrestres de portée intermédiaire.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_23",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quand le Vietnam est-il officiellement réunifié ?",
+    "options": [
+      "En 1976",
+      "En 1954",
+      "En 1975",
+      "En 1989"
+    ],
+    "bonne_reponse": 0,
+    "explication": "De 1962 à 1975, la détente suit cette peur. Elle s’explique par les difficultés de chaque bloc (guerre du Vietnam, indépendance de De Gaulle qui quitte le commandement de l’OTAN en 1966, rupture URSS-Chine, Printemps de Prague écrasé en 1968) et par le coût de la course aux armements. Elle se manifeste par le téléphone rouge (1963), le traité de Moscou (1963), le TNP (1968), SALT I (1972), l’Ostpolitik de Brandt, l’entrée des deux Allemagnes à l’ONU (1973) et les accords d’Helsinki (1975).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_n5_24",
+    "matiere": "Histoire",
+    "theme": "Leçon 2 · Compléments",
+    "question": "Quel traité du 18 avril 1951 crée la CECA ?",
+    "options": [
+      "Le traité de Paris",
+      "Le traité de Rome",
+      "Le traité de Maastricht",
+      "Le traité de Washington"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Il entre en vigueur le 23 juillet 1952 ; le traité de Rome (1957) crée ensuite la CEE. Économie : le plan Marshall (proposé le 5 juin 1947, appliqué de 1948 à 1952) vise deux buts : reconstruire l’Europe, qui devient un partenaire commercial des États-Unis, et affaiblir les partis communistes en améliorant le niveau de vie. Seize pays en profitent et créent l’OECE (avril 1948) pour répartir l’aide. L’URSS refuse et impose ce refus à ses voisins ; elle crée en janvier 1949 le CAEM (COMECON) pour organiser les échanges à l’Est.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_1",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Qui lance le terme globalization ?",
+    "options": [
+      "Théodore Levitt",
+      "Karl Marx",
+      "Walter Lippmann",
+      "Adam Smith"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_2",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quand débute la mondialisation contemporaine ?",
+    "options": [
+      "Dans les années 1980",
+      "En 1945",
+      "En 1995",
+      "En 1914"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_3",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quel ensemble forme le centre du système-monde ?",
+    "options": [
+      "La Triade",
+      "Les BRICS",
+      "Le G77",
+      "L’OPEP"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_4",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quelles sont les trois monnaies de la Triade ?",
+    "options": [
+      "Dollar, euro, yen",
+      "Dollar, rouble, yuan",
+      "Euro, livre, franc",
+      "Yen, yuan, roupie"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Le centre, c’est la Triade (Amérique du Nord, Europe occidentale, Asie orientale). Sa puissance vient de sa technologie, d’une main-d’œuvre qualifiée, de son poids industriel et commercial, de ses monnaies (dollar, euro, yen) et du pouvoir d’achat de ses habitants ; elle pèse aussi dans les organisations internationales et diffuse sa langue et son mode de vie. Ses faiblesses : manque de matières premières, perte de parts de marché et vieillissement.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_5",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Que regroupe la périphérie intégrée ?",
+    "options": [
+      "Les pays émergents",
+      "Les pays de la Triade",
+      "Les pays les moins avancés uniquement",
+      "Les organisations mafieuses"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Les périphéries sont de deux types. La périphérie intégrée (pays émergents, dont les BRICS) profite de ressources abondantes, d’une main-d’œuvre nombreuse et peu chère et d’une industrialisation avancée, mais reste dépendante des marchés de la Triade. La périphérie marginalisée (Afrique subsaharienne, Amérique latine, Asie centrale) exporte surtout des produits agricoles ou un seul produit minier, souffre de famines, de guerres et de mauvaise gouvernance, et reçoit peu d’investissements.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_6",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quels pays forment les BRICS à l’origine ?",
+    "options": [
+      "Brésil, Russie, Inde, Chine, Afrique du Sud",
+      "Brésil, Rwanda, Irak, Cuba, Syrie",
+      "Bolivie, Russie, Inde, Corée, Suède",
+      "Belgique, Roumanie, Italie, Chine, Sénégal"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Les périphéries sont de deux types. La périphérie intégrée (pays émergents, dont les BRICS) profite de ressources abondantes, d’une main-d’œuvre nombreuse et peu chère et d’une industrialisation avancée, mais reste dépendante des marchés de la Triade. La périphérie marginalisée (Afrique subsaharienne, Amérique latine, Asie centrale) exporte surtout des produits agricoles ou un seul produit minier, souffre de famines, de guerres et de mauvaise gouvernance, et reçoit peu d’investissements.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_7",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Qu’est-ce qui caractérise la périphérie marginalisée ?",
+    "options": [
+      "Des exportations dominées par un ou quelques produits bruts",
+      "Une forte industrialisation",
+      "Une monnaie mondiale",
+      "Un fort pouvoir d’achat"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Les périphéries sont de deux types. La périphérie intégrée (pays émergents, dont les BRICS) profite de ressources abondantes, d’une main-d’œuvre nombreuse et peu chère et d’une industrialisation avancée, mais reste dépendante des marchés de la Triade. La périphérie marginalisée (Afrique subsaharienne, Amérique latine, Asie centrale) exporte surtout des produits agricoles ou un seul produit minier, souffre de famines, de guerres et de mauvaise gouvernance, et reçoit peu d’investissements.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_8",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quand le GATT est-il signé ?",
+    "options": [
+      "Le 30 octobre 1947",
+      "Le 1er janvier 1995",
+      "En 1980",
+      "En 1992"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_9",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quand l’OMC est-elle créée ?",
+    "options": [
+      "Le 1er janvier 1995",
+      "Le 30 octobre 1947",
+      "En 1944",
+      "En 2001"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_10",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quelle part du PIB mondial les FMN produisent-elles ?",
+    "options": [
+      "Un quart",
+      "Un dixième",
+      "Les trois quarts",
+      "La moitié"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Les facteurs de la mondialisation sont la révolution des transports et des communications (TIC), qui réduit les distances et les coûts, et la baisse des barrières douanières avec le GATT (1947) puis l’OMC (1995). Ses acteurs sont les firmes multinationales (¼ du PIB mondial, ⅔ des échanges et des IDE, délocalisations), les États qui attirent les investissements et les organisations internationales (FMI, Banque mondiale, G7, G20).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_11",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quels sont les acteurs de la mondialisation ?",
+    "options": [
+      "FMN, États, organisations internationales",
+      "Seulement les États",
+      "Seulement les ONG",
+      "Seulement les syndicats"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Les facteurs de la mondialisation sont la révolution des transports et des communications (TIC), qui réduit les distances et les coûts, et la baisse des barrières douanières avec le GATT (1947) puis l’OMC (1995). Ses acteurs sont les firmes multinationales (¼ du PIB mondial, ⅔ des échanges et des IDE, délocalisations), les États qui attirent les investissements et les organisations internationales (FMI, Banque mondiale, G7, G20).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_12",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quelle conséquence les délocalisations ont-elles au Nord ?",
+    "options": [
+      "Une hausse du chômage",
+      "Une baisse des prix de l’énergie",
+      "Plus de main-d’œuvre bon marché",
+      "Une baisse de la population"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Les facteurs de la mondialisation sont la révolution des transports et des communications (TIC), qui réduit les distances et les coûts, et la baisse des barrières douanières avec le GATT (1947) puis l’OMC (1995). Ses acteurs sont les firmes multinationales (¼ du PIB mondial, ⅔ des échanges et des IDE, délocalisations), les États qui attirent les investissements et les organisations internationales (FMI, Banque mondiale, G7, G20).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_g1l_13",
+    "matiere": "Géographie",
+    "theme": "Leçon 1 · Le système-monde",
+    "question": "Quel sommet de 1992 est le premier grand sommet sur l’environnement ?",
+    "options": [
+      "Le sommet de la Terre de Rio",
+      "Le sommet de Bandung",
+      "Le sommet de Yalta",
+      "Le sommet de Davos"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Ses conséquences sont inégales : profits mal répartis, chômage au Nord et bas salaires au Sud, risques financiers, dégradation de l’environnement (gaz à effet de serre, perte de biodiversité) et uniformisation culturelle. Ces inégalités expliquent les contestations des altermondialistes et les sommets sur le climat depuis Rio (1992).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_1",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Quelle organisation précède l’ONU ?",
+    "options": [
+      "La Société des Nations",
+      "L’OTAN",
+      "L’OUA",
+      "La CEE"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Pourquoi créer l’ONU ? Après la Première Guerre mondiale, la SDN (1919) n’avait pas su empêcher une nouvelle guerre. Pendant la Seconde, les Alliés préparent donc une organisation plus solide : Charte de l’Atlantique (1941), Déclaration des Nations Unies (1er janvier 1942), Téhéran (1943), Dumbarton Oaks (1944), puis Yalta (1945), qui en précise les bases.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_2",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Quand la Charte de l’ONU est-elle signée à San Francisco ?",
+    "options": [
+      "Le 26 juin 1945",
+      "Le 24 octobre 1945",
+      "Le 4 avril 1949",
+      "Le 10 décembre 1948"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La Charte est rédigée à San Francisco par 50 États et signée le 26 juin 1945 ; elle entre en vigueur le 24 octobre 1945 avec 51 membres fondateurs. Le siège est à New York. Aujourd’hui l’ONU compte 193 États membres.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_3",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Quand la Charte entre-t-elle en vigueur ?",
+    "options": [
+      "Le 24 octobre 1945",
+      "Le 26 juin 1945",
+      "Le 8 mai 1945",
+      "Le 1er janvier 1942"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La Charte est rédigée à San Francisco par 50 États et signée le 26 juin 1945 ; elle entre en vigueur le 24 octobre 1945 avec 51 membres fondateurs. Le siège est à New York. Aujourd’hui l’ONU compte 193 États membres.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_4",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Où se trouve le siège de l’ONU ?",
+    "options": [
+      "À New York",
+      "À Genève",
+      "À Paris",
+      "À Washington"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La Charte est rédigée à San Francisco par 50 États et signée le 26 juin 1945 ; elle entre en vigueur le 24 octobre 1945 avec 51 membres fondateurs. Le siège est à New York. Aujourd’hui l’ONU compte 193 États membres.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_5",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Combien de membres permanents au Conseil de sécurité ?",
+    "options": [
+      "Cinq",
+      "Trois",
+      "Dix",
+      "Quinze"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Ses organes : l’Assemblée générale réunit tous les États (un État, une voix) ; le Conseil de sécurité, chargé de la paix, compte 15 membres dont 5 permanents disposant d’un droit de veto (États-Unis, Russie, Chine, France, Royaume-Uni) ; le Secrétariat est dirigé par le Secrétaire général ; l’ECOSOC traite des questions économiques et sociales ; la Cour internationale de justice siège à La Haye ; le Conseil de tutelle a suspendu ses travaux en 1994.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_6",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Quels États sont membres permanents ?",
+    "options": [
+      "États-Unis, Russie, Chine, France, Royaume-Uni",
+      "États-Unis, Allemagne, Japon, France, Inde",
+      "Russie, Chine, Inde, Brésil, Afrique du Sud",
+      "États-Unis, Royaume-Uni, Italie, Chine, Japon"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Ses organes : l’Assemblée générale réunit tous les États (un État, une voix) ; le Conseil de sécurité, chargé de la paix, compte 15 membres dont 5 permanents disposant d’un droit de veto (États-Unis, Russie, Chine, France, Royaume-Uni) ; le Secrétariat est dirigé par le Secrétaire général ; l’ECOSOC traite des questions économiques et sociales ; la Cour internationale de justice siège à La Haye ; le Conseil de tutelle a suspendu ses travaux en 1994.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_7",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Que permet le droit de veto ?",
+    "options": [
+      "À un membre permanent de bloquer une résolution",
+      "D’exclure un État de l’ONU",
+      "De voter le budget",
+      "De nommer le Secrétaire général seul"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Ses objectifs : maintenir la paix et la sécurité, développer des relations amicales fondées sur l’égalité et le droit des peuples à disposer d’eux-mêmes, coopérer dans les domaines économique, social, culturel et humanitaire, et promouvoir les droits de l’homme. Ses réalisations : Déclaration universelle des droits de l’homme (1948), soutien à la décolonisation (résolution 1514 de 1960), Casques bleus, action sanitaire et éducative, Agenda 2030 (2015).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_8",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Quel organe juridique siège à La Haye ?",
+    "options": [
+      "La Cour internationale de justice",
+      "Le Conseil de tutelle",
+      "L’ECOSOC",
+      "L’Assemblée générale"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Ses organes : l’Assemblée générale réunit tous les États (un État, une voix) ; le Conseil de sécurité, chargé de la paix, compte 15 membres dont 5 permanents disposant d’un droit de veto (États-Unis, Russie, Chine, France, Royaume-Uni) ; le Secrétariat est dirigé par le Secrétaire général ; l’ECOSOC traite des questions économiques et sociales ; la Cour internationale de justice siège à La Haye ; le Conseil de tutelle a suspendu ses travaux en 1994.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_9",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Quand la Déclaration universelle des droits de l’homme est-elle adoptée ?",
+    "options": [
+      "Le 10 décembre 1948",
+      "Le 26 juin 1945",
+      "En 1960",
+      "En 1991"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Ses objectifs : maintenir la paix et la sécurité, développer des relations amicales fondées sur l’égalité et le droit des peuples à disposer d’eux-mêmes, coopérer dans les domaines économique, social, culturel et humanitaire, et promouvoir les droits de l’homme. Ses réalisations : Déclaration universelle des droits de l’homme (1948), soutien à la décolonisation (résolution 1514 de 1960), Casques bleus, action sanitaire et éducative, Agenda 2030 (2015).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_10",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Qui sont les Casques bleus ?",
+    "options": [
+      "Les forces de maintien de la paix de l’ONU",
+      "L’armée permanente de l’ONU",
+      "La police de l’OTAN",
+      "Les gardes de la CIJ"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Ses objectifs : maintenir la paix et la sécurité, développer des relations amicales fondées sur l’égalité et le droit des peuples à disposer d’eux-mêmes, coopérer dans les domaines économique, social, culturel et humanitaire, et promouvoir les droits de l’homme. Ses réalisations : Déclaration universelle des droits de l’homme (1948), soutien à la décolonisation (résolution 1514 de 1960), Casques bleus, action sanitaire et éducative, Agenda 2030 (2015).",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_11",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Combien d’États membres compte l’ONU aujourd’hui ?",
+    "options": [
+      "193",
+      "51",
+      "120",
+      "250"
+    ],
+    "bonne_reponse": 0,
+    "explication": "La Charte est rédigée à San Francisco par 50 États et signée le 26 juin 1945 ; elle entre en vigueur le 24 octobre 1945 avec 51 membres fondateurs. Le siège est à New York. Aujourd’hui l’ONU compte 193 États membres.",
+    "annee": null,
+    "niveau": "Terminale"
+  },
+  {
+    "id": "app_onu_12",
+    "matiere": "Histoire",
+    "theme": "Dossier · L’ONU",
+    "question": "Quelle est une limite majeure de l’action de l’ONU ?",
+    "options": [
+      "Le veto qui paralyse le Conseil de sécurité",
+      "L’absence de siège",
+      "L’absence de Charte",
+      "Le manque de membres"
+    ],
+    "bonne_reponse": 0,
+    "explication": "Ses limites : le veto paralyse souvent le Conseil de sécurité ; l’ONU n’a pas d’armée propre et dépend des États ; elle a échoué à prévenir certaines tragédies (Rwanda 1994, Srebrenica 1995) ; la composition du Conseil est contestée, l’Afrique réclamant un siège permanent.",
     "annee": null,
     "niveau": "Terminale"
   }
