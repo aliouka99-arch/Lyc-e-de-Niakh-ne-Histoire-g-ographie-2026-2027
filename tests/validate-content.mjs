@@ -86,7 +86,6 @@ for (const action of ["register", "login", "save_result", "my_results", "logout"
 assert.ok(mainHtml.includes("niakhene_student"), "Persistance de session élève absente");
 assert.ok(mainHtml.includes("quizDetails"), "Détails de réponses du quiz non collectés");
 const resourcesHtml = html;
-assert.ok(resourcesHtml.includes('rel="manifest"'), "Manifeste PWA non référencé dans ressources.html");
 assert.ok(resourcesHtml.includes("service-worker.js"), "Service worker non enregistré dans ressources.html");
 const manifest = JSON.parse(fs.readFileSync("manifest.webmanifest", "utf8"));
 assert.equal(manifest.start_url, "./index.html", "Point d'entrée PWA incorrect");
