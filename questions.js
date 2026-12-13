@@ -2483,7 +2483,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g16a_1",
     "matiere": "Géographie",
     "theme": "Leçon 16 · Milieux naturels et populations du Sénégal",
-    "question": "Quelle est la durée de la saison des pluies au Sénégal selon le résumé du cours ?",
+    "question": "Quelle période correspond généralement à l’hivernage dans le résumé du cours sur le Sénégal ?",
     "options": [
       "De juillet à octobre",
       "De novembre à juin",
@@ -2491,7 +2491,7 @@ window.LOCAL_QUESTIONS = [
       "De mai à décembre"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours distingue une longue saison sèche de novembre à juin et un hivernage de juillet à octobre.",
+    "explication": "Le résumé du cours situe généralement l’hivernage entre juillet et octobre. Cette période est indicative : le début, la fin et la durée des pluies varient selon les régions et les années. Il ne faut donc pas présenter ces dates comme une règle identique pour tout le territoire.",
     "annee": null,
     "niveau": "Terminale"
   },
