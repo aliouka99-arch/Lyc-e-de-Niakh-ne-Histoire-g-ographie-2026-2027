@@ -2739,15 +2739,15 @@ window.LOCAL_QUESTIONS = [
     "id": "app_h1l_9",
     "matiere": "Histoire",
     "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
-    "question": "Que sont les « 4 D » ?",
+    "question": "Quels sont les quatre grands principes de la politique alliée envers l’Allemagne après 1945, souvent appelés les « 4 D » ?",
     "options": [
-      "Démilitarisation, dénazification, désindustrialisation, démocratisation",
+      "Démilitarisation, dénazification, démocratisation et décentralisation",
       "Défaite, division, dette, désarmement",
       "Dollar, dette, dépression, déflation",
       "Décolonisation, développement, droit, démocratie"
     ],
     "bonne_reponse": 0,
-    "explication": "Les « 4 D » désignent les principes appliqués à l’Allemagne après 1945 : démilitarisation, dénazification, démocratisation et décartellisation (ou désindustrialisation dans certains résumés scolaires). Il faut conserver la formulation exacte du cours de référence.",
+    "explication": "Les quatre principes généralement retenus sont la démilitarisation, la dénazification, la démocratisation et la décentralisation. La politique alliée comprend aussi la décartellisation, qui vise à démanteler les concentrations industrielles et économiques ayant soutenu le régime nazi. Il ne faut pas confondre décartellisation et désindustrialisation.",
     "annee": null,
     "niveau": "Terminale"
   },
