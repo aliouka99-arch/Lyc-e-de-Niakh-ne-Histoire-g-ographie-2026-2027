@@ -2403,15 +2403,15 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g9a_4",
     "matiere": "Géographie",
     "theme": "Leçon 9 · Les facteurs d’émergence de l’Asie-Pacifique",
-    "question": "Quel détroit Singapour contrôle-t-il, selon le cours ?",
+    "question": "Quelle position stratégique Singapour occupe-t-il par rapport au détroit de Malacca ?",
     "options": [
-      "Le détroit de Malacca",
-      "Le détroit de Gibraltar",
-      "Le détroit de Béring",
-      "Le détroit de Magellan"
+      "Il est situé à proximité de l’extrémité sud du détroit, sur une grande route maritime internationale",
+      "Il se trouve à l’extrémité nord du détroit, dans la mer d’Andaman",
+      "Il est situé à l’entrée occidentale du détroit de Gibraltar",
+      "Il contrôle seul l’ensemble du détroit de Malacca"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours souligne la position stratégique de Singapour, qui contrôle le détroit de Malacca et une route maritime reliant l’Europe et le Moyen-Orient.",
+    "explication": "Singapour occupe une position stratégique près de l’extrémité sud du détroit de Malacca et du détroit de Singapour. Le détroit de Malacca est bordé par plusieurs États, notamment l’Indonésie, la Malaisie et Singapour : il est donc inexact d’affirmer que Singapour le contrôle seul.",
     "annee": null,
     "niveau": "Terminale"
   },
