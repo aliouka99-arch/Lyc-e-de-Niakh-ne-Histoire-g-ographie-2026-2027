@@ -659,7 +659,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_nd_3",
     "matiere": "Histoire",
     "theme": "Leçon 2 · II.B Guerre fraîche et fin de la bipolarisation",
-    "question": "Quel dirigeant renverse le Shah d’Iran en 1979 ?",
+    "question": "Quelle figure religieuse devient le principal dirigeant de la révolution iranienne en 1979 ?",
     "options": [
       "L’ayatollah Khomeiny",
       "Nasser",
@@ -667,7 +667,7 @@ window.LOCAL_QUESTIONS = [
       "Saddam Hussein"
     ],
     "bonne_reponse": 0,
-    "explication": "La révolution iranienne de 1979 renverse le Shah Mohammad Reza Pahlavi et conduit au retour de l’ayatollah Rouhollah Khomeiny.",
+    "explication": "L’ayatollah Rouhollah Khomeiny devient la figure centrale de la révolution iranienne de 1979 et prend la tête de la nouvelle République islamique après le départ du Shah.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -1043,7 +1043,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_h3_3",
     "matiere": "Histoire",
     "theme": "La décolonisation",
-    "question": "Quelle bataille de 1954 met fin à la présence française en Indochine ?",
+    "question": "Quelle bataille de 1954 précipite la fin de la guerre française d’Indochine ?",
     "options": [
       "Diên Biên Phu",
       "Hanoï",
@@ -1051,7 +1051,7 @@ window.LOCAL_QUESTIONS = [
       "Verdun"
     ],
     "bonne_reponse": 0,
-    "explication": "La défaite française de Diên Biên Phu en mai 1954 précipite la fin de la guerre d’Indochine. Les accords de Genève de juillet 1954 organisent notamment la division provisoire du Vietnam au 17e parallèle.",
+    "explication": "La défaite française de Diên Biên Phu, en mai 1954, précipite la fin de la guerre d’Indochine et ouvre la voie aux accords de Genève de juillet 1954.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2131,7 +2131,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g16_2",
     "matiere": "Géographie",
     "theme": "Leçon 16 · Milieux naturels et populations du Sénégal",
-    "question": "Quelles régions sont présentées comme faiblement peuplées, voire comme des « déserts humains » ?",
+    "question": "Quels espaces du Sénégal oriental sont présentés dans le cours comme faiblement peuplés ?",
     "options": [
       "Tambacounda, Bakel et Kédougou",
       "Dakar, Thiès et Diourbel",
@@ -2139,7 +2139,7 @@ window.LOCAL_QUESTIONS = [
       "Saint-Louis, Louga et Thiès"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours qualifie les régions de Tambacounda, Bakel et Kédougou de presque « déserts humains », en raison de leurs faibles densités.",
+    "explication": "Le cours cite Tambacounda, Bakel et Kédougou pour illustrer les faibles densités de l’Est du Sénégal. Attention : Bakel est un département de la région de Tambacounda, et non une région administrative.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2595,7 +2595,7 @@ window.LOCAL_QUESTIONS = [
     "id": "app_nc_1",
     "matiere": "Histoire",
     "theme": "Leçon 2 · II.A Coexistence pacifique et détente",
-    "question": "Quelle conférence de 1955 fait naître les pays non alignés ?",
+    "question": "Quelle conférence afro-asiatique de 1955 pose les bases du non-alignement ?",
     "options": [
       "Bandung",
       "Yalta",
@@ -2603,7 +2603,7 @@ window.LOCAL_QUESTIONS = [
       "Potsdam"
     ],
     "bonne_reponse": 0,
-    "explication": "La conférence afro-asiatique de Bandung se tient en avril 1955 en Indonésie. Elle rassemble 29 pays d’Afrique et d’Asie et affirme des principes de souveraineté, de coopération et de coexistence pacifique. Elle contribue à préparer le non-alignement, officiellement organisé à Belgrade en 1961.",
+    "explication": "La conférence de Bandung, tenue en avril 1955, rassemble 29 pays d’Afrique et d’Asie et affirme des principes de souveraineté et de coopération. Le Mouvement des non-alignés est officiellement fondé à Belgrade en 1961.",
     "annee": null,
     "niveau": "Terminale"
   },
