@@ -27,7 +27,7 @@ window.LOCAL_QUESTIONS = [
       "14 mai 1955"
     ],
     "bonne_reponse": 0,
-    "explication": "La doctrine Truman soutient d’abord la Grèce et la Turquie.",
+    "explication": "Le 12 mars 1947, le président Harry Truman expose devant le Congrès une politique d’aide à la Grèce et à la Turquie pour empêcher leur passage dans le camp communiste. Cette orientation devient la doctrine de l’endiguement.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -91,7 +91,7 @@ window.LOCAL_QUESTIONS = [
       "125 milliards de dollars"
     ],
     "bonne_reponse": 0,
-    "explication": "16 pays européens en bénéficient.",
+    "explication": "Le programme d’aide américain mis en œuvre de 1948 à 1952 représente environ 13 milliards de dollars courants (souvent arrondis à 12,5 ou 13 milliards selon les sources et les conversions retenues). Seize pays européens en bénéficient.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -267,7 +267,7 @@ window.LOCAL_QUESTIONS = [
       "La Pologne"
     ],
     "bonne_reponse": 0,
-    "explication": "Son premier chancelier est Konrad Adenauer.",
+    "explication": "La République fédérale d’Allemagne (RFA), créée le 23 mai 1949 dans les zones occidentales, a pour capitale Bonn. Konrad Adenauer en devient le premier chancelier.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -475,7 +475,7 @@ window.LOCAL_QUESTIONS = [
       "La réunification"
     ],
     "bonne_reponse": 0,
-    "explication": "Dans la nuit du 12 au 13 août 1961, les autorités est-allemandes construisent le mur qui sépare Berlin-Est des secteurs occidentaux.",
+    "explication": "Le mur de Berlin commence à être érigé dans la nuit du 12 au 13 août 1961 par les autorités de la RDA, avec le soutien soviétique. Il ferme la frontière entre Berlin-Est et les secteurs occidentaux.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -539,7 +539,7 @@ window.LOCAL_QUESTIONS = [
       "Par un pont aérien"
     ],
     "bonne_reponse": 0,
-    "explication": "Kennedy annonce le 22 octobre 1962 une quarantaine navale visant les navires transportant des armes offensives vers Cuba, afin d’obtenir le retrait des missiles soviétiques.",
+    "explication": "Le 22 octobre 1962, John F. Kennedy annonce une « quarantaine » navale autour de Cuba pour empêcher l’arrivée de nouveaux armements soviétiques. Le terme quarantaine est employé officiellement plutôt que blocus.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -603,7 +603,7 @@ window.LOCAL_QUESTIONS = [
       "Imre Nagy"
     ],
     "bonne_reponse": 0,
-    "explication": "Alexandre Dubček dirige le Parti communiste tchécoslovaque et porte les réformes du Printemps de Prague en 1968. L’intervention soviétique y met fin en août.",
+    "explication": "Willy Brandt, chancelier de la RFA à partir de 1969, mène l’Ostpolitik, une politique de rapprochement et de normalisation des relations avec l’Europe de l’Est et la RDA.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -827,7 +827,7 @@ window.LOCAL_QUESTIONS = [
       "San Francisco"
     ],
     "bonne_reponse": 0,
-    "explication": "Elle organise l’après-guerre en Europe.",
+    "explication": "L’Allemagne nazie capitule sans condition le 8 mai 1945. Cette date marque la fin de la Seconde Guerre mondiale en Europe ; la guerre se poursuit encore dans le Pacifique.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -1115,7 +1115,7 @@ window.LOCAL_QUESTIONS = [
       "Patrice Lumumba"
     ],
     "bonne_reponse": 0,
-    "explication": "La Gold Coast devient le Ghana.",
+    "explication": "Kwame Nkrumah dirige le mouvement indépendantiste de la Gold Coast. Le territoire devient indépendant le 6 mars 1957 et prend le nom de Ghana.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2603,7 +2603,7 @@ window.LOCAL_QUESTIONS = [
       "Potsdam"
     ],
     "bonne_reponse": 0,
-    "explication": "De 1953 à 1962, les deux blocs restent rivaux mais évitent la guerre directe : c’est la coexistence pacifique. Première raison : l’équilibre de la terreur. Depuis l’essai soviétique de 1949, les États-Unis n’ont plus le monopole de l’arme atomique ; une guerre directe détruirait les deux camps. Deuxième raison : les changements politiques, avec la mort de Staline (1953), Khrouchtchev qui défend la coexistence des deux systèmes et Eisenhower qui veut préserver la paix.",
+    "explication": "La conférence afro-asiatique de Bandung se tient en avril 1955 en Indonésie. Elle rassemble 29 pays d’Afrique et d’Asie et affirme des principes de souveraineté, de coopération et de coexistence pacifique. Elle contribue à préparer le non-alignement, officiellement organisé à Belgrade en 1961.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2619,7 +2619,7 @@ window.LOCAL_QUESTIONS = [
       "Le 9 août 1945"
     ],
     "bonne_reponse": 0,
-    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "explication": "L’Allemagne nazie capitule le 8 mai 1945. Cette capitulation met fin à la guerre en Europe, mais pas encore à la guerre contre le Japon en Asie-Pacifique.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2635,7 +2635,7 @@ window.LOCAL_QUESTIONS = [
       "100 à 120 millions"
     ],
     "bonne_reponse": 0,
-    "explication": "La Seconde Guerre mondiale est le conflit le plus meurtrier de l’histoire : 50 à 60 millions de morts. Cela s’explique par les progrès de la technologie militaire, les bombardements massifs, l’usage de la science à des fins de guerre (bombe atomique, gazage des Juifs), la durée (6 ans) et l’extension des combats sur trois continents. Elle laisse un déséquilibre entre hommes et femmes, une espérance de vie en recul et, dans certains pays, une politique de baby-boom.",
+    "explication": "Les estimations du bilan humain de la Seconde Guerre mondiale varient selon les méthodes de calcul. Un ordre de grandeur couramment retenu est de 50 à 60 millions de morts, civils et militaires confondus.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2651,7 +2651,7 @@ window.LOCAL_QUESTIONS = [
       "La Grande-Bretagne"
     ],
     "bonne_reponse": 0,
-    "explication": "Sur le plan matériel, la guerre coûte environ 1000 milliards de dépenses militaires et 2000 milliards de dégâts. Usines et voies de communication détruites paralysent les échanges et font chuter la production : le PNB baisse de 48 % aux Pays-Bas, 46 % en Italie, 44 % en France, 13 % en URSS et 9 % en Grande-Bretagne. L’Europe est endettée et subit l’inflation, alors que les États-Unis, le Canada, l’Afrique du Sud et l’URSS en profitent.",
+    "explication": "Les données du cours attribuent aux Pays-Bas une baisse de 48 % du PNB. Ce chiffre est une statistique de référence du document pédagogique ; il doit être conservé avec sa source et sa période pour éviter de le généraliser.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2699,7 +2699,7 @@ window.LOCAL_QUESTIONS = [
       "Léopold Sédar Senghor"
     ],
     "bonne_reponse": 0,
-    "explication": "La Seconde Guerre mondiale est le conflit le plus meurtrier de l’histoire : 50 à 60 millions de morts. Cela s’explique par les progrès de la technologie militaire, les bombardements massifs, l’usage de la science à des fins de guerre (bombe atomique, gazage des Juifs), la durée (6 ans) et l’extension des combats sur trois continents. Elle laisse un déséquilibre entre hommes et femmes, une espérance de vie en recul et, dans certains pays, une politique de baby-boom.",
+    "explication": "Albert Camus condamne les bombardements atomiques d’Hiroshima et de Nagasaki dans un éditorial publié dans Combat en août 1945, où il dénonce une nouvelle forme de barbarie. La formule exacte doit être vérifiée dans la source utilisée avant d’être citée entre guillemets.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2715,7 +2715,7 @@ window.LOCAL_QUESTIONS = [
       "La création de l’OTAN"
     ],
     "bonne_reponse": 0,
-    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "explication": "Lors de la conférence de Téhéran, en novembre-décembre 1943, les Alliés conviennent notamment de l’ouverture d’un second front à l’ouest de l’Europe, réalisée avec le débarquement de Normandie en juin 1944.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2731,7 +2731,7 @@ window.LOCAL_QUESTIONS = [
       "Juillet 1947"
     ],
     "bonne_reponse": 0,
-    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "explication": "La conférence de Yalta réunit Roosevelt, Churchill et Staline du 4 au 11 février 1945. Ils discutent notamment de l’occupation de l’Allemagne et de l’organisation de l’après-guerre.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2747,7 +2747,7 @@ window.LOCAL_QUESTIONS = [
       "Décolonisation, développement, droit, démocratie"
     ],
     "bonne_reponse": 0,
-    "explication": "La Seconde Guerre mondiale est le conflit le plus meurtrier de l’histoire : 50 à 60 millions de morts. Cela s’explique par les progrès de la technologie militaire, les bombardements massifs, l’usage de la science à des fins de guerre (bombe atomique, gazage des Juifs), la durée (6 ans) et l’extension des combats sur trois continents. Elle laisse un déséquilibre entre hommes et femmes, une espérance de vie en recul et, dans certains pays, une politique de baby-boom.",
+    "explication": "Les « 4 D » désignent les principes appliqués à l’Allemagne après 1945 : démilitarisation, dénazification, démocratisation et décartellisation (ou désindustrialisation dans certains résumés scolaires). Il faut conserver la formulation exacte du cours de référence.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2763,7 +2763,7 @@ window.LOCAL_QUESTIONS = [
       "La ligne Curzon"
     ],
     "bonne_reponse": 0,
-    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "explication": "La ligne Oder-Neisse est retenue comme frontière occidentale de la Pologne après la guerre. Elle déplace la frontière germano-polonaise vers l’ouest et entraîne d’importants transferts territoriaux et de population.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2779,7 +2779,7 @@ window.LOCAL_QUESTIONS = [
       "Eisenhower, Staline, Attlee"
     ],
     "bonne_reponse": 0,
-    "explication": "Sur le plan matériel, la guerre coûte environ 1000 milliards de dépenses militaires et 2000 milliards de dégâts. Usines et voies de communication détruites paralysent les échanges et font chuter la production : le PNB baisse de 48 % aux Pays-Bas, 46 % en Italie, 44 % en France, 13 % en URSS et 9 % en Grande-Bretagne. L’Europe est endettée et subit l’inflation, alors que les États-Unis, le Canada, l’Afrique du Sud et l’URSS en profitent.",
+    "explication": "À la conférence de Potsdam, les États-Unis sont représentés par Harry Truman, l’URSS par Joseph Staline et le Royaume-Uni par Clement Attlee, qui remplace Churchill après les élections britanniques de juillet 1945.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2795,7 +2795,7 @@ window.LOCAL_QUESTIONS = [
       "Six"
     ],
     "bonne_reponse": 0,
-    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "explication": "À l’issue de la guerre, l’Allemagne et Berlin sont chacune divisées en quatre secteurs d’occupation, administrés respectivement par les États-Unis, l’URSS, le Royaume-Uni et la France.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2811,7 +2811,7 @@ window.LOCAL_QUESTIONS = [
       "1000 milliards"
     ],
     "bonne_reponse": 0,
-    "explication": "Pour régler le conflit, les Alliés se réunissent : Téhéran (1943) décide le second front à l’Ouest et le principe d’une organisation internationale ; Yalta (février 1945) prévoit les zones d’occupation, les 4 D, des élections libres et la ligne Oder-Neisse ; Potsdam (juillet-août 1945) divise l’Allemagne, Berlin et l’Autriche en quatre zones, crée le tribunal de Nuremberg et fixe 20 milliards de réparations ; Paris (1947) règle les questions territoriales, l’URSS gagnant des territoires et le Japon et l’Italie perd",
+    "explication": "À Potsdam, les Alliés prévoient des réparations allemandes principalement prélevées en nature. Le chiffre de 20 milliards de dollars correspond à une estimation souvent reprise dans les cours, mais il ne faut pas le présenter comme un paiement unique fixé et versé en espèces.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2827,7 +2827,7 @@ window.LOCAL_QUESTIONS = [
       "La Chine et l’Inde"
     ],
     "bonne_reponse": 0,
-    "explication": "Sur le plan matériel, la guerre coûte environ 1000 milliards de dépenses militaires et 2000 milliards de dégâts. Usines et voies de communication détruites paralysent les échanges et font chuter la production : le PNB baisse de 48 % aux Pays-Bas, 46 % en Italie, 44 % en France, 13 % en URSS et 9 % en Grande-Bretagne. L’Europe est endettée et subit l’inflation, alors que les États-Unis, le Canada, l’Afrique du Sud et l’URSS en profitent.",
+    "explication": "À la sortie de la Seconde Guerre mondiale, les États-Unis et l’Union soviétique disposent d’une puissance militaire, économique et politique supérieure à celle des autres États. Ils deviennent les deux superpuissances rivales.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2843,7 +2843,7 @@ window.LOCAL_QUESTIONS = [
       "Le dollar"
     ],
     "bonne_reponse": 0,
-    "explication": "La première crise de Berlin montre comment l’Allemagne se coupe en deux. Les Occidentaux réunissent leurs zones et introduisent une nouvelle monnaie, le deutsche mark ; l’URSS s’y oppose et bloque, le 24 juin 1948, les accès à Berlin-Ouest. Les Américains et les Britanniques ravitaillent la ville par un pont aérien. Le blocus échoue et est levé le 12 mai 1949. La division devient officielle : RFA (23 mai 1949, capitale Bonn), RDA (7 octobre 1949, capitale Berlin-Est).",
+    "explication": "En juin 1948, les puissances occidentales introduisent le deutsche Mark dans leurs zones d’occupation occidentales, y compris à Berlin-Ouest. Cette réforme monétaire contribue au déclenchement du blocus soviétique.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2859,7 +2859,7 @@ window.LOCAL_QUESTIONS = [
       "Le 9 novembre 1989"
     ],
     "bonne_reponse": 0,
-    "explication": "La première crise de Berlin montre comment l’Allemagne se coupe en deux. Les Occidentaux réunissent leurs zones et introduisent une nouvelle monnaie, le deutsche mark ; l’URSS s’y oppose et bloque, le 24 juin 1948, les accès à Berlin-Ouest. Les Américains et les Britanniques ravitaillent la ville par un pont aérien. Le blocus échoue et est levé le 12 mai 1949. La division devient officielle : RFA (23 mai 1949, capitale Bonn), RDA (7 octobre 1949, capitale Berlin-Est).",
+    "explication": "L’URSS lève le blocus de Berlin le 12 mai 1949, après près d’un an. Le pont aérien occidental avait permis de ravitailler Berlin-Ouest pendant cette crise.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2875,7 +2875,7 @@ window.LOCAL_QUESTIONS = [
       "Le 25 juin 1950"
     ],
     "bonne_reponse": 0,
-    "explication": "En Asie, la guerre civile chinoise s’achève par la victoire de Mao : la République populaire est proclamée le 1er octobre 1949 et les nationalistes se réfugient à Taïwan. En Indochine, la France combat le Viêt-minh de Hô Chi Minh (1946-1954) ; la guerre devient internationale, car l’URSS et la Chine aident le Viêt-minh et les États-Unis financent la France. Les accords de Genève (juillet 1954) y mettent fin.",
+    "explication": "La République populaire de Chine est proclamée par Mao Zedong le 1er octobre 1949 à Pékin, après la victoire des communistes dans la guerre civile. Les nationalistes du Kuomintang se replient à Taïwan.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2891,7 +2891,7 @@ window.LOCAL_QUESTIONS = [
       "500"
     ],
     "bonne_reponse": 0,
-    "explication": "Mais deux crises montrent les limites de ce rapprochement. En 1961, la RDA perd environ 2,7 millions d’habitants partis vers la RFA, souvent des actifs qualifiés : pour arrêter cette hémorragie, elle construit avec l’appui de l’URSS le mur de Berlin (nuit du 12 au 13 août 1961). Les Occidentaux protestent sans intervenir.",
+    "explication": "Entre 1949 et la fermeture de la frontière en août 1961, environ 2,7 millions d’habitants quittent la RDA pour l’Allemagne de l’Ouest, souvent en passant par Berlin. Cette fuite contribue à la décision de construire le mur.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2907,7 +2907,7 @@ window.LOCAL_QUESTIONS = [
       "Le retrait de l’OTAN"
     ],
     "bonne_reponse": 0,
-    "explication": "Mais deux crises montrent les limites de ce rapprochement. En 1961, la RDA perd environ 2,7 millions d’habitants partis vers la RFA, souvent des actifs qualifiés : pour arrêter cette hémorragie, elle construit avec l’appui de l’URSS le mur de Berlin (nuit du 12 au 13 août 1961). Les Occidentaux protestent sans intervenir.",
+    "explication": "Le 22 octobre 1962, Kennedy annonce une quarantaine navale de Cuba afin d’empêcher l’acheminement de nouveaux armements offensifs soviétiques. Cette décision ouvre la phase la plus tendue de la crise des missiles.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2923,7 +2923,7 @@ window.LOCAL_QUESTIONS = [
       "Les Scud"
     ],
     "bonne_reponse": 0,
-    "explication": "Mais deux crises montrent les limites de ce rapprochement. En 1961, la RDA perd environ 2,7 millions d’habitants partis vers la RFA, souvent des actifs qualifiés : pour arrêter cette hémorragie, elle construit avec l’appui de l’URSS le mur de Berlin (nuit du 12 au 13 août 1961). Les Occidentaux protestent sans intervenir.",
+    "explication": "Dans le règlement de la crise de Cuba, les États-Unis acceptent secrètement de retirer leurs missiles Jupiter installés en Turquie. Ce retrait fait partie des engagements qui accompagnent le retrait des missiles soviétiques de Cuba.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2939,7 +2939,7 @@ window.LOCAL_QUESTIONS = [
       "Le traité de Washington"
     ],
     "bonne_reponse": 0,
-    "explication": "De 1962 à 1975, la détente suit cette peur. Elle s’explique par les difficultés de chaque bloc (guerre du Vietnam, indépendance de De Gaulle qui quitte le commandement de l’OTAN en 1966, rupture URSS-Chine, Printemps de Prague écrasé en 1968) et par le coût de la course aux armements. Elle se manifeste par le téléphone rouge (1963), le traité de Moscou (1963), le TNP (1968), SALT I (1972), l’Ostpolitik de Brandt, l’entrée des deux Allemagnes à l’ONU (1973) et les accords d’Helsinki (1975).",
+    "explication": "Le traité de Moscou, signé le 5 août 1963 par les États-Unis, l’URSS et le Royaume-Uni, interdit les essais nucléaires dans l’atmosphère, l’espace extra-atmosphérique et sous l’eau. Il n’interdit pas les essais souterrains.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2955,7 +2955,7 @@ window.LOCAL_QUESTIONS = [
       "Les accords d’Helsinki"
     ],
     "bonne_reponse": 0,
-    "explication": "Mikhaïl Gorbatchev arrive au pouvoir en mars 1985 dans un pays en stagnation économique. Il lance la perestroïka (restructuration de l’économie et du système) et la glasnost (transparence, liberté d’expression) et veut réduire les dépenses militaires. Avec Reagan, il signe en décembre 1987 le traité de Washington qui supprime les missiles terrestres de portée intermédiaire.",
+    "explication": "Le traité sur les forces nucléaires à portée intermédiaire, signé à Washington le 8 décembre 1987 par Ronald Reagan et Mikhaïl Gorbatchev, prévoit l’élimination d’une catégorie de missiles terrestres américains et soviétiques.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2971,7 +2971,7 @@ window.LOCAL_QUESTIONS = [
       "À Yalta, en 1945"
     ],
     "bonne_reponse": 0,
-    "explication": "De 1953 à 1962, les deux blocs restent rivaux mais évitent la guerre directe : c’est la coexistence pacifique. Première raison : l’équilibre de la terreur. Depuis l’essai soviétique de 1949, les États-Unis n’ont plus le monopole de l’arme atomique ; une guerre directe détruirait les deux camps. Deuxième raison : les changements politiques, avec la mort de Staline (1953), Khrouchtchev qui défend la coexistence des deux systèmes et Eisenhower qui veut préserver la paix.",
+    "explication": "Le Mouvement des non-alignés est officiellement fondé lors de la conférence de Belgrade, en septembre 1961. Bandung, en 1955, en avait préparé les principes et les solidarités.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3011,7 +3011,7 @@ window.LOCAL_QUESTIONS = [
     "id": "app_n5_12",
     "matiere": "Histoire",
     "theme": "Leçon 2 · Compléments",
-    "question": "Par combien de pays asiatiques la conférence de Bandung est-elle organisée ?",
+    "question": "Combien de pays ont lancé l’initiative de la conférence de Bandung en 1955 ?",
     "options": [
       "Cinq",
       "Deux",
@@ -3019,7 +3019,7 @@ window.LOCAL_QUESTIONS = [
       "Vingt-neuf"
     ],
     "bonne_reponse": 0,
-    "explication": "De 1953 à 1962, les deux blocs restent rivaux mais évitent la guerre directe : c’est la coexistence pacifique. Première raison : l’équilibre de la terreur. Depuis l’essai soviétique de 1949, les États-Unis n’ont plus le monopole de l’arme atomique ; une guerre directe détruirait les deux camps. Deuxième raison : les changements politiques, avec la mort de Staline (1953), Khrouchtchev qui défend la coexistence des deux systèmes et Eisenhower qui veut préserver la paix.",
+    "explication": "La conférence de Bandung est organisée à l’initiative de cinq pays : la Birmanie, Ceylan (Sri Lanka), l’Inde, l’Indonésie et le Pakistan. Vingt-quatre autres pays les rejoignent, soit 29 participants au total.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3131,7 +3131,7 @@ window.LOCAL_QUESTIONS = [
       "Le traité de Rome"
     ],
     "bonne_reponse": 0,
-    "explication": "De 1962 à 1975, la détente suit cette peur. Elle s’explique par les difficultés de chaque bloc (guerre du Vietnam, indépendance de De Gaulle qui quitte le commandement de l’OTAN en 1966, rupture URSS-Chine, Printemps de Prague écrasé en 1968) et par le coût de la course aux armements. Elle se manifeste par le téléphone rouge (1963), le traité de Moscou (1963), le TNP (1968), SALT I (1972), l’Ostpolitik de Brandt, l’entrée des deux Allemagnes à l’ONU (1973) et les accords d’Helsinki (1975).",
+    "explication": "Le traité ABM, signé en 1972 en même temps que les accords SALT I, limite les systèmes de missiles antibalistiques. Il vise à préserver la stabilité stratégique en limitant les défenses antimissiles.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3147,7 +3147,7 @@ window.LOCAL_QUESTIONS = [
       "La fin de l’OTAN"
     ],
     "bonne_reponse": 0,
-    "explication": "De 1962 à 1975, la détente suit cette peur. Elle s’explique par les difficultés de chaque bloc (guerre du Vietnam, indépendance de De Gaulle qui quitte le commandement de l’OTAN en 1966, rupture URSS-Chine, Printemps de Prague écrasé en 1968) et par le coût de la course aux armements. Elle se manifeste par le téléphone rouge (1963), le traité de Moscou (1963), le TNP (1968), SALT I (1972), l’Ostpolitik de Brandt, l’entrée des deux Allemagnes à l’ONU (1973) et les accords d’Helsinki (1975).",
+    "explication": "L’Acte final d’Helsinki de 1975 affirme notamment l’inviolabilité des frontières européennes, le non-recours à la force, le respect des droits de l’homme et la coopération entre États. Il constitue un jalon important de la détente.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3179,7 +3179,7 @@ window.LOCAL_QUESTIONS = [
       "En 1979"
     ],
     "bonne_reponse": 0,
-    "explication": "Mikhaïl Gorbatchev arrive au pouvoir en mars 1985 dans un pays en stagnation économique. Il lance la perestroïka (restructuration de l’économie et du système) et la glasnost (transparence, liberté d’expression) et veut réduire les dépenses militaires. Avec Reagan, il signe en décembre 1987 le traité de Washington qui supprime les missiles terrestres de portée intermédiaire.",
+    "explication": "Ronald Reagan devient président des États-Unis le 20 janvier 1981, après avoir remporté l’élection présidentielle de novembre 1980.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3195,7 +3195,7 @@ window.LOCAL_QUESTIONS = [
       "En 1989"
     ],
     "bonne_reponse": 0,
-    "explication": "De 1962 à 1975, la détente suit cette peur. Elle s’explique par les difficultés de chaque bloc (guerre du Vietnam, indépendance de De Gaulle qui quitte le commandement de l’OTAN en 1966, rupture URSS-Chine, Printemps de Prague écrasé en 1968) et par le coût de la course aux armements. Elle se manifeste par le téléphone rouge (1963), le traité de Moscou (1963), le TNP (1968), SALT I (1972), l’Ostpolitik de Brandt, l’entrée des deux Allemagnes à l’ONU (1973) et les accords d’Helsinki (1975).",
+    "explication": "Le Vietnam est officiellement réunifié le 2 juillet 1976 sous le nom de République socialiste du Vietnam, après la victoire du Nord et la fin de la guerre en 1975.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3219,7 +3219,7 @@ window.LOCAL_QUESTIONS = [
     "id": "app_g1l_1",
     "matiere": "Géographie",
     "theme": "Leçon 1 · Le système-monde",
-    "question": "Qui lance le terme globalization ?",
+    "question": "Qui popularise en 1983 l’usage économique du terme « globalization » ?",
     "options": [
       "Théodore Levitt",
       "Karl Marx",
@@ -3227,7 +3227,7 @@ window.LOCAL_QUESTIONS = [
       "Adam Smith"
     ],
     "bonne_reponse": 0,
-    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "explication": "Theodore Levitt popularise l’usage économique du terme « globalization » avec son article « The Globalization of Markets », publié dans la Harvard Business Review en 1983. Il n’a toutefois pas inventé le mot, attesté avant cette date.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3243,7 +3243,7 @@ window.LOCAL_QUESTIONS = [
       "En 1914"
     ],
     "bonne_reponse": 0,
-    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "explication": "Dans la périodisation retenue par le cours, la mondialisation contemporaine s’accélère à partir des années 1980 avec la libéralisation des échanges, les progrès des transports et des télécommunications. Les échanges mondiaux existaient toutefois bien avant cette période.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3259,7 +3259,7 @@ window.LOCAL_QUESTIONS = [
       "L’OPEP"
     ],
     "bonne_reponse": 0,
-    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "explication": "Dans le modèle centre-périphérie présenté dans le cours, la Triade (Amérique du Nord, Europe occidentale et Asie orientale) constitue le principal centre de commandement économique mondial.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3291,7 +3291,7 @@ window.LOCAL_QUESTIONS = [
       "Les organisations mafieuses"
     ],
     "bonne_reponse": 0,
-    "explication": "Les périphéries sont de deux types. La périphérie intégrée (pays émergents, dont les BRICS) profite de ressources abondantes, d’une main-d’œuvre nombreuse et peu chère et d’une industrialisation avancée, mais reste dépendante des marchés de la Triade. La périphérie marginalisée (Afrique subsaharienne, Amérique latine, Asie centrale) exporte surtout des produits agricoles ou un seul produit minier, souffre de famines, de guerres et de mauvaise gouvernance, et reçoit peu d’investissements.",
+    "explication": "Dans le modèle centre-périphérie du cours, la périphérie intégrée regroupe notamment des économies émergentes insérées dans les échanges mondiaux et les chaînes de production, même si leur influence reste inégale face aux grands centres.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3307,7 +3307,7 @@ window.LOCAL_QUESTIONS = [
       "Belgique, Roumanie, Italie, Chine, Sénégal"
     ],
     "bonne_reponse": 0,
-    "explication": "Les périphéries sont de deux types. La périphérie intégrée (pays émergents, dont les BRICS) profite de ressources abondantes, d’une main-d’œuvre nombreuse et peu chère et d’une industrialisation avancée, mais reste dépendante des marchés de la Triade. La périphérie marginalisée (Afrique subsaharienne, Amérique latine, Asie centrale) exporte surtout des produits agricoles ou un seul produit minier, souffre de famines, de guerres et de mauvaise gouvernance, et reçoit peu d’investissements.",
+    "explication": "Les BRICS désignent à l’origine le Brésil, la Russie, l’Inde et la Chine. L’Afrique du Sud rejoint le groupe en 2010 ; elle ne faisait donc pas partie de l’acronyme initial BRIC.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3323,7 +3323,7 @@ window.LOCAL_QUESTIONS = [
       "Un fort pouvoir d’achat"
     ],
     "bonne_reponse": 0,
-    "explication": "Les périphéries sont de deux types. La périphérie intégrée (pays émergents, dont les BRICS) profite de ressources abondantes, d’une main-d’œuvre nombreuse et peu chère et d’une industrialisation avancée, mais reste dépendante des marchés de la Triade. La périphérie marginalisée (Afrique subsaharienne, Amérique latine, Asie centrale) exporte surtout des produits agricoles ou un seul produit minier, souffre de famines, de guerres et de mauvaise gouvernance, et reçoit peu d’investissements.",
+    "explication": "La périphérie marginalisée se caractérise notamment par une insertion limitée et dépendante dans les échanges mondiaux, souvent fondée sur l’exportation de produits agricoles ou de matières premières peu transformées.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3339,7 +3339,7 @@ window.LOCAL_QUESTIONS = [
       "En 1992"
     ],
     "bonne_reponse": 0,
-    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "explication": "Le GATT est signé le 30 octobre 1947 par 23 pays. L’accord entre en vigueur le 1er janvier 1948 et vise à réduire progressivement les obstacles au commerce international.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3355,7 +3355,7 @@ window.LOCAL_QUESTIONS = [
       "En 2001"
     ],
     "bonne_reponse": 0,
-    "explication": "La mondialisation est le processus par lequel toutes les parties du monde sont mises en relation. Les marchés s’intègrent, les économies deviennent interdépendantes et les frontières commerciales s’effacent au nom du libre-échange. Elle débute dans les années 1980, mais elle est hiérarchisée : le monde s’organise en un centre qui domine et des périphéries qui dépendent de lui.",
+    "explication": "L’Organisation mondiale du commerce (OMC) entre en fonction le 1er janvier 1995, à la suite des accords de Marrakech de 1994, qui concluent le cycle de l’Uruguay.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3371,7 +3371,7 @@ window.LOCAL_QUESTIONS = [
       "La moitié"
     ],
     "bonne_reponse": 0,
-    "explication": "Les facteurs de la mondialisation sont la révolution des transports et des communications (TIC), qui réduit les distances et les coûts, et la baisse des barrières douanières avec le GATT (1947) puis l’OMC (1995). Ses acteurs sont les firmes multinationales (¼ du PIB mondial, ⅔ des échanges et des IDE, délocalisations), les États qui attirent les investissements et les organisations internationales (FMI, Banque mondiale, G7, G20).",
+    "explication": "Le chiffre d’un quart du PIB mondial est une estimation parfois utilisée dans les cours pour illustrer le poids des firmes multinationales. Il dépend de la définition retenue et de l’année ; il ne constitue pas une proportion universelle et stable.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3387,7 +3387,7 @@ window.LOCAL_QUESTIONS = [
       "Seulement les syndicats"
     ],
     "bonne_reponse": 0,
-    "explication": "Les facteurs de la mondialisation sont la révolution des transports et des communications (TIC), qui réduit les distances et les coûts, et la baisse des barrières douanières avec le GATT (1947) puis l’OMC (1995). Ses acteurs sont les firmes multinationales (¼ du PIB mondial, ⅔ des échanges et des IDE, délocalisations), les États qui attirent les investissements et les organisations internationales (FMI, Banque mondiale, G7, G20).",
+    "explication": "Les firmes multinationales, les États et les organisations internationales jouent des rôles majeurs dans la mondialisation : les premières organisent la production et les échanges, les États fixent les règles et les organisations encadrent la coopération économique.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3403,7 +3403,7 @@ window.LOCAL_QUESTIONS = [
       "Une baisse de la population"
     ],
     "bonne_reponse": 0,
-    "explication": "Les facteurs de la mondialisation sont la révolution des transports et des communications (TIC), qui réduit les distances et les coûts, et la baisse des barrières douanières avec le GATT (1947) puis l’OMC (1995). Ses acteurs sont les firmes multinationales (¼ du PIB mondial, ⅔ des échanges et des IDE, délocalisations), les États qui attirent les investissements et les organisations internationales (FMI, Banque mondiale, G7, G20).",
+    "explication": "Les délocalisations peuvent entraîner des pertes d’emplois dans certains secteurs industriels des pays d’origine, mais leurs effets sur l’emploi sont variables selon les activités, les territoires et les créations d’emplois associées.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3451,7 +3451,7 @@ window.LOCAL_QUESTIONS = [
       "Le 10 décembre 1948"
     ],
     "bonne_reponse": 0,
-    "explication": "La Charte est rédigée à San Francisco par 50 États et signée le 26 juin 1945 ; elle entre en vigueur le 24 octobre 1945 avec 51 membres fondateurs. Le siège est à New York. Aujourd’hui l’ONU compte 193 États membres.",
+    "explication": "La Charte des Nations unies est signée à San Francisco le 26 juin 1945 par les représentants de 50 États. La Pologne, absente de la conférence, la signe ensuite et devient le 51e membre fondateur.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3467,7 +3467,7 @@ window.LOCAL_QUESTIONS = [
       "Le 1er janvier 1942"
     ],
     "bonne_reponse": 0,
-    "explication": "La Charte est rédigée à San Francisco par 50 États et signée le 26 juin 1945 ; elle entre en vigueur le 24 octobre 1945 avec 51 membres fondateurs. Le siège est à New York. Aujourd’hui l’ONU compte 193 États membres.",
+    "explication": "La Charte des Nations unies entre en vigueur le 24 octobre 1945, après sa ratification par les cinq membres permanents du Conseil de sécurité et la majorité des signataires.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3483,7 +3483,7 @@ window.LOCAL_QUESTIONS = [
       "À Washington"
     ],
     "bonne_reponse": 0,
-    "explication": "La Charte est rédigée à San Francisco par 50 États et signée le 26 juin 1945 ; elle entre en vigueur le 24 octobre 1945 avec 51 membres fondateurs. Le siège est à New York. Aujourd’hui l’ONU compte 193 États membres.",
+    "explication": "Le siège principal de l’Organisation des Nations unies se trouve à New York, aux États-Unis.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3499,7 +3499,7 @@ window.LOCAL_QUESTIONS = [
       "Quinze"
     ],
     "bonne_reponse": 0,
-    "explication": "Ses organes : l’Assemblée générale réunit tous les États (un État, une voix) ; le Conseil de sécurité, chargé de la paix, compte 15 membres dont 5 permanents disposant d’un droit de veto (États-Unis, Russie, Chine, France, Royaume-Uni) ; le Secrétariat est dirigé par le Secrétaire général ; l’ECOSOC traite des questions économiques et sociales ; la Cour internationale de justice siège à La Haye ; le Conseil de tutelle a suspendu ses travaux en 1994.",
+    "explication": "Le Conseil de sécurité de l’ONU compte 15 membres : cinq membres permanents et dix membres élus pour des mandats de deux ans.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3515,7 +3515,7 @@ window.LOCAL_QUESTIONS = [
       "États-Unis, Royaume-Uni, Italie, Chine, Japon"
     ],
     "bonne_reponse": 0,
-    "explication": "Ses organes : l’Assemblée générale réunit tous les États (un État, une voix) ; le Conseil de sécurité, chargé de la paix, compte 15 membres dont 5 permanents disposant d’un droit de veto (États-Unis, Russie, Chine, France, Royaume-Uni) ; le Secrétariat est dirigé par le Secrétaire général ; l’ECOSOC traite des questions économiques et sociales ; la Cour internationale de justice siège à La Haye ; le Conseil de tutelle a suspendu ses travaux en 1994.",
+    "explication": "Les cinq membres permanents du Conseil de sécurité sont la Chine, les États-Unis, la Fédération de Russie, la France et le Royaume-Uni. Ils disposent du droit de veto.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3531,7 +3531,7 @@ window.LOCAL_QUESTIONS = [
       "De nommer le Secrétaire général seul"
     ],
     "bonne_reponse": 0,
-    "explication": "Ses objectifs : maintenir la paix et la sécurité, développer des relations amicales fondées sur l’égalité et le droit des peuples à disposer d’eux-mêmes, coopérer dans les domaines économique, social, culturel et humanitaire, et promouvoir les droits de l’homme. Ses réalisations : Déclaration universelle des droits de l’homme (1948), soutien à la décolonisation (résolution 1514 de 1960), Casques bleus, action sanitaire et éducative, Agenda 2030 (2015).",
+    "explication": "Le droit de veto permet à chacun des cinq membres permanents du Conseil de sécurité de bloquer l’adoption d’une résolution substantielle, même si la majorité des autres membres y est favorable.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3547,7 +3547,7 @@ window.LOCAL_QUESTIONS = [
       "L’Assemblée générale"
     ],
     "bonne_reponse": 0,
-    "explication": "Ses organes : l’Assemblée générale réunit tous les États (un État, une voix) ; le Conseil de sécurité, chargé de la paix, compte 15 membres dont 5 permanents disposant d’un droit de veto (États-Unis, Russie, Chine, France, Royaume-Uni) ; le Secrétariat est dirigé par le Secrétaire général ; l’ECOSOC traite des questions économiques et sociales ; la Cour internationale de justice siège à La Haye ; le Conseil de tutelle a suspendu ses travaux en 1994.",
+    "explication": "La Cour internationale de Justice, principal organe judiciaire de l’ONU, siège à La Haye, aux Pays-Bas.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3563,7 +3563,7 @@ window.LOCAL_QUESTIONS = [
       "En 1991"
     ],
     "bonne_reponse": 0,
-    "explication": "Ses objectifs : maintenir la paix et la sécurité, développer des relations amicales fondées sur l’égalité et le droit des peuples à disposer d’eux-mêmes, coopérer dans les domaines économique, social, culturel et humanitaire, et promouvoir les droits de l’homme. Ses réalisations : Déclaration universelle des droits de l’homme (1948), soutien à la décolonisation (résolution 1514 de 1960), Casques bleus, action sanitaire et éducative, Agenda 2030 (2015).",
+    "explication": "La Déclaration universelle des droits de l’homme est adoptée par l’Assemblée générale de l’ONU le 10 décembre 1948 à Paris.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3579,7 +3579,7 @@ window.LOCAL_QUESTIONS = [
       "Les gardes de la CIJ"
     ],
     "bonne_reponse": 0,
-    "explication": "Ses objectifs : maintenir la paix et la sécurité, développer des relations amicales fondées sur l’égalité et le droit des peuples à disposer d’eux-mêmes, coopérer dans les domaines économique, social, culturel et humanitaire, et promouvoir les droits de l’homme. Ses réalisations : Déclaration universelle des droits de l’homme (1948), soutien à la décolonisation (résolution 1514 de 1960), Casques bleus, action sanitaire et éducative, Agenda 2030 (2015).",
+    "explication": "Les Casques bleus sont des personnels militaires, policiers et civils déployés dans les opérations de maintien de la paix de l’ONU. Ils sont fournis par les États membres.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3595,7 +3595,7 @@ window.LOCAL_QUESTIONS = [
       "250"
     ],
     "bonne_reponse": 0,
-    "explication": "La Charte est rédigée à San Francisco par 50 États et signée le 26 juin 1945 ; elle entre en vigueur le 24 octobre 1945 avec 51 membres fondateurs. Le siège est à New York. Aujourd’hui l’ONU compte 193 États membres.",
+    "explication": "L’ONU compte 193 États membres depuis l’admission du Soudan du Sud en 2011. Ce nombre est toujours celui retenu actuellement.",
     "annee": null,
     "niveau": "Terminale"
   },
