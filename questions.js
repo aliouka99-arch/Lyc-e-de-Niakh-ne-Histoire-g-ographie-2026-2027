@@ -3051,7 +3051,7 @@ window.LOCAL_QUESTIONS = [
       "L’URSS"
     ],
     "bonne_reponse": 0,
-    "explication": "En Asie, la guerre civile chinoise s’achève par la victoire de Mao : la République populaire est proclamée le 1er octobre 1949 et les nationalistes se réfugient à Taïwan. En Indochine, la France combat le Viêt-minh de Hô Chi Minh (1946-1954) ; la guerre devient internationale, car l’URSS et la Chine aident le Viêt-minh et les États-Unis financent la France. Les accords de Genève (juillet 1954) y mettent fin.",
+    "explication": "La France réalise son premier essai nucléaire, nommé Gerboise bleue, le 13 février 1960 dans le Sahara algérien. Elle devient alors la quatrième puissance nucléaire après les États-Unis, l’URSS et le Royaume-Uni.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3067,7 +3067,7 @@ window.LOCAL_QUESTIONS = [
       "Le sommet de Potsdam"
     ],
     "bonne_reponse": 0,
-    "explication": "En Asie, la guerre civile chinoise s’achève par la victoire de Mao : la République populaire est proclamée le 1er octobre 1949 et les nationalistes se réfugient à Taïwan. En Indochine, la France combat le Viêt-minh de Hô Chi Minh (1946-1954) ; la guerre devient internationale, car l’URSS et la Chine aident le Viêt-minh et les États-Unis financent la France. Les accords de Genève (juillet 1954) y mettent fin.",
+    "explication": "Le sommet de Genève de juillet 1955 réunit les dirigeants des États-Unis, de l’URSS, du Royaume-Uni et de la France. Il vise à réduire les tensions de la guerre froide, sans aboutir à un accord majeur.",
     "annee": null,
     "niveau": "Terminale"
   },
