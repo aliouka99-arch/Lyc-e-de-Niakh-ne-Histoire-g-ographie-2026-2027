@@ -3,13 +3,13 @@
 <title>Supports HG Terminales · Édition 2027</title>
 <style>
 body{margin:0;font-family:system-ui,sans-serif;background:#f4f6f5;color:#14231c}
-header{background:#0b5137;color:#fff;padding:14px}header a{color:#ffd66b}h1{font-size:1.2rem;margin:8px 0 2px}
+header{background:#102b46;color:#fff;padding:14px}header a{color:#ffd66b}h1{font-size:1.2rem;margin:8px 0 2px}
 main{max-width:860px;margin:auto;padding:12px}h2{font-size:1.05rem}
 #toc button{display:block;width:100%;text-align:left;padding:11px;margin:6px 0;background:#fff;border:1px solid #cfd8d3;border-radius:8px;font:inherit;color:inherit}
 small{color:#667}.bar{position:sticky;top:0;background:#f4f6f5;padding:8px 0;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.bar button,.bar a{padding:9px 12px;border:0;border-radius:8px;background:#0b5137;color:#fff;font:inherit;text-decoration:none}
+.bar button,.bar a{padding:9px 12px;border:0;border-radius:8px;background:#102b46;color:#fff;font:inherit;text-decoration:none}
 #wrap{overflow:auto}canvas{display:block;background:#fff}[hidden]{display:none!important}
-</style></head><body>
+#num{min-width:60px}</style><link rel="stylesheet" href="ui.css"></head><body>
 <header><a href="index.html">← Accueil</a><h1>Supports Histoire-Géographie Terminales · Édition 2027</h1>
 <div>Conception : Assane Guèye, formateur au CRFPE de Thiès (IA de Thiès)</div></header>
 <main>
@@ -66,4 +66,4 @@ $("back").onclick=()=>{$("reader").hidden=true;$("toc").hidden=false};
 $("prev").onclick=()=>{if(page>1){page--;show()}};
 $("next").onclick=()=>{if(doc&&page<doc.numPages){page++;show()}};
 $("zoom").onclick=()=>{zoom=zoom===1?2:1;show()};
-</script></body></html>
+</script><script src="ui.js"></script></body></html>

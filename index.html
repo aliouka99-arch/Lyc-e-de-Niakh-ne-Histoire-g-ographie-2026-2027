@@ -24,7 +24,7 @@ a{color:#000;text-decoration:none}
 }
 </style>
 <link rel="stylesheet" href="anim.css?v=1">
-</head>
+<link rel="stylesheet" href="ui.css"></head>
 <body>
 <header><div class="wrap">
 <div class="schoolline"><span>Lycée de Niakhène</span><span class="country">Sénégal</span></div>
@@ -128,4 +128,4 @@ fetchQuestions().catch(e=>{$("quizStatus").textContent="Impossible de charger le
 </script>
 <script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(() => {})); }</script>
 <script src="anim.js?v=1"></script>
-</body></html>
+<script src="ui.js"></script></body></html>
