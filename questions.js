@@ -2595,15 +2595,15 @@ window.LOCAL_QUESTIONS = [
     "id": "app_nc_1",
     "matiere": "Histoire",
     "theme": "Leçon 2 · II.A Coexistence pacifique et détente",
-    "question": "Quelle conférence afro-asiatique de 1955 pose les bases du non-alignement ?",
+    "question": "Combien de pays participent à la conférence afro-asiatique de Bandung en 1955 ?",
     "options": [
-      "Bandung",
-      "Yalta",
-      "Genève",
-      "Potsdam"
+      "29",
+      "5",
+      "18",
+      "45"
     ],
     "bonne_reponse": 0,
-    "explication": "La conférence de Bandung, tenue en avril 1955, rassemble 29 pays d’Afrique et d’Asie et affirme des principes de souveraineté et de coopération. Le Mouvement des non-alignés est officiellement fondé à Belgrade en 1961.",
+    "explication": "La conférence de Bandung, tenue en avril 1955, réunit 29 pays d’Afrique et d’Asie. Cinq pays en sont les initiateurs : la Birmanie, Ceylan, l’Inde, l’Indonésie et le Pakistan.",
     "annee": null,
     "niveau": "Terminale"
   },
