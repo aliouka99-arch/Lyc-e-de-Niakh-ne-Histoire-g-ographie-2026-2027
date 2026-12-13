@@ -627,34 +627,34 @@ window.LOCAL_QUESTIONS = [
     "id": "local_nd_1",
     "matiere": "Histoire",
     "theme": "Leçon 2 · II.B Guerre fraîche et fin de la bipolarisation",
-    "question": "Que fait l’armée rouge en 1979 ?",
+    "question": "Quelle intervention militaire l’URSS mène-t-elle en Afghanistan à partir de décembre 1979 ?",
     "options": [
-      "Elle envahit l’Afghanistan",
-      "Elle envahit la Pologne",
-      "Elle quitte Cuba",
-      "Elle prend Berlin"
+      "L’envoi de troupes pour soutenir le régime afghan allié à Moscou",
+      "Une opération pour annexer officiellement l’Afghanistan",
+      "Une intervention aux côtés des États-Unis",
+      "Une mission organisée par l’ONU"
     ],
     "bonne_reponse": 0,
-    "explication": "En décembre 1979, l’armée soviétique intervient militairement en Afghanistan. Cette intervention contribue à raviver les tensions entre les deux blocs.",
+    "explication": "À partir du 24-27 décembre 1979, l’URSS envoie des troupes en Afghanistan, renverse Hafizullah Amin et installe Babrak Karmal à la tête du régime. Cette intervention déclenche une guerre longue et contribue à raviver la guerre froide. Il ne s’agit pas d’une annexion officielle du pays.",
     "annee": null,
     "niveau": "Terminale"
-  },
+  }
   {
     "id": "local_nd_2",
     "matiere": "Histoire",
     "theme": "Leçon 2 · II.B Guerre fraîche et fin de la bipolarisation",
-    "question": "Quelle sanction les États-Unis prennent-ils après l’Afghanistan ?",
+    "question": "Quelle mesure les États-Unis décident-ils de prendre en réaction à l’intervention soviétique en Afghanistan ?",
     "options": [
-      "Le boycott des JO de Moscou en 1980",
-      "L’arrêt du plan Marshall",
-      "Un nouveau pont aérien",
-      "La sortie de l’ONU"
+      "Conduire le boycott des Jeux olympiques de Moscou en 1980",
+      "Suspendre le plan Marshall",
+      "Quitter l’ONU",
+      "Organiser un pont aérien vers Kaboul"
     ],
     "bonne_reponse": 0,
-    "explication": "En réaction à l’intervention soviétique en Afghanistan, les États-Unis et plusieurs alliés boycottent les Jeux olympiques organisés à Moscou en 1980.",
+    "explication": "Le président Jimmy Carter appelle au boycott des Jeux olympiques de Moscou de 1980 pour protester contre l’intervention soviétique en Afghanistan. Les États-Unis conduisent cette initiative, suivis par plusieurs pays, mais tous les alliés occidentaux ne participent pas au boycott.",
     "annee": null,
     "niveau": "Terminale"
-  },
+  }
   {
     "id": "local_nd_3",
     "matiere": "Histoire",
