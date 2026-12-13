@@ -1,4 +1,4 @@
-const CACHE_NAME = "bac-hg-reussite-v7";
+const CACHE_NAME = "bac-hg-reussite-v8";
 const APP_SHELL = [
   "./",
   "./index.html",
