@@ -1,58 +1,65 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102b46">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<title>Exercices par Inspection d’Académie | Lycée de Niakhène</title>
+<title>Exercices par inspection | BAC HG Réussite</title>
 <style>
-:root{--navy:#102b46;--blue:#1d5d8f;--gold:#e4ad45;--paper:#f4f7fa;--ink:#172536;--muted:#64748b;--line:#dce4ec;--green:#16794b;--red:#b42318}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}header{background:linear-gradient(125deg,#102b46,#1d5d8f);color:white;padding:24px 18px 18px}header .wrap,main{max-width:1040px;margin:auto}.schoolline{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:#f4d28e;font-weight:700}.schoolline .country{margin-left:auto;text-align:right;white-space:nowrap}.brand{font-size:clamp(1.45rem,4vw,2.15rem);font-weight:800;line-height:1.15;margin:8px 0}.sub{color:#d8e5f0;margin:6px 0 0}.year{display:inline-block;margin-top:12px;border:1px solid #ffffff55;border-radius:30px;padding:4px 11px;font-size:.82rem}nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.navlink{display:inline-flex;align-items:center;background:#e4ad45;color:#2c210d;border-radius:10px;padding:11px 15px;font-weight:750;text-decoration:none}button,.btn{border:0;border-radius:10px;padding:11px 15px;font:inherit;font-weight:650;cursor:pointer}nav button{background:#ffffff18;color:white;border:1px solid #ffffff35}nav button.active{background:white;color:var(--navy)}main{padding:22px 16px 60px}.panel,.card{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 4px 16px #102b4608}.hero{display:grid;grid-template-columns:1.3fr .7fr;gap:14px}.hero h2{font-size:1.45rem;margin:0 0 8px}.statgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#f2f6fa;border-radius:12px;padding:12px}.stat strong{display:block;font-size:1.5rem;color:var(--navy)}.muted{color:var(--muted)}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.field{display:grid;gap:5px;margin:10px 0}.field label{font-weight:650;font-size:.92rem}input,select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:10px;font:inherit;background:white;color:var(--ink)}.primary{background:var(--blue);color:white}.secondary{background:#e9f0f6;color:var(--navy)}.danger{background:#fff0ef;color:var(--red)}.gold{background:var(--gold);color:#2c210d}.hidden{display:none!important}.notice{padding:12px 14px;border-radius:10px;background:#eef5fb;color:#244762;margin:10px 0}.error{background:#fff0ef;color:var(--red)}.success{background:#edf8f1;color:var(--green)}.question{font-size:1.16rem;font-weight:750;margin:14px 0}.option{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;margin:8px 0;background:#f7f9fb;border:1px solid var(--line);color:var(--ink);font-weight:500}.option:hover{border-color:var(--blue)}.option input{width:auto;margin-top:5px}.option.correct{border-color:#65b98a;background:#edf8f1}.option.wrong{border-color:#e38c86;background:#fff0ef}.progress{height:8px;background:#e8eef3;border-radius:8px;overflow:hidden}.progress span{display:block;height:100%;background:var(--gold);width:0}.pill{display:inline-block;background:#edf3f8;color:#31516c;border-radius:30px;padding:4px 9px;font-size:.8rem;font-weight:650}.divider{border:0;border-top:1px solid var(--line);margin:18px 0}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{padding:10px;border-bottom:1px solid var(--line);text-align:left}th{color:#536579;background:#f7f9fb}.small{font-size:.85rem}footer{text-align:center;color:var(--muted);padding:24px 12px;font-size:.85rem}@media(max-width:700px){.hero{grid-template-columns:1fr}.statgrid{grid-template-columns:repeat(3,1fr)}.panel,.card{padding:16px}}
-.pgbtn{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;background:#f7f9fb;border:1px solid var(--line);color:var(--ink);margin:8px 0;font-weight:650}.pgbtn:hover{border-color:var(--blue)}.sheet img{display:block;width:100%;height:auto;border:1px solid var(--line);background:#fff}.btn.gold{display:inline-block;text-decoration:none}a.navlink.cur{background:#fff;color:var(--navy)}.chips{display:flex;gap:8px;margin:12px 0}.chip{background:#e9f0f6;color:var(--navy)}.chip.on{background:var(--navy);color:#fff}</style>
-<link rel="stylesheet" href="ui.css?v=4"><style id="bac-hg-motion-v4">
-/* Animations intégrées directement dans les pages pour éviter tout problème de chargement CSS externe */
-html{scroll-behavior:smooth}
-body{overflow-x:hidden}
-header{position:relative;isolation:isolate;overflow:hidden}
-header:before{content:"";position:absolute;z-index:-1;inset:-80% -40%;pointer-events:none;background:linear-gradient(110deg,transparent 40%,#ffffff12 48%,#e4ad4540 50%,#ffffff12 52%,transparent 60%);transform:translateX(-70%);animation:hgSweepV4 7s ease-in-out infinite}
-header:after{content:"";position:absolute;z-index:-1;right:-75px;top:-85px;width:190px;height:190px;border:2px dashed #e4ad4570;border-radius:50%;box-shadow:0 0 0 16px #e4ad4515,0 0 0 34px #e4ad450d;animation:hgSpinV4 20s linear infinite}
-@keyframes hgSweepV4{0%,15%{transform:translateX(-70%)}70%,100%{transform:translateX(70%)}}
-@keyframes hgSpinV4{to{transform:rotate(360deg)}}
-header .wrap,header .w{position:relative;z-index:1}
-header .brand,header h1,header h2{animation:hgTitleV4 .8s ease both}
-@keyframes hgTitleV4{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
-nav a,nav button,.navlink,.btn,button,.back,.pd{transition:transform .22s ease,box-shadow .22s ease,filter .22s ease!important}
-nav a:hover,nav button:hover,.navlink:hover,.btn:hover,button:hover,.back:hover,.pd:hover{transform:translateY(-4px) scale(1.015)!important;filter:brightness(1.06);box-shadow:0 9px 22px #061a2c35!important}
-button:active,.btn:active,a:active{transform:scale(.96)!important}
-main .panel,main .card,main .c,main .doc,main article,main .academy,main .item{animation:hgRiseV4 .65s cubic-bezier(.2,.8,.2,1) both}
-main .panel:nth-child(2),main .card:nth-child(2),main .c:nth-child(2),main .doc:nth-child(2),main article:nth-child(2){animation-delay:.12s}
-main .panel:nth-child(3),main .card:nth-child(3),main .c:nth-child(3),main .doc:nth-child(3),main article:nth-child(3){animation-delay:.24s}
-main .panel:nth-child(4),main .card:nth-child(4),main .c:nth-child(4),main .doc:nth-child(4),main article:nth-child(4){animation-delay:.36s}
-@keyframes hgRiseV4{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
-main .panel,main .card,main .c,main .doc{transition:transform .25s ease,box-shadow .25s ease!important}
-main .panel:hover,main .card:hover,main .c:hover,main .doc:hover{transform:translateY(-5px)!important;box-shadow:0 14px 30px #102b4625!important}
-@media(max-width:700px){header:after{width:135px;height:135px;right:-58px;top:-60px}}
-/* Animations maintenues : l’utilisateur a explicitement demandé des effets visuels. */
+:root{--navy:#082746;--blue:#14527b;--gold:#edb83f;--paper:#f2f6fa;--ink:#10263d;--muted:#627489;--line:#dce5ee}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif}
+header{background:linear-gradient(145deg,#061d38,#0b3b63);color:white;padding:22px 16px}
+.wrap,main{max-width:980px;margin:auto}.school{color:#f7d77e;font-weight:700}.brand{font-size:clamp(1.5rem,5vw,2.2rem);font-weight:850;margin:8px 0}.sub{color:#e5edf5;margin:0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}nav a{background:var(--gold);color:#172b42;text-decoration:none;padding:9px 13px;border-radius:10px;font-weight:700}
+main{padding:20px 14px 50px}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 5px 18px #0827460d}
+h2{margin:0 0 6px;color:var(--navy)}.muted{color:var(--muted)}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
+button,.action{border:0;border-radius:10px;padding:11px 14px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.tab{background:#e8eef4;color:var(--navy)}.tab.active{background:var(--navy);color:white}
+.file{border:1px solid var(--line);border-radius:13px;padding:13px;margin:10px 0;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.file strong{display:block}.file small{color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap}.open{background:var(--navy);color:white}.download{background:#ffedbd;color:#563c08}
+#viewer{display:none}#viewer.show{display:block}iframe{width:100%;height:72vh;border:1px solid var(--line);border-radius:12px;background:white}
+.note{background:#eef5fb;border-radius:12px;padding:12px;margin-top:12px;color:#244762}
+@media(max-width:560px){.file{align-items:flex-start}.actions{width:100%}.actions a,.actions button{flex:1}iframe{height:65vh}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<div class="schoolline"><span>Lycée de Niakhène</span><span class="country">Sénégal</span></div>
-<div class="brand">Exercices par Inspection d’Académie</div>
-<p class="sub">Histoire et Géographie, Terminale</p>
-<span class="year">Année scolaire 2026–2027 · M. KA</span>
-<nav><a class="navlink" href="index.html">‹ Accueil du site</a><a class="navlink" href="ressources.html">Cours, leçons et frises</a><a class="navlink" href="compositions.html">Sujets de composition du 1er semestre</a><a class="navlink" href="epreuves-bac.html">Compilation des Épreuves du BAC HG</a><a class="navlink cur" href="exercices.html">Exercices par inspection</a></nav>
-</div></header>
+<header><div class="wrap"><div class="school">🎓 Lycée de Niakhène · Sénégal</div><div class="brand">Exercices par inspection</div><p class="sub">Histoire et Géographie · Terminale · BAC 2026–2027</p><nav><a href="index.html">‹ Retour à l’accueil</a><a href="ressources.html">Cours et leçons</a></nav></div></header>
 <main>
-<section id="list" class="panel"><h2>Exercices par Inspection d’Académie</h2><p class="muted">Choisissez la matière, puis l’Inspection d’Académie.</p><div class="chips"><button class="chip on" data-m="h">Histoire</button><button class="chip" data-m="g">Géographie</button></div><div id="items"></div><p><a class="btn gold dl" id="dl">Télécharger le recueil complet (PDF)</a></p></section>
-<section id="view" class="panel hidden sheet"><button id="back" class="secondary">‹ Retour à la liste</button><h2 id="vt"></h2><p class="small muted">Agrandissez avec deux doigts pour lire les détails.</p><img id="pic" alt=""></section>
+<section class="panel">
+<h2>Banque de documents disponibles</h2>
+<p class="muted">Choisis une matière, puis ouvre ou télécharge le document correspondant. La liste ci-dessous reprend uniquement les fichiers réellement présents dans l’application.</p>
+<div class="tabs"><button class="tab active" data-kind="h">Histoire</button><button class="tab" data-kind="g">Géographie</button></div>
+<div id="files"></div>
+<div class="note">Si le lecteur PDF intégré ne s’affiche pas sur ton téléphone, utilise « Télécharger » puis ouvre le fichier avec ton lecteur PDF.</div>
+</section>
+<section class="panel" id="viewer"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px"><h2 id="viewerTitle">Lecture du document</h2><button class="tab" id="closeViewer">Fermer</button></div><iframe id="pdfFrame" title="Aperçu du document PDF"></iframe><p><a id="downloadCurrent" class="action download" href="#" download>Télécharger ce document</a></p></section>
 </main>
-<footer>Quiz BAC Histoire-Géographie · Lycée de Niakhène · M. KA · 2026–2027</footer>
-<script>const IMG={"h-diourbel": "img/exercices-h-diourbel.webp", "h-pikineguediawaye": "img/exercices-h-pikineguediawaye.webp", "h-rufisque": "img/exercices-h-rufisque.webp", "h-saintlouis": "img/exercices-h-saintlouis.webp", "h-fatick": "img/exercices-h-fatick.webp", "h-kaolack": "img/exercices-h-kaolack.webp", "h-kaffrine": "img/exercices-h-kaffrine.webp", "h-kolda": "img/exercices-h-kolda.webp", "h-louga": "img/exercices-h-louga.webp", "h-matam": "img/exercices-h-matam.webp", "h-ziguinchor": "img/exercices-h-ziguinchor.webp", "h-tambacounda": "img/exercices-h-tambacounda.webp", "h-sedhiou": "img/exercices-h-sedhiou.webp", "g-diourbel": "img/exercices-g-diourbel.webp", "g-pikineguediawaye": "img/exercices-g-pikineguediawaye.webp", "g-rufisque": "img/exercices-g-rufisque.webp", "g-saintlouis": "img/exercices-g-saintlouis.webp", "g-fatick": "img/exercices-g-fatick.webp", "g-kaolack": "img/exercices-g-kaolack.webp", "g-kaffrine": "img/exercices-g-kaffrine.webp", "g-kolda": "img/exercices-g-kolda.webp", "g-louga": "img/exercices-g-louga.webp", "g-matam": "img/exercices-g-matam.webp", "g-ziguinchor": "img/exercices-g-ziguinchor.webp", "g-tambacounda": "img/exercices-g-tambacounda.webp", "g-sedhiou": "img/exercices-g-sedhiou.webp"};const PDFS={h:"img/exercices-doc1.pdf",g:"Fascicule_TD_Geographie_Terminale_IA_Thies_Lycee_Niakhene_2026-2027.pdf"};const NAMES={h:"exercices-histoire-terminale.pdf",g:"Fascicule_TD_Geographie_Terminale_IA_Thies_Lycee_Niakhene_2026-2027.pdf"};const ITEMS=[["Diourbel", "diourbel"], ["Pikine-Guédiawaye", "pikineguediawaye"], ["Rufisque", "rufisque"], ["Saint-Louis", "saintlouis"], ["Fatick", "fatick"], ["Kaolack", "kaolack"], ["Kaffrine", "kaffrine"], ["Kolda", "kolda"], ["Louga", "louga"], ["Matam", "matam"], ["Ziguinchor", "ziguinchor"], ["Tambacounda", "tambacounda"], ["Sédhiou", "sedhiou"]];var cur="h";
-function show(k,t){ttl.textContent=t;pic.src=IMG[k];pic.alt=t;list.classList.add("hidden");view.classList.remove("hidden");window.scrollTo(0,0)}
-document.getElementById("back").addEventListener("click",function(){view.classList.add("hidden");list.classList.remove("hidden");pic.removeAttribute("src");window.scrollTo(0,0)});
-const list=document.getElementById("list"),view=document.getElementById("view"),pic=document.getElementById("pic"),ttl=document.getElementById("vt");
-function draw(){document.getElementById("items").innerHTML=ITEMS.map(function(a){var t=(cur==="h"?"Histoire":"Géographie")+" · IA de "+a[0];return '<button class="pgbtn" data-k="'+cur+"-"+a[1]+'" data-t="'+t+'"><span>IA de '+a[0]+'</span><span class="muted">Lire ›</span></button>'}).join("");var d=document.getElementById("dl");d.href=PDFS[cur];d.download=NAMES[cur];d.textContent=cur==="g"?"Ouvrir / télécharger le fascicule de TD de géographie (PDF)":"Télécharger le recueil complet (PDF)";d.target="_blank";d.rel="noopener";document.querySelectorAll(".chip").forEach(function(c){c.classList.toggle("on",c.dataset.m===cur)})}
-document.querySelectorAll(".chip").forEach(function(c){c.addEventListener("click",function(){cur=c.dataset.m;draw()})});
-document.getElementById("items").addEventListener("click",function(e){var b=e.target.closest("button");if(b)show(b.dataset.k,b.dataset.t)});
-draw();</script></body>
-</html>
+<script>
+const docs={
+h:[
+{title:"Dakar – sujet 2024",file:"dakar-2024-sujet.pdf",area:"Inspection d’Académie de Dakar"},
+{title:"Dakar – corrigé 2024",file:"dakar-2024-corrige.pdf",area:"Inspection d’Académie de Dakar"},
+{title:"Diourbel – 2024",file:"diourbel-2024.pdf",area:"Inspection d’Académie de Diourbel"},
+{title:"Fatick – 2024",file:"fatick-2024.pdf",area:"Inspection d’Académie de Fatick"},
+{title:"Kaolack – 2024",file:"kaolack-2024.pdf",area:"Inspection d’Académie de Kaolack"},
+{title:"Kolda – 2024",file:"kolda-2024.pdf",area:"Inspection d’Académie de Kolda"},
+{title:"Kolda – 2025",file:"kolda-2025.pdf",area:"Inspection d’Académie de Kolda"},
+{title:"Louga – 2024",file:"louga-2024.pdf",area:"Inspection d’Académie de Louga"},
+{title:"Matam – 2024",file:"matam-2024.pdf",area:"Inspection d’Académie de Matam"},
+{title:"Rufisque – 2024",file:"rufisque-2024.pdf",area:"Inspection d’Académie de Rufisque"},
+{title:"Saint-Louis – 2024",file:"saint-louis-2024.pdf",area:"Inspection d’Académie de Saint-Louis"},
+{title:"Thiès – 2024",file:"thies-2024.pdf",area:"Inspection d’Académie de Thiès"}
+],
+g:[
+{title:"Fascicule de travaux dirigés de Géographie – Terminale",file:"Fascicule_TD_Geographie_Terminale_IA_Thies_Lycee_Niakhene_2026-2027.pdf",area:"IA de Thiès · Lycée de Niakhène"}
+]};
+let kind="h";
+const files=document.getElementById("files"),viewer=document.getElementById("viewer"),frame=document.getElementById("pdfFrame"),download=document.getElementById("downloadCurrent");
+function showList(){files.innerHTML=docs[kind].map(d=>'<article class="file"><div><strong>'+d.title+'</strong><small>'+d.area+'</small></div><div class="actions"><button class="open" data-file="'+d.file+'" data-title="'+d.title+'">Lire</button><a class="action download" href="'+d.file+'" download> Télécharger </a></div></article>').join("");viewer.classList.remove("show");frame.src="";}
+function openDoc(file,title){const url=encodeURI(file);document.getElementById("viewerTitle").textContent=title;frame.src=url+"#toolbar=1&navpanes=0";download.href=url;download.setAttribute("download",file);viewer.classList.add("show");viewer.scrollIntoView({behavior:"smooth",block:"start"});}
+document.querySelectorAll(".tab[data-kind]").forEach(b=>b.addEventListener("click",()=>{kind=b.dataset.kind;document.querySelectorAll(".tab[data-kind]").forEach(x=>x.classList.toggle("active",x===b));showList();}));
+files.addEventListener("click",e=>{const b=e.target.closest("button[data-file]");if(b)openDoc(b.dataset.file,b.dataset.title);});
+document.getElementById("closeViewer").addEventListener("click",()=>{viewer.classList.remove("show");frame.src="";});
+showList();
+</script>
+</body></html>
