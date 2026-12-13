@@ -379,7 +379,7 @@ window.LOCAL_QUESTIONS = [
       "À Yalta, en 1945"
     ],
     "bonne_reponse": 0,
-    "explication": "Il suit la mort de Staline.",
+    "explication": "L’armistice de Panmunjom est signé le 27 juillet 1953, à Panmunjom, par les représentants du commandement des Nations unies, de la Chine et de la Corée du Nord. La Corée du Sud ne le signe pas. Il met fin aux combats sans conclure de traité de paix.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -603,7 +603,7 @@ window.LOCAL_QUESTIONS = [
       "Imre Nagy"
     ],
     "bonne_reponse": 0,
-    "explication": "Willy Brandt, chancelier de la RFA à partir de 1969, mène l’Ostpolitik, une politique de rapprochement et de normalisation des relations avec l’Europe de l’Est et la RDA.",
+    "explication": "Le Printemps de Prague est conduit par Alexandre Dubček, premier secrétaire du Parti communiste tchécoslovaque à partir de janvier 1968. Il cherche à instaurer un « socialisme à visage humain ». L’intervention des troupes du Pacte de Varsovie en août 1968 met fin aux réformes.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -619,7 +619,7 @@ window.LOCAL_QUESTIONS = [
       "Walter Ulbricht"
     ],
     "bonne_reponse": 0,
-    "explication": "Les deux Allemagnes entrent à l’ONU en 1973.",
+    "explication": "Willy Brandt, chancelier de la République fédérale d’Allemagne de 1969 à 1974, mène l’Ostpolitik. Cette politique vise à améliorer les relations de la RFA avec l’URSS, les pays d’Europe de l’Est et la RDA.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -827,7 +827,7 @@ window.LOCAL_QUESTIONS = [
       "San Francisco"
     ],
     "bonne_reponse": 0,
-    "explication": "L’Allemagne nazie capitule sans condition le 8 mai 1945. Cette date marque la fin de la Seconde Guerre mondiale en Europe ; la guerre se poursuit encore dans le Pacifique.",
+    "explication": "La conférence de Yalta se tient du 4 au 11 février 1945 en Crimée. Franklin D. Roosevelt, Winston Churchill et Joseph Staline y discutent notamment de l’occupation de l’Allemagne et de l’organisation de l’après-guerre.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -1019,7 +1019,7 @@ window.LOCAL_QUESTIONS = [
       "1962"
     ],
     "bonne_reponse": 0,
-    "explication": "Elle réunit 29 pays d’Asie et d’Afrique.",
+    "explication": "La conférence afro-asiatique de Bandung se tient du 18 au 24 avril 1955 en Indonésie. Elle rassemble 29 pays d’Afrique et d’Asie et constitue une étape importante dans l’affirmation du tiers-monde et la préparation du non-alignement.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -1123,7 +1123,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_h3_8",
     "matiere": "Histoire",
     "theme": "La décolonisation",
-    "question": "Quelle fédération éclate en août 1960, avant l’indépendance du Sénégal ?",
+    "question": "Quelle fédération, regroupant le Sénégal et le Soudan français, se disloque en août 1960 ?",
     "options": [
       "La Fédération du Mali",
       "L’Union française",
@@ -1131,7 +1131,7 @@ window.LOCAL_QUESTIONS = [
       "La Fédération d’Afrique centrale"
     ],
     "bonne_reponse": 0,
-    "explication": "La Fédération du Mali, qui réunit le Sénégal et le Soudan français, éclate en août 1960. Le Sénégal devient indépendant en août 1960.",
+    "explication": "La Fédération du Mali, qui regroupe le Sénégal et le Soudan français, se disloque en août 1960. Le Sénégal avait déjà proclamé son indépendance le 20 juin 1960 dans le cadre de la Fédération, avant sa dissolution.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2667,7 +2667,7 @@ window.LOCAL_QUESTIONS = [
       "Dumbarton Oaks"
     ],
     "bonne_reponse": 0,
-    "explication": "Ils créent la BIRD et le FMI. Sur le plan matériel, la guerre coûte environ 1000 milliards de dépenses militaires et 2000 milliards de dégâts. Usines et voies de communication détruites paralysent les échanges et font chuter la production : le PNB baisse de 48 % aux Pays-Bas, 46 % en Italie, 44 % en France, 13 % en URSS et 9 % en Grande-Bretagne. L’Europe est endettée et subit l’inflation, alors que les États-Unis, le Canada, l’Afrique du Sud et l’URSS en profitent.",
+    "explication": "Les accords de Bretton Woods sont conclus en juillet 1944. Ils prévoient la création du Fonds monétaire international (FMI) et de la Banque internationale pour la reconstruction et le développement (BIRD), afin d’organiser la coopération monétaire et de financer la reconstruction.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2683,7 +2683,7 @@ window.LOCAL_QUESTIONS = [
       "Le 8 mai 1945"
     ],
     "bonne_reponse": 0,
-    "explication": "La guerre bafoue aussi la morale : les camps (Auschwitz, Treblinka, Sobibor, Belzec) exterminent Juifs, Tziganes et Slaves, et les bombes d’Hiroshima (6 août 1945, 130 000 morts) et de Nagasaki (9 août, 70 000 morts) choquent l’opinion. Politiquement, l’Europe, ruinée, perd sa domination au profit des États-Unis et de l’URSS, opposés sur tous les plans ; les colonies réclament leur indépendance.",
+    "explication": "Hiroshima est bombardée par les États-Unis le 6 août 1945. Nagasaki est bombardée trois jours plus tard, le 9 août 1945.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3035,7 +3035,7 @@ window.LOCAL_QUESTIONS = [
       "En 1991"
     ],
     "bonne_reponse": 0,
-    "explication": "Chaque camp organise sa riposte. Le 12 mars 1947, Truman annonce le containment (endiguement) : il faut empêcher le communisme de sétendre, et l’aide va d’abord à la Grèce et à la Turquie. À l’intérieur, McCarthy mène à partir de 1950 une chasse aux communistes (maccarthysme). L’URSS répond en créant le Kominform (septembre 1947) pour coordonner les partis communistes et par la doctrine Jdanov, qui oppose un camp « impérialiste » à un camp « démocratique ».",
+    "explication": "Le Kominform est dissous en avril 1956, dans le contexte de la déstalinisation engagée après la mort de Staline. Il avait été créé en septembre 1947 pour coordonner les partis communistes.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3099,7 +3099,7 @@ window.LOCAL_QUESTIONS = [
       "La guerre de Corée"
     ],
     "bonne_reponse": 0,
-    "explication": "Mais deux crises montrent les limites de ce rapprochement. En 1961, la RDA perd environ 2,7 millions d’habitants partis vers la RFA, souvent des actifs qualifiés : pour arrêter cette hémorragie, elle construit avec l’appui de l’URSS le mur de Berlin (nuit du 12 au 13 août 1961). Les Occidentaux protestent sans intervenir.",
+    "explication": "Le débarquement de la baie des Cochons, organisé en avril 1961 par des exilés cubains soutenus par les États-Unis, échoue. Cette opération vise à renverser le gouvernement de Fidel Castro.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3115,7 +3115,7 @@ window.LOCAL_QUESTIONS = [
       "Elles quittent la Tchécoslovaquie"
     ],
     "bonne_reponse": 0,
-    "explication": "Militaire : l’OTAN (4 avril 1949) est l’alliance de l’Ouest autour des États-Unis ; la Grèce et la Turquie la rejoignent en 1952, la RFA en 1955. Les États-Unis ajoutent d’autres pactes pour encercler l’URSS : ANZUS (1951), OTASE (1954), Pacte de Bagdad (1955). À l’Est, le pacte de Varsovie (14 mai 1955) unit l’URSS et ses alliés ; il sert aussi à maintenir la discipline politique dans le bloc.",
+    "explication": "En août 1968, les troupes de plusieurs pays du Pacte de Varsovie envahissent la Tchécoslovaquie pour mettre fin au Printemps de Prague et aux réformes engagées par Alexandre Dubček.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3163,7 +3163,7 @@ window.LOCAL_QUESTIONS = [
       "Un sommet Est-Ouest"
     ],
     "bonne_reponse": 0,
-    "explication": "En Corée, le pays est divisé au 38e parallèle : le Nord est soutenu par l’URSS (Kim Il-sung), le Sud par les États-Unis (Syngman Rhee). Le 25 juin 1950, le Nord envahit le Sud. Comme l’URSS boycotte alors le Conseil de sécurité, l’ONU condamne l’attaque et envoie une force internationale surtout américaine. La Chine intervient ensuite pour le Nord. Le front se stabilise autour du 38e parallèle et l’armistice de Panmunjom (27 juillet 1953) arrête les combats, mais aucun traité de paix n’est signé.",
+    "explication": "Le 4 novembre 1979, des étudiants et militants iraniens prennent l’ambassade des États-Unis à Téhéran et retiennent son personnel en otage. La crise dure 444 jours et prend fin en janvier 1981.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3211,7 +3211,7 @@ window.LOCAL_QUESTIONS = [
       "Le traité de Washington"
     ],
     "bonne_reponse": 0,
-    "explication": "Il entre en vigueur le 23 juillet 1952 ; le traité de Rome (1957) crée ensuite la CEE. Économie : le plan Marshall (proposé le 5 juin 1947, appliqué de 1948 à 1952) vise deux buts : reconstruire l’Europe, qui devient un partenaire commercial des États-Unis, et affaiblir les partis communistes en améliorant le niveau de vie. Seize pays en profitent et créent l’OECE (avril 1948) pour répartir l’aide. L’URSS refuse et impose ce refus à ses voisins ; elle crée en janvier 1949 le CAEM (COMECON) pour organiser les échanges à l’Est.",
+    "explication": "Le traité de Paris, signé le 18 avril 1951 par six pays européens, institue la Communauté européenne du charbon et de l’acier (CECA). Il entre en vigueur le 23 juillet 1952.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3275,7 +3275,7 @@ window.LOCAL_QUESTIONS = [
       "Yen, yuan, roupie"
     ],
     "bonne_reponse": 0,
-    "explication": "Le centre, c’est la Triade (Amérique du Nord, Europe occidentale, Asie orientale). Sa puissance vient de sa technologie, d’une main-d’œuvre qualifiée, de son poids industriel et commercial, de ses monnaies (dollar, euro, yen) et du pouvoir d’achat de ses habitants ; elle pèse aussi dans les organisations internationales et diffuse sa langue et son mode de vie. Ses faiblesses : manque de matières premières, perte de parts de marché et vieillissement.",
+    "explication": "Dans la présentation classique de la Triade, les principales monnaies associées à ses trois pôles sont le dollar des États-Unis, l’euro pour une grande partie de l’Europe occidentale et le yen japonais. Cette association est une simplification pédagogique : tous les pays de la Triade n’utilisent pas ces trois monnaies.",
     "annee": null,
     "niveau": "Terminale"
   },
