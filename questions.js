@@ -347,7 +347,7 @@ window.LOCAL_QUESTIONS = [
       "Les États-Unis sont absents"
     ],
     "bonne_reponse": 0,
-    "explication": "L’absence de l’URSS au Conseil de sécurité, qui boycotte alors les travaux de l’ONU, permet l’adoption de résolutions autorisant l’intervention en Corée.",
+    "explication": "L’URSS boycotte le Conseil de sécurité depuis janvier 1950 pour protester contre le maintien du représentant du gouvernement nationaliste chinois (Taïwan) à la place du gouvernement communiste de Pékin. Son absence lors des votes de juin 1950 lui fait perdre la possibilité d’opposer son veto aux résolutions sur la Corée. Il ne faut donc pas dire simplement que l’URSS était absente sans expliquer ce différend sur la représentation de la Chine.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -875,7 +875,7 @@ window.LOCAL_QUESTIONS = [
       "Le plan Young"
     ],
     "bonne_reponse": 0,
-    "explication": "Le plan Marshall est une aide économique américaine proposée en juin 1947 et mise en œuvre de 1948 à 1952 pour contribuer à la reconstruction de l’Europe occidentale.",
+    "explication": "Le plan Marshall est proposé par George C. Marshall en juin 1947. Le programme d’aide est autorisé en avril 1948 et les transferts d’aide s’achèvent à la fin de 1951, avec environ 13,3 milliards de dollars accordés aux pays participants.",
     "annee": null,
     "niveau": "Terminale"
   },
