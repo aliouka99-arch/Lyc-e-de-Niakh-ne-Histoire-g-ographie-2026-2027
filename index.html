@@ -126,7 +126,7 @@ main{padding:15px 14px 30px}
 .progress-icon{font-size:2rem;color:var(--navy)}
 .progress-intro strong{font-size:.98rem;color:var(--ink)}
 .progress-intro small{font-size:.68rem;color:var(--muted);line-height:1.2}
-.progress-ring{width:88px;height:88px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) 0 72%,#e7edf2 72% 100%);position:relative}
+.progress-ring{width:88px;height:88px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#e7edf2 0 100%);position:relative}
 .progress-ring:before{content:"";position:absolute;inset:9px;background:#fff;border-radius:50%}
 .progress-ring span{position:relative;font-size:1.55rem;font-weight:850;color:var(--navy)}
 .progress-details{border-left:1px solid var(--line);padding-left:12px}
@@ -171,7 +171,7 @@ main{padding:15px 14px 30px}
 <div class="dash-summary">
 <div class="progress-intro"><div class="progress-icon">▥</div><strong>Ma progression</strong><small>Connecte-toi pour retrouver tes résultats</small></div>
 <div class="progress-ring" aria-label="Progression disponible après connexion"><span>—</span></div>
-<div class="progress-details"><p>✅ <strong id="homeQuizCount">0</strong> quiz enregistrés</p><p>📘 <strong>2</strong> matières</p><p>🎯 Objectif BAC : <em>2027</em></p></div>
+<div class="progress-details"><p>✅ Quiz réalisés : <strong id="homeQuizCount">à consulter</strong></p><p>📘 <strong>2</strong> matières</p><p>🎯 Objectif BAC : <em>2027</em></p></div>
 </div>
 <h2 class="section-heading">Réviser et s’entraîner</h2>
 <div class="resource-grid" id="resourceGrid">
@@ -283,7 +283,7 @@ fetchQuestions().catch(e=>{$("quizStatus").textContent="Impossible de charger le
 </script>
 <script>
 (()=>{const input=document.getElementById("resourceSearch"),grid=document.getElementById("resourceGrid"),empty=document.getElementById("noResource");if(input&&grid){input.addEventListener("input",()=>{const q=input.value.trim().toLocaleLowerCase("fr");let shown=0;grid.querySelectorAll(".resource-tile").forEach(card=>{const text=(card.innerText+" "+(card.dataset.search||"")).toLocaleLowerCase("fr");const ok=text.includes(q);card.classList.toggle("hidden",!ok);if(ok)shown++;});if(empty)empty.classList.toggle("hidden",shown>0);});}
-document.querySelectorAll(".bottom-nav [data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".bottom-nav button").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".legacy-nav button").forEach(x=>x.classList.toggle("active",x.dataset.tab===b.dataset.tab));}));
+document.querySelectorAll(".bottom-nav [data-tab]").forEach(b=>b.addEventListener("click",()=>{const target=document.querySelector(".legacy-nav button[data-tab=\""+b.dataset.tab+"\"]");if(target)target.click();document.querySelectorAll(".bottom-nav button").forEach(x=>x.classList.toggle("active",x===b));}));
 })();
 </script>
 </body></html>
