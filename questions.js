@@ -2115,34 +2115,34 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g16_1",
     "matiere": "Géographie",
     "theme": "Leçon 16 · Milieux naturels et populations du Sénégal",
-    "question": "Dans quelle direction les densités de population diminuent-elles fortement au Sénégal selon le cours ?",
+    "question": "Quelles parties du Sénégal concentrent globalement les plus fortes densités de population ?",
     "options": [
-      "De l’ouest vers l’est",
-      "Du nord vers le sud",
-      "Du sud vers le nord",
-      "De l’est vers l’ouest"
+      "L’Ouest et le Centre",
+      "Le Nord et l’Est",
+      "L’Est et le Sud-Est",
+      "L’intérieur du Ferlo uniquement"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours indique que les densités décroissent fortement de l’ouest vers l’est, avec une forte concentration dans les régions occidentales.",
+    "explication": "Selon le RGPH-5 de 2023, les populations sont surtout concentrées dans l’Ouest et le Centre du pays. Les régions du Nord et de l’Est sont globalement moins densément peuplées, avec des contrastes locaux.",
     "annee": null,
     "niveau": "Terminale"
-  },
+  }
   {
     "id": "local_g16_2",
     "matiere": "Géographie",
     "theme": "Leçon 16 · Milieux naturels et populations du Sénégal",
-    "question": "Quels espaces du Sénégal oriental sont présentés dans le cours comme faiblement peuplés ?",
+    "question": "Quelles régions administratives du Sénégal oriental présentent de faibles densités de population ?",
     "options": [
-      "Tambacounda, Bakel et Kédougou",
-      "Dakar, Thiès et Diourbel",
-      "Kaolack, Fatick et Ziguinchor",
-      "Saint-Louis, Louga et Thiès"
+      "Tambacounda et Kédougou",
+      "Dakar et Thiès",
+      "Diourbel et Kaolack",
+      "Ziguinchor et Sédhiou"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours cite Tambacounda, Bakel et Kédougou pour illustrer les faibles densités de l’Est du Sénégal. Attention : Bakel est un département de la région de Tambacounda, et non une région administrative.",
+    "explication": "Le RGPH-5 de 2023 indique environ 23 habitants par km² dans la région de Tambacounda et 15 dans celle de Kédougou. Bakel est un département de la région de Tambacounda, et non une région administrative.",
     "annee": null,
     "niveau": "Terminale"
-  },
+  }
   {
     "id": "local_g17_1",
     "matiere": "Géographie",
@@ -2467,7 +2467,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g15a_3",
     "matiere": "Géographie",
     "theme": "Leçon 15 · Développement du continent africain",
-    "question": "Selon le rapport EAC 2024 fondé sur les statistiques de l’OMC, quel déséquilibre caractérise le commerce africain de marchandises ?",
+    "question": "Selon les données de l’OMC pour 2024 reprises dans le cours, quel déséquilibre caractérise le commerce africain de marchandises ?",
     "options": [
       "Un déficit commercial, car les importations dépassent les exportations",
       "Un excédent commercial important",
@@ -2475,10 +2475,10 @@ window.LOCAL_QUESTIONS = [
       "L’absence totale d’échanges avec l’étranger"
     ],
     "bonne_reponse": 0,
-    "explication": "Le rapport EAC 2024 indique environ 627 milliards de dollars d’exportations africaines de marchandises contre 726 milliards d’importations. Le solde est donc déficitaire d’environ 99 milliards de dollars. Les montants sont arrondis.",
+    "explication": "Les données de l’OMC pour 2024 reprises dans le cours indiquent environ 627 milliards de dollars d’exportations africaines de marchandises contre 726 milliards d’importations. Le solde est donc déficitaire d’environ 99 milliards de dollars. Les montants sont arrondis.",
     "annee": null,
     "niveau": "Terminale"
-  },
+  }
   {
     "id": "local_g16a_1",
     "matiere": "Géographie",
