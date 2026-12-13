@@ -2803,15 +2803,15 @@ window.LOCAL_QUESTIONS = [
     "id": "app_h1l_13",
     "matiere": "Histoire",
     "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
-    "question": "Quel montant de réparations l’Allemagne doit-elle payer ?",
+    "question": "À Potsdam, sous quelle forme les réparations allemandes doivent-elles principalement être prélevées ?",
     "options": [
-      "20 milliards",
-      "2 milliards",
-      "200 milliards",
-      "1000 milliards"
+      "En nature, notamment par des équipements industriels",
+      "Uniquement en monnaie américaine",
+      "Sous forme de territoires coloniaux",
+      "Par des paiements annuels en or"
     ],
     "bonne_reponse": 0,
-    "explication": "À Potsdam, les Alliés prévoient des réparations allemandes principalement prélevées en nature. Le chiffre de 20 milliards de dollars correspond à une estimation souvent reprise dans les cours, mais il ne faut pas le présenter comme un paiement unique fixé et versé en espèces.",
+    "explication": "À Potsdam, les Alliés décident que les réparations seront principalement prélevées en nature, notamment sous forme d’équipements industriels. Les prélèvements doivent d’abord être effectués dans chaque zone d’occupation ; un dispositif prévoit aussi des transferts depuis les zones occidentales vers l’URSS. Il faut éviter de présenter le chiffre de 20 milliards de dollars comme un montant définitivement fixé et payé en espèces à Potsdam.",
     "annee": null,
     "niveau": "Terminale"
   },
