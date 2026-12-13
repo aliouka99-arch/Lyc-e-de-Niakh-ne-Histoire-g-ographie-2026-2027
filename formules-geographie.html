@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#102b46">
+<title>Formules et calculs en géographie | BAC HG RÉUSSITE</title>
+<link rel="stylesheet" href="ui.css?v=4">
+<style>
+:root{--navy:#102b46;--blue:#1d5d8f;--gold:#e4ad45;--paper:#f3f6fa;--ink:#172536;--muted:#66778a;--line:#dce4ec;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+header{background:linear-gradient(135deg,#102b46,#17466d 68%,#1d5d8f);color:#fff;padding:22px max(18px,calc((100% - 1000px)/2)) 28px}
+.back{color:#f4d28e;text-decoration:none;font-weight:750}.eyebrow{margin:20px 0 5px;color:#f4d28e;text-transform:uppercase;letter-spacing:.13em;font-size:.75rem;font-weight:800}
+h1{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.12;margin:0 0 10px}header p{margin:0;color:#d8e5f0;max-width:720px}
+main{max-width:1000px;margin:22px auto 60px;padding:0 15px}.intro,.section,.formula,.note{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 7px 22px #102b4608}
+.intro{padding:17px 19px;margin-bottom:16px}.intro strong{color:var(--navy)}.intro p{margin:4px 0 0;color:var(--muted)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 22px}nav a{background:#e8eff6;color:var(--navy);padding:8px 12px;border-radius:999px;text-decoration:none;font-size:.88rem;font-weight:750}
+section{scroll-margin-top:14px;margin:22px 0}.section{padding:19px}.section h2{margin:0 0 5px;color:var(--navy);font-size:1.3rem}.lead{margin:0 0 15px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.formula{padding:15px;box-shadow:none}.formula h3{font-size:1rem;color:var(--navy);margin:0 0 7px}.eq{display:block;background:#edf3f8;border-left:4px solid var(--blue);padding:10px 12px;border-radius:8px;font-weight:750;overflow-wrap:anywhere;margin:7px 0}.formula p{margin:6px 0;color:#46576a;font-size:.93rem}.tag{display:inline-block;color:#76520e;background:#fbf1d7;border-radius:6px;padding:2px 7px;font-size:.75rem;font-weight:800}
+.example{background:#f7f9fc;border:1px dashed #b9c8d7;border-radius:10px;padding:10px 12px;margin-top:9px;font-size:.91rem}.example strong{color:var(--navy)}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:10px 0}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#edf3f8;color:var(--navy)}
+.note{padding:14px 16px;margin:15px 0;color:#45576a}.note strong{color:var(--navy)}.warn{border-left:4px solid var(--gold)}
+.steps{padding-left:20px}.steps li{margin:6px 0}.small{font-size:.85rem;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.84rem;padding:22px 12px}
+@media(max-width:650px){.cards{grid-template-columns:1fr}.section{padding:14px}.formula{padding:13px}header{padding-left:18px;padding-right:18px}}
+@media print{body{background:white;font-size:11pt}header{background:white;color:#111;padding:0 0 12px}header p,.back,nav,footer{display:none!important}h1{color:#111}main{max-width:none;margin:0;padding:0}.intro,.section,.formula,.note{box-shadow:none;break-inside:avoid}.section{border:0;padding:10px 0}.cards{gap:8px}.formula{padding:9px}.eq{background:#f1f1f1}}
+</style>
+</head>
+<body>
+<header><a class="back" href="methodologie.html">← Retour à la méthodologie</a><div class="eyebrow">BAC HG RÉUSSITE · Lycée de Niakhène</div><h1>Formules et calculs en géographie</h1><p>Fiche de référence pour maîtriser les calculs statistiques, économiques et les conversions nécessaires aux exercices du baccalauréat.</p></header>
+<main>
+<div class="intro"><strong>Comment utiliser cette fiche ?</strong><p>Repère d’abord les données de l’énoncé, choisis la formule adaptée, remplace les lettres par les valeurs, effectue le calcul puis écris le résultat avec son unité et une courte interprétation.</p></div>
+<nav aria-label="Sommaire"><a href="#demographie">Démographie</a><a href="#migration">Migrations</a><a href="#population">Population active</a><a href="#evolution">Évolution et parts</a><a href="#economie">Économie</a><a href="#graphiques">Graphiques</a><a href="#methode">Méthode</a></nav>
+
+<section id="demographie" class="section"><h2>1. Les indicateurs démographiques</h2><p class="lead">Ils permettent de mesurer les mouvements naturels d’une population : naissances et décès.</p><div class="cards">
+<article class="formula"><h3>Taux de natalité (TN)</h3><span class="eq">TN = (Nombre de naissances vivantes × 1 000) ÷ Population totale</span><p>Résultat en ‰ (pour mille).</p><div class="example"><strong>Exemple :</strong> 574 912 naissances pour 15 129 273 habitants : TN ≈ 38 ‰.</div></article>
+<article class="formula"><h3>Taux de mortalité (TM)</h3><span class="eq">TM = (Nombre de décès × 1 000) ÷ Population totale</span><p>Résultat en ‰.</p><div class="example"><strong>Exemple :</strong> 90 775 décès pour 15 129 273 habitants : TM ≈ 6 ‰.</div></article>
+<article class="formula"><h3>Accroissement naturel (AN)</h3><span class="eq">AN = Nombre de naissances − Nombre de décès</span><p>Résultat en habitants.</p><div class="example"><strong>Exemple :</strong> 574 912 − 90 775 = 484 137 habitants.</div></article>
+<article class="formula"><h3>Taux d’accroissement naturel (TAN)</h3><span class="eq">TAN (%) = (TN − TM) ÷ 10</span><p>On divise par 10 pour convertir l’écart exprimé en ‰ en pourcentage.</p><div class="example"><strong>Exemple :</strong> (38 − 6) ÷ 10 = 3,2 %.</div></article>
+<article class="formula"><h3>Retrouver le taux de mortalité</h3><span class="eq">TM (‰) = TN − (10 × TAN)</span><p>À utiliser lorsque le TN et le TAN sont connus.</p></article>
+<article class="formula"><h3>Retrouver le taux de natalité</h3><span class="eq">TN (‰) = TM + (10 × TAN)</span><p>À utiliser lorsque le TM et le TAN sont connus.</p></article>
+<article class="formula"><h3>Taux de fécondité général</h3><span class="eq">TF = (Naissances de l’année × 1 000) ÷ Femmes âgées de 15 à 49 ans</span><p>Résultat en ‰, selon la fiche de formules de l’IA de Thiès.</p></article>
+<article class="formula"><h3>Indice synthétique de fécondité</h3><span class="eq">Dans la fiche de l’IA de Thiès : naissances ÷ femmes de 15 à 49 ans</span><p>Attention : cette expression simplifiée ne remplace pas le calcul démographique complet de l’indice synthétique de fécondité, qui additionne les taux de fécondité par âge.</p></article>
+<article class="formula"><h3>Mortalité infantile</h3><span class="eq">TMI = (Décès d’enfants de moins d’un an × 1 000) ÷ Naissances vivantes</span><p>Résultat en ‰.</p></article>
+<article class="formula"><h3>Mortalité infanto-juvénile</h3><span class="eq">TMIJ = (Décès d’enfants de moins de 5 ans × 1 000) ÷ Naissances vivantes</span><p>La fiche de calcul de l’IA de Thiès présente le dénominateur comme les enfants de moins de 5 ans : il faut suivre précisément la définition et les données fournies dans l’énoncé.</p></article>
+</div></section>
+
+<section id="migration" class="section"><h2>2. Les mouvements migratoires</h2><p class="lead">Ils mesurent les entrées et les sorties de population.</p><div class="cards">
+<article class="formula"><h3>Solde migratoire (SM)</h3><span class="eq">SM = Nombre d’immigrés − Nombre d’émigrés</span><p>SM positif : plus d’entrées que de sorties. SM négatif : plus de sorties que d’entrées.</p></article>
+<article class="formula"><h3>Taux d’immigration (TI)</h3><span class="eq">TI = (Nombre d’immigrés × 1 000) ÷ Population totale</span><p>Résultat en ‰. Préciser la population de référence indiquée dans l’exercice.</p></article>
+<article class="formula"><h3>Taux d’émigration (TE)</h3><span class="eq">TE = (Nombre d’émigrés × 1 000) ÷ Population totale</span><p>Résultat en ‰.</p></article>
+<article class="formula"><h3>Taux de migration nette (TM)</h3><span class="eq">TM (%) = (Solde migratoire × 100) ÷ Population totale</span><p>Autre écriture proposée dans le document HGC : TM (%) = (TI − TE) ÷ 10 lorsque TI et TE sont en ‰.</p></article>
+<article class="formula"><h3>Taux d’accroissement net</h3><span class="eq">Taux d’accroissement net = TAN + TM</span><p>Les deux taux doivent être exprimés en %.</p></article>
+<article class="formula"><h3>Accroissement net</h3><span class="eq">Accroissement net = Accroissement naturel + Solde migratoire</span><p>Ou : Population totale × Taux d’accroissement net ÷ 100.</p></article>
+</div></section>
+
+<section id="population" class="section"><h2>3. Structure de la population et emploi</h2><p class="lead">Ces indicateurs décrivent la composition de la population et sa situation face à l’activité économique.</p><div class="cards">
+<article class="formula"><h3>Population active</h3><span class="eq">Population active = Actifs occupés + Chômeurs</span><p>La fiche de l’IA de Thiès retient la population en âge de travailler comme la tranche de 15 à 65 ans. Dans un exercice, respecter la tranche d’âge donnée.</p></article>
+<article class="formula"><h3>Taux d’activité</h3><span class="eq">Taux d’activité = (Population active × 100) ÷ Population totale</span><p>Formule telle que présentée dans la fiche de l’IA de Thiès. Vérifier le dénominateur imposé par l’énoncé.</p></article>
+<article class="formula"><h3>Taux de chômage</h3><span class="eq">Taux de chômage = (Nombre de chômeurs × 100) ÷ Population active</span><p>Résultat en %.</p></article>
+<article class="formula"><h3>Taux d’urbanisation</h3><span class="eq">Taux d’urbanisation = (Population urbaine × 100) ÷ Population totale</span><p>Résultat en %.</p></article>
+<article class="formula"><h3>Taux de masculinité</h3><span class="eq">Taux de masculinité = (Effectif des hommes × 100) ÷ Effectif des femmes</span><p>Nombre d’hommes pour 100 femmes.</p></article>
+<article class="formula"><h3>Taux de vieillissement</h3><span class="eq">Taux de vieillissement = (Population âgée × 100) ÷ Population totale</span><p>La fiche de l’IA de Thiès indique un seuil de vieillissement à partir de 12 %.</p></article>
+<article class="formula"><h3>Taux de dépendance économique</h3><span class="eq">Taux de dépendance = (Population inactive × 100) ÷ Population active</span><p>Résultat en %.</p></article>
+<article class="formula"><h3>Indice de vieillesse</h3><span class="eq">Indice de vieillesse = (Population de 65 ans et plus ÷ Population de moins de 15 ans) × 100</span><p>Nombre de personnes âgées pour 100 jeunes.</p></article>
+</div></section>
+
+<section id="evolution" class="section"><h2>4. Évolution, indice et calcul des parts</h2><p class="lead">Toujours identifier la valeur de départ (A) et la valeur d’arrivée (B).</p><div class="cards">
+<article class="formula"><h3>Évolution en valeur absolue</h3><span class="eq">EVA = B − A</span><p>Le résultat s’exprime dans l’unité de la donnée : habitants, tonnes, dollars, etc.</p></article>
+<article class="formula"><h3>Évolution en valeur relative</h3><span class="eq">EVR (%) = ((B − A) ÷ A) × 100</span><p>Résultat positif : hausse. Résultat négatif : baisse.</p></article>
+<article class="formula"><h3>Taux d’accroissement moyen annuel (TAMA)</h3><span class="eq">TAMA (%) = ((B ÷ A)^(1 ÷ n) − 1) × 100</span><p>n représente le nombre d’années. Cette formule calcule le taux annuel moyen composé entre deux valeurs absolues.</p></article>
+<article class="formula"><h3>Indice base 100</h3><span class="eq">Indice = (Valeur de l’année étudiée ÷ Valeur de l’année de référence) × 100</span><p>Indice supérieur à 100 : hausse ; égal à 100 : stabilité ; inférieur à 100 : baisse.</p></article>
+<article class="formula"><h3>Part ou fréquence en %</h3><span class="eq">Part (%) = (Effectif partiel ÷ Effectif total) × 100</span><p>Exprime le poids d’une partie dans un ensemble.</p></article>
+<article class="formula"><h3>Retrouver une valeur partielle</h3><span class="eq">Valeur partielle = (Part en % × Total) ÷ 100</span><p>Ne pas oublier de diviser par 100.</p></article>
+<article class="formula"><h3>Convertir un pourcentage en pour mille</h3><span class="eq">% × 10 = ‰</span><p>Exemple : 5 % = 50 ‰.</p></article>
+<article class="formula"><h3>Convertir un pour mille en pourcentage</h3><span class="eq">‰ ÷ 10 = %</span><p>Exemple : 25 ‰ = 2,5 %.</p></article>
+</div></section>
+
+<section id="economie" class="section"><h2>5. Les indicateurs économiques</h2><p class="lead">Les bilans comparent deux flux ou deux valeurs. Le signe du résultat est essentiel pour l’interprétation.</p><div class="cards">
+<article class="formula"><h3>Solde commercial (SC)</h3><span class="eq">SC = Exportations − Importations</span><p>SC positif : excédent ; nul : équilibre ; négatif : déficit.</p></article>
+<article class="formula"><h3>Total des échanges</h3><span class="eq">TE = Exportations + Importations</span><p>Somme des ventes et des achats à l’extérieur.</p></article>
+<article class="formula"><h3>Balance des invisibles (services)</h3><span class="eq">BI = Exportations de services − Importations de services</span><p>Résultat positif : excédent des échanges de services.</p></article>
+<article class="formula"><h3>Balance des transactions courantes</h3><span class="eq">BTC = Solde commercial + Balance des invisibles</span><p>Interpréter le signe : excédent ou déficit courant.</p></article>
+<article class="formula"><h3>Taux de couverture commerciale</h3><span class="eq">TC (%) = (Exportations × 100) ÷ Importations</span><p>TC supérieur à 100 % : couverture des importations par les exportations ; inférieur à 100 % : déficit de couverture.</p></article>
+<article class="formula"><h3>Bilan énergétique</h3><span class="eq">BE = Production énergétique − Consommation énergétique</span><p>BE positif : excédent ; négatif : déficit énergétique.</p></article>
+<article class="formula"><h3>Taux de couverture énergétique</h3><span class="eq">TCE (%) = (Production énergétique × 100) ÷ Consommation énergétique</span><p>Permet de mesurer la part de la consommation couverte par la production nationale.</p></article>
+<article class="formula"><h3>Taux de dépendance énergétique</h3><span class="eq">TDE (%) = 100 − TCE</span><p>Dans le cadre simplifié de la fiche : part de la consommation non couverte par la production nationale.</p></article>
+<article class="formula"><h3>Indice de dépendance</h3><span class="eq">ID = Consommation ÷ Production</span><p>ID supérieur à 1 : dépendance ; égal à 1 : équilibre ; inférieur à 1 : excédent, selon le document HGC.</p></article>
+<article class="formula"><h3>Valeur ajoutée (VA)</h3><span class="eq">VA = Valeur de la production − Consommations intermédiaires</span><p>La valeur ajoutée mesure la richesse créée par l’activité productive.</p></article>
+<article class="formula"><h3>Produit intérieur brut (PIB)</h3><span class="eq">PIB = Consommation + Investissement + Dépenses publiques + (Exportations − Importations)</span><p>Écriture simplifiée de l’approche par la demande.</p></article>
+<article class="formula"><h3>Produit national brut (PNB)</h3><span class="eq">PNB = PIB + Revenus nationaux reçus de l’étranger − Revenus versés à l’étranger</span><p>Suivre les données et la terminologie de l’énoncé.</p></article>
+<article class="formula"><h3>PIB par habitant</h3><span class="eq">PIB / habitant = PIB ÷ Population totale</span><p>Indicateur moyen de richesse produite par habitant.</p></article>
+<article class="formula"><h3>PNB par habitant</h3><span class="eq">PNB / habitant = PNB ÷ Population totale</span><p>Vérifier que les unités monétaires et la population concernent la même année.</p></article>
+<article class="formula"><h3>Service de la dette</h3><span class="eq">Service de la dette = Capital remboursé + Intérêts</span><p>Ne pas confondre le service de la dette avec le stock total de la dette.</p></article>
+</div><div class="note warn"><strong>Attention à l’IDH :</strong> le document de formules de l’IA de Thiès présente une moyenne arithmétique des indices pour la période 2005-2010, mais ne donne pas lisiblement la formule complète annoncée pour la période ouverte depuis 2011. Je ne reproduis donc pas cette ancienne formule comme si elle était la formule actuelle.</div></section>
+
+<section id="graphiques" class="section"><h2>6. Conversions pour construire les graphiques</h2><p class="lead">Avant de tracer, vérifier le type de graphique demandé, l’échelle, le total et l’unité.</p><div class="cards">
+<article class="formula"><h3>Diagramme circulaire (en degrés)</h3><span class="eq">Angle = (Part ÷ Total) × 360°</span><p>Ou : Angle = Fréquence (%) × 3,6°.</p><div class="example"><strong>Exemple :</strong> 25 % × 3,6° = 90°.</div></article>
+<article class="formula"><h3>Diagramme semi-circulaire</h3><span class="eq">Angle = (Part ÷ Total) × 180°</span><p>Ou : Angle = Fréquence (%) × 1,8°.</p></article>
+<article class="formula"><h3>Diagramme circulaire (en radians)</h3><span class="eq">Angle = Fréquence (%) × 4 ÷ 100</span><p>Le document HGC utilise une graduation de 400 grades (notée « rd » dans le document) ; ne pas confondre grades et radians.</p></article>
+<article class="formula"><h3>Échelle graphique</h3><span class="eq">Distance sur la carte = Distance réelle ÷ Dénominateur de l’échelle</span><p>Les deux distances doivent être exprimées dans la même unité avant le calcul.</p></article>
+<article class="formula"><h3>Histogramme avec correction des effectifs</h3><span class="eq">Hauteur corrigée = (Effectif ÷ Amplitude de classe) × Amplitude de référence</span><p>À utiliser lorsque les classes n’ont pas la même largeur.</p></article>
+<article class="formula"><h3>Barres et courbes</h3><span class="eq">Valeur représentée = valeur statistique reportée selon l’échelle choisie</span><p>Indiquer le titre, les axes, les unités, la légende et la source. Pour une courbe, respecter l’ordre chronologique.</p></article>
+</div><div class="note"><strong>Autres graphiques à connaître :</strong> diagramme à bâtons, barres horizontales ou verticales, courbe d’évolution, histogramme simple ou corrigé, diagramme circulaire et semi-circulaire, pyramide des âges, diagramme ombrothermique, diagramme triangulaire, diagramme à banderoles et tiroirs d’orgue. Le choix dépend de la nature des données.</div></section>
+
+<section id="methode" class="section"><h2>7. La méthode à appliquer au BAC</h2><ol class="steps"><li><strong>Identifier</strong> ce que l’on demande : un taux, un solde, une part, une évolution, un indice ou un graphique.</li><li><strong>Relever</strong> les données utiles et leurs unités. Vérifier les années de départ et d’arrivée.</li><li><strong>Écrire</strong> la formule avant de remplacer les lettres par les nombres.</li><li><strong>Calculer</strong> sans mélanger les unités : % et ‰ ne sont pas interchangeables.</li><li><strong>Présenter</strong> le résultat avec son unité et un arrondi raisonnable.</li><li><strong>Interpréter</strong> en une phrase : hausse ou baisse, excédent ou déficit, dépendance ou autonomie.</li><li><strong>Pour un graphique</strong>, ajouter un titre précis, une légende, les unités, l’échelle et la source.</li></ol><div class="note warn"><strong>Erreurs fréquentes à éviter :</strong> inverser départ et arrivée dans un taux d’évolution ; oublier × 100 ou × 1 000 ; diviser par la mauvaise population ; confondre solde commercial et total des échanges ; oublier l’unité ; donner un chiffre sans l’interpréter.</div></section>
+<p class="small">Support pédagogique élaboré à partir des documents de formules transmis : « Formules de calcul en géographie », Cellule HG, IA de Thiès (2018-2019), et « Harmonisation des méthodes de calculs et de graphiques au Premier et Second Cycle », Histoire-Géographie Communauté, ainsi que l’annexe statistique du TD HG Terminales L-S, IA de Kolda (novembre 2020). Les exemples chiffrés sont ceux reproduits dans le support transmis.</p>
+</main><footer>BAC HG RÉUSSITE · Lycée de Niakhène · M. KA</footer>
+</body></html>
