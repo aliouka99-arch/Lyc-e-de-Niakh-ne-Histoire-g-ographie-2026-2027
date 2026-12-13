@@ -355,18 +355,18 @@ window.LOCAL_QUESTIONS = [
     "id": "local_nb_12",
     "matiere": "Histoire",
     "theme": "Leçon 2 · I.2 Les manifestations (1947-1953)",
-    "question": "Pourquoi Truman rappelle-t-il le général MacArthur en 1951 ?",
+    "question": "Pourquoi Truman relève-t-il le général MacArthur de son commandement en avril 1951 ?",
     "options": [
-      "Il proposait d’utiliser des bombes atomiques",
-      "Il avait perdu Séoul",
-      "Il soutenait Staline",
-      "Il refusait de combattre"
+      "Il contestait la stratégie de guerre limitée et voulait étendre le conflit à la Chine",
+      "Il avait refusé de défendre la Corée du Sud",
+      "Il avait conclu une alliance avec l’URSS",
+      "Il avait demandé le retrait immédiat de toutes les forces de l’ONU"
     ],
     "bonne_reponse": 0,
-    "explication": "Truman écarte MacArthur en 1951 parce que le général défend une extension de la guerre, notamment par le recours à l’arme atomique.",
+    "explication": "Truman veut éviter l’extension de la guerre de Corée à un conflit plus vaste. MacArthur critique publiquement cette stratégie et préconise des actions plus larges contre la Chine. La possibilité d’un recours à l’arme atomique fait partie des inquiétudes, mais elle ne résume pas à elle seule les raisons de son limogeage. Truman rappelle aussi que les commandants militaires doivent respecter la politique définie par le pouvoir civil.",
     "annee": null,
     "niveau": "Terminale"
-  },
+  }
   {
     "id": "local_nb_13",
     "matiere": "Histoire",
@@ -531,18 +531,18 @@ window.LOCAL_QUESTIONS = [
     "id": "local_nc_10",
     "matiere": "Histoire",
     "theme": "Leçon 2 · II.A Coexistence pacifique et détente",
-    "question": "Comment Kennedy réagit-il à la crise de Cuba ?",
+    "question": "Quelle mesure Kennedy annonce-t-il le 22 octobre 1962 face à l’installation de missiles soviétiques à Cuba ?",
     "options": [
-      "Par un blocus naval de l’île",
-      "Par une invasion de Moscou",
-      "Par une grève générale",
-      "Par un pont aérien"
+      "Une « quarantaine » navale pour empêcher l’arrivée de nouveaux armements",
+      "Une invasion terrestre immédiate de Cuba",
+      "La rupture de toutes les relations avec l’URSS",
+      "Le retrait des forces américaines d’Europe"
     ],
     "bonne_reponse": 0,
-    "explication": "Le 22 octobre 1962, John F. Kennedy annonce une « quarantaine » navale autour de Cuba pour empêcher l’arrivée de nouveaux armements soviétiques. Le terme quarantaine est employé officiellement plutôt que blocus.",
+    "explication": "Le 22 octobre 1962, John F. Kennedy annonce une « quarantaine » navale autour de Cuba afin d’empêcher l’arrivée de nouveaux armements soviétiques. Le terme officiel est « quarantaine », même si l’on parle souvent de blocus dans les résumés historiques.",
     "annee": null,
     "niveau": "Terminale"
-  },
+  }
   {
     "id": "local_nc_11",
     "matiere": "Histoire",
