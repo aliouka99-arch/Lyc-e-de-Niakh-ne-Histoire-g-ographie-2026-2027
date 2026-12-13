@@ -1963,7 +1963,7 @@ window.LOCAL_QUESTIONS = [
       "1992"
     ],
     "bonne_reponse": 0,
-    "explication": "La Communauté européenne du charbon et de l’acier (CECA) est créée en 1951 par six États : la RFA, la Belgique, la France, l’Italie, le Luxembourg et les Pays-Bas.",
+    "explication": "Le traité de Paris instituant la CECA est signé le 18 avril 1951 par six États : la RFA, la Belgique, la France, l’Italie, le Luxembourg et les Pays-Bas. La CECA entre juridiquement en vigueur le 23 juillet 1952. Il faut donc distinguer la signature du traité de la mise en place effective de la Communauté.",
     "annee": null,
     "niveau": "Terminale"
   },
