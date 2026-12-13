@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b46">
+<title>Exercices par inspection | BAC HG Réussite</title>
+<style>
+:root{--navy:#082746;--blue:#14527b;--gold:#edb83f;--paper:#f2f6fa;--ink:#10263d;--muted:#627489;--line:#dce5ee}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,Arial,sans-serif}
+header{background:linear-gradient(145deg,#061d38,#0b3b63);color:white;padding:22px 16px}
+.wrap,main{max-width:980px;margin:auto}.school{color:#f7d77e;font-weight:700}.brand{font-size:clamp(1.5rem,5vw,2.2rem);font-weight:850;margin:8px 0}.sub{color:#e5edf5;margin:0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}nav a{background:var(--gold);color:#172b42;text-decoration:none;padding:9px 13px;border-radius:10px;font-weight:700}
+main{padding:20px 14px 50px}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px;box-shadow:0 5px 18px #0827460d}
+h2{margin:0 0 6px;color:var(--navy)}.muted{color:var(--muted)}.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
+button,.action{border:0;border-radius:10px;padding:11px 14px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.tab{background:#e8eef4;color:var(--navy)}.tab.active{background:var(--navy);color:white}
+.file{border:1px solid var(--line);border-radius:13px;padding:13px;margin:10px 0;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.file strong{display:block}.file small{color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap}.open{background:var(--navy);color:white}.download{background:#ffedbd;color:#563c08}
+#viewer{display:none}#viewer.show{display:block}iframe{width:100%;height:72vh;border:1px solid var(--line);border-radius:12px;background:white}
+.note{background:#eef5fb;border-radius:12px;padding:12px;margin-top:12px;color:#244762}
+@media(max-width:560px){.file{align-items:flex-start}.actions{width:100%}.actions a,.actions button{flex:1}iframe{height:65vh}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="school">🎓 Lycée de Niakhène · Sénégal</div><div class="brand">Exercices par inspection</div><p class="sub">Histoire et Géographie · Terminale · BAC 2026–2027</p><nav><a href="index.html">‹ Retour à l’accueil</a><a href="ressources.html">Cours et leçons</a></nav></div></header>
+<main>
+<section class="panel">
+<h2>Banque de documents disponibles</h2>
+<p class="muted">Choisis une matière, puis ouvre ou télécharge le document correspondant. La liste ci-dessous reprend uniquement les fichiers réellement présents dans l’application.</p>
+<div class="tabs"><button class="tab active" data-kind="h">Histoire</button><button class="tab" data-kind="g">Géographie</button></div>
+<div id="files"></div>
+<div class="note">Si le lecteur PDF intégré ne s’affiche pas sur ton téléphone, utilise « Télécharger » puis ouvre le fichier avec ton lecteur PDF.</div>
+</section>
+<section class="panel" id="viewer"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px"><h2 id="viewerTitle">Lecture du document</h2><button class="tab" id="closeViewer">Fermer</button></div><iframe id="pdfFrame" title="Aperçu du document PDF"></iframe><p><a id="downloadCurrent" class="action download" href="#" download>Télécharger ce document</a></p></section>
+</main>
+<script>
+const docs={
+h:[
+{title:"Dakar – sujet 2024",file:"dakar-2024-sujet.pdf",area:"Inspection d’Académie de Dakar"},
+{title:"Dakar – corrigé 2024",file:"dakar-2024-corrige.pdf",area:"Inspection d’Académie de Dakar"},
+{title:"Diourbel – 2024",file:"diourbel-2024.pdf",area:"Inspection d’Académie de Diourbel"},
+{title:"Fatick – 2024",file:"fatick-2024.pdf",area:"Inspection d’Académie de Fatick"},
+{title:"Kaolack – 2024",file:"kaolack-2024.pdf",area:"Inspection d’Académie de Kaolack"},
+{title:"Kolda – 2024",file:"kolda-2024.pdf",area:"Inspection d’Académie de Kolda"},
+{title:"Kolda – 2025",file:"kolda-2025.pdf",area:"Inspection d’Académie de Kolda"},
+{title:"Louga – 2024",file:"louga-2024.pdf",area:"Inspection d’Académie de Louga"},
+{title:"Matam – 2024",file:"matam-2024.pdf",area:"Inspection d’Académie de Matam"},
+{title:"Rufisque – 2024",file:"rufisque-2024.pdf",area:"Inspection d’Académie de Rufisque"},
+{title:"Saint-Louis – 2024",file:"saint-louis-2024.pdf",area:"Inspection d’Académie de Saint-Louis"},
+{title:"Thiès – 2024",file:"thies-2024.pdf",area:"Inspection d’Académie de Thiès"}
+],
+g:[
+{title:"Fascicule de travaux dirigés de Géographie – Terminale",file:"Fascicule_TD_Geographie_Terminale_IA_Thies_Lycee_Niakhene_2026-2027.pdf",area:"IA de Thiès · Lycée de Niakhène"}
+]};
+let kind="h";
+const files=document.getElementById("files"),viewer=document.getElementById("viewer"),frame=document.getElementById("pdfFrame"),download=document.getElementById("downloadCurrent");
+function showList(){files.innerHTML=docs[kind].map(d=>'<article class="file"><div><strong>'+d.title+'</strong><small>'+d.area+'</small></div><div class="actions"><button class="open" data-file="'+d.file+'" data-title="'+d.title+'">Lire</button><a class="action download" href="'+d.file+'" download> Télécharger </a></div></article>').join("");viewer.classList.remove("show");frame.src="";}
+function openDoc(file,title){const url=encodeURI(file);document.getElementById("viewerTitle").textContent=title;frame.src=url+"#toolbar=1&navpanes=0";download.href=url;download.setAttribute("download",file);viewer.classList.add("show");viewer.scrollIntoView({behavior:"smooth",block:"start"});}
+document.querySelectorAll(".tab[data-kind]").forEach(b=>b.addEventListener("click",()=>{kind=b.dataset.kind;document.querySelectorAll(".tab[data-kind]").forEach(x=>x.classList.toggle("active",x===b));showList();}));
+files.addEventListener("click",e=>{const b=e.target.closest("button[data-file]");if(b)openDoc(b.dataset.file,b.dataset.title);});
+document.getElementById("closeViewer").addEventListener("click",()=>{viewer.classList.remove("show");frame.src="";});
+showList();
+</script>
+</body></html>
