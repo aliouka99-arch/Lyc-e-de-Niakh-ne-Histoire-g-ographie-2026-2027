@@ -53,6 +53,5 @@ document.getElementById("back").addEventListener("click",function(){view.classLi
 const list=document.getElementById("list"),view=document.getElementById("view"),pic=document.getElementById("pic"),ttl=document.getElementById("vt");
 document.getElementById("items").innerHTML=ITEMS.map(function(a){return '<button class="pgbtn" data-k="'+a[1]+'" data-t="'+a[0]+'"><span>'+a[0]+'</span><span class="muted">Lire ›</span></button>'}).join("");
 document.querySelectorAll(".dl").forEach(function(a){a.href=PDF});
-document.getElementById("items").addEventListener("click",function(e){var b=e.target.closest("button");if(b)show(b.dataset.k,b.dataset.t)});</script>
-<script src="ui.js"></script></body>
+document.getElementById("items").addEventListener("click",function(e){var b=e.target.closest("button");if(b)show(b.dataset.k,b.dataset.t)});</script></body>
 </html>
