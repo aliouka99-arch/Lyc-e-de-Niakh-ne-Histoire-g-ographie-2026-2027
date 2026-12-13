@@ -1,12 +1,29 @@
-/* Identité visuelle commune de BAC HG RÉUSSITE */
-:root{--hg-navy:#102b46;--hg-blue:#1d5d8f;--hg-gold:#e4ad45;--hg-paper:#f4f7fa;--hg-line:#dce4ec}
-:where(a,button,input,select,textarea):focus-visible{outline:3px solid #e4ad45;outline-offset:3px}
-:where(button,.btn,a.back,a.pd,.navlink){transition:transform .18s ease,box-shadow .22s ease,background-color .22s ease,border-color .22s ease}
-:where(button,.btn,a.back,a.pd,.navlink):active{transform:scale(.98)}
-:where(.panel,.card,.c,.doc,.intro,.viewer){animation:hgRise .42s ease both}
-:where(.panel,.card,.c,.doc){box-shadow:0 5px 18px #102b4609}
-:where(.panel,.card,.c,.doc):hover{box-shadow:0 10px 26px #102b4615}
-:where(input,select,textarea){max-width:100%}
-:where(img,canvas,video){max-width:100%}
-@keyframes hgRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-reduced-motion:reduce){:where(*,*::before,*::after){animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* BAC HG RÉUSSITE — effets visibles, légers et compatibles mobile */
+:root{--hg-navy:#102b46;--hg-blue:#1d5d8f;--hg-gold:#e4ad45}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+header{position:relative;isolation:isolate;overflow:hidden}
+header:before{content:"";position:absolute;z-index:-1;inset:-60% -30%;background:linear-gradient(110deg,transparent 38%,#ffffff0b 47%,#e4ad4525 50%,#ffffff0b 53%,transparent 62%);transform:translateX(-65%);animation:hgLightSweep 8s ease-in-out infinite}
+header:after{content:"";position:absolute;z-index:-1;right:-65px;top:-95px;width:210px;height:210px;border:2px solid #e4ad4550;border-radius:50%;box-shadow:0 0 0 18px #e4ad4510,0 0 0 38px #e4ad4509;animation:hgOrbit 18s linear infinite}
+@keyframes hgLightSweep{0%,20%{transform:translateX(-65%)}65%,100%{transform:translateX(65%)}}
+@keyframes hgOrbit{to{transform:rotate(360deg)}}
+header .wrap,header .w,header h1,header h2,header .brand{position:relative;z-index:1}
+header .brand,h1{animation:hgTitle .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes hgTitle{from{opacity:0;transform:translateY(14px);letter-spacing:.04em}to{opacity:1;transform:none;letter-spacing:normal}}
+nav{position:relative;z-index:2}
+nav a,nav button,.navlink,.btn,button,.back,.pd{transition:transform .2s ease,box-shadow .25s ease,filter .2s ease}
+nav a:hover,nav button:hover,.navlink:hover,.btn:hover,button:hover,.back:hover,.pd:hover{transform:translateY(-3px);filter:brightness(1.04);box-shadow:0 7px 16px #071b2b25}
+button:active,.btn:active,a:active{transform:scale(.96)}
+main .panel,main .card,main .c,main .doc,main article,main section,main .academy,main .item{animation:hgCardIn .58s cubic-bezier(.2,.75,.25,1) both}
+main .panel:nth-child(2),main .card:nth-child(2),main .c:nth-child(2),main .doc:nth-child(2),main article:nth-child(2){animation-delay:.09s}
+main .panel:nth-child(3),main .card:nth-child(3),main .c:nth-child(3),main .doc:nth-child(3),main article:nth-child(3){animation-delay:.18s}
+main .panel:nth-child(4),main .card:nth-child(4),main .c:nth-child(4),main .doc:nth-child(4),main article:nth-child(4){animation-delay:.27s}
+@keyframes hgCardIn{from{opacity:0;transform:translateY(20px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+main .card,main .panel,main .c,main .doc{box-shadow:0 5px 18px #102b4610}
+main .card:hover,main .panel:hover,main .c:hover,main .doc:hover{box-shadow:0 12px 28px #102b4620}
+main button.primary,main a.gold,.consult{position:relative;overflow:hidden}
+main button.primary:after,main a.gold:after,.consult:after{content:"";position:absolute;top:-40%;bottom:-40%;left:-55%;width:28%;background:#ffffff55;transform:skewX(-22deg);animation:hgButtonShine 5s ease-in-out infinite}
+@keyframes hgButtonShine{0%,55%{left:-55%}85%,100%{left:130%}}
+:focus-visible{outline:3px solid var(--hg-gold)!important;outline-offset:3px}
+@media(max-width:700px){header:after{width:145px;height:145px;right:-65px;top:-65px}nav a,nav button{min-height:42px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
