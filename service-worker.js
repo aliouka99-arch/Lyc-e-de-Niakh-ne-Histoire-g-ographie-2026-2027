@@ -1,7 +1,8 @@
-const CACHE_NAME = "bac-hg-reussite-v4";
+const CACHE_NAME = "bac-hg-reussite-v5";
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./supports.html",
   "./ressources.html",
   "./questions.js",
   "./manifest.webmanifest",
