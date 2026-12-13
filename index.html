@@ -99,60 +99,92 @@ main{padding:20px 15px 55px}
 @media(max-width:390px){.resource-grid{gap:9px}.resource-tile{min-height:174px;padding:13px 9px}.resource-tile strong{font-size:.92rem}.resource-tile small{font-size:.74rem}}
 @media(prefers-reduced-motion:reduce){.resource-tile{transition:none}}
 </style>
+<style id="bac-hg-exact-design-v2">
+:root{--navy:#061f3e;--navy2:#0b3c63;--gold:#f0bd45;--paper:#f3f7fb;--ink:#102a45;--muted:#65788b;--line:#dce5ed}
+body{background:var(--paper);padding-bottom:76px}
+.app-header{background:linear-gradient(155deg,#061c39 0%,#092d51 68%,#104b76 100%);color:#fff;padding:20px 18px 20px}
+.app-header .wrap,main{max-width:980px}
+.schoolline{color:#f7d77e;font-size:.82rem;letter-spacing:.08em}
+.brand-row{display:flex;align-items:center;justify-content:center;gap:14px;margin:20px 0 12px}
+.brand-art{font-size:3.2rem;line-height:1.15;position:relative;flex:0 0 auto}
+.brand-art span{display:block;font-size:2rem;margin-top:-8px}
+.brand-copy{text-align:center}
+.app-header .brand{font-size:clamp(1.8rem,7vw,3.1rem);line-height:1.05;margin:0;font-weight:900;letter-spacing:-.04em;white-space:nowrap}
+.app-header .brand span{color:var(--gold);font-style:italic}
+.app-header .sub{font-size:1.18rem;font-weight:750;margin:7px 0 0;color:#fff}
+.tagline{font-size:.92rem;margin:7px 0 0;color:#f3f6fa}
+.tagline b{color:var(--gold)}
+.app-header .year{display:block;text-align:center;width:max-content;max-width:100%;margin:13px auto 15px;border:1px solid #ffffff55;color:#f3f6fa;padding:7px 12px}
+.header-search{display:flex;align-items:center;gap:10px;background:#fff;border:3px solid var(--gold);border-radius:22px;padding:0 13px;box-shadow:0 5px 18px #0002}
+.header-search>span{font-size:1.7rem;color:var(--navy);line-height:1}
+.header-search input{border:0!important;outline:0!important;box-shadow:none!important;padding:13px 0;font-size:1rem;min-width:0}
+.legacy-nav{display:none!important}
+main{padding:15px 14px 30px}
+#home{display:block}
+.dash-summary{display:grid;grid-template-columns:1fr auto 1.35fr;align-items:center;gap:13px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:15px 12px;margin-bottom:20px;box-shadow:0 5px 18px #08274610}
+.progress-intro{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.progress-icon{font-size:2rem;color:var(--navy)}
+.progress-intro strong{font-size:.98rem;color:var(--ink)}
+.progress-intro small{font-size:.68rem;color:var(--muted);line-height:1.2}
+.progress-ring{width:88px;height:88px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) 0 72%,#e7edf2 72% 100%);position:relative}
+.progress-ring:before{content:"";position:absolute;inset:9px;background:#fff;border-radius:50%}
+.progress-ring span{position:relative;font-size:1.55rem;font-weight:850;color:var(--navy)}
+.progress-details{border-left:1px solid var(--line);padding-left:12px}
+.progress-details p{margin:6px 0;font-size:.8rem;line-height:1.3;color:var(--ink)}
+.progress-details em{font-style:normal;background:#ffedbd;padding:3px 7px;border-radius:8px;font-weight:800}
+.section-heading{font-size:1.1rem;color:var(--navy);margin:0 0 12px}
+.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.resource-tile{min-width:0;min-height:155px;border-radius:19px;padding:14px 9px;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;box-shadow:0 6px 15px #08274618;transition:transform .18s ease,box-shadow .18s ease}
+.resource-tile:active{transform:scale(.97)}
+.tile-blue{background:linear-gradient(145deg,#082746,#0d4169);color:#fff;border:1px solid #1c5c85}
+.tile-gold{background:linear-gradient(145deg,#ffda70,#eab333);color:#102a45;border:1px solid #edc25b}
+.tile-icon{font-size:2.4rem;line-height:1.1;font-weight:800}
+.resource-tile strong{font-size:.98rem;line-height:1.22}
+.info-strip{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:17px;padding:14px;margin-top:17px;box-shadow:0 4px 15px #0827460a}
+.info-symbol{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;background:#ffedbd;font-size:1.25rem}
+.info-strip strong{color:var(--navy);font-size:1rem}
+.info-strip p{margin:3px 0 0;color:var(--muted);font-size:.83rem;line-height:1.3}
+.info-arrow{margin-left:auto;font-size:2rem;color:var(--navy)}
+.quick-links{display:none}
+.bottom-nav{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0;background:#061f3e;padding:8px 4px max(8px,env(safe-area-inset-bottom));box-shadow:0 -4px 18px #061f3e25;border-top:2px solid var(--gold)}
+.bottom-nav button,.bottom-nav a{background:transparent;border:0;border-radius:0;color:#eaf0f6;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px 2px;font-size:.73rem;font-weight:650;min-width:0}
+.bottom-nav span{font-size:1.5rem;line-height:1.1}
+.bottom-nav .active{color:var(--gold)}
+.bottom-nav .active span{font-size:1.7rem}
+#noResource{margin-top:12px}
+@media(max-width:390px){.app-header{padding:16px 12px}.brand-row{gap:8px}.brand-art{font-size:2.4rem}.brand-art span{font-size:1.5rem}.app-header .brand{font-size:1.7rem}.app-header .sub{font-size:1.02rem}.tagline{font-size:.8rem}.dash-summary{grid-template-columns:.9fr auto 1.2fr;gap:8px;padding:12px 8px}.progress-ring{width:72px;height:72px}.progress-ring span{font-size:1.3rem}.progress-details{padding-left:8px}.progress-details p{font-size:.72rem}.resource-grid{gap:8px}.resource-tile{min-height:138px;padding:10px 5px}.resource-tile strong{font-size:.84rem}.tile-icon{font-size:2rem}}
+@media(min-width:760px){body{padding-bottom:0}.app-header{padding:28px 24px}.brand-row{margin:24px 0}.resource-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.resource-tile{min-height:190px}.bottom-nav{position:static;max-width:980px;margin:20px auto 0;border-radius:18px;grid-template-columns:repeat(5,1fr)}}
+@media(prefers-reduced-motion:reduce){.resource-tile{transition:none}}
+</style>
 </head>
 <body>
-<header><div class="wrap">
-<div class="schoolline"><span>Lycée de Niakhène</span><span class="country">Sénégal</span></div>
-<div class="brand">BAC HG RÉUSSITE</div>
-<p class="sub">Histoire-Géographie · Apprendre · S’entraîner · Réussir.</p>
+<header class="app-header"><div class="wrap">
+<div class="schoolline"><span>🎓 Lycée de Niakhène</span><span class="country">Sénégal 🇸🇳</span></div>
+<div class="brand-row"><div class="brand-art" aria-hidden="true">🌍<span>📚</span></div><div class="brand-copy"><div class="brand"><span>BAC HG</span> RÉUSSITE</div><p class="sub">Histoire-Géographie</p><p class="tagline">Apprendre <b>·</b> S’entraîner <b>·</b> Réussir le BAC</p></div></div>
 <span class="year">Une initiative pédagogique de M. KA · Lycée de Niakhène · 2026–2027</span>
-<nav>
+<label class="searchbox header-search"><span aria-hidden="true">⌕</span><input id="resourceSearch" type="search" placeholder="Rechercher un cours, un sujet, un thème…" aria-label="Rechercher une ressource"><span aria-hidden="true">🎙</span></label>
+<nav class="legacy-nav" aria-label="Navigation interne">
 <button class="active" data-tab="home">Accueil</button><button data-tab="quiz">Faire un quiz</button><button data-tab="student">Espace élève</button><button data-tab="admin">Espace professeur</button><a class="navlink" href="ressources.html">Cours, leçons et frises</a><a class="navlink" href="supports.html">Supports HG Terminales 2027</a><a class="navlink" href="compositions.html">Sujets de composition du 1er semestre</a><a class="navlink" href="epreuves-bac.html">Compilation des Épreuves du BAC HG</a><a class="navlink" href="exercices.html">Exercices par inspection</a><a class="navlink" href="annales-bac.html">Annales BAC et BAC blancs par académie</a><a class="navlink" href="methodologie.html">Méthodologie en HG</a><button data-tab="print">Imprimer</button>
-</nav>
-</div></header>
+</nav></div></header>
 <main>
 <section id="home" class="tab">
-<div class="dash-search">
-<label class="searchbox"><span aria-hidden="true">⌕</span><input id="resourceSearch" type="search" placeholder="Rechercher un cours, un sujet, un thème…" aria-label="Rechercher une ressource"><span aria-hidden="true">⌕</span></label>
-</div>
 <div class="dash-summary">
-<div class="summary-title"><span class="summary-icon">▥</span><div><strong>Ma préparation au BAC</strong><small>Les ressources pour progresser à ton rythme</small></div></div>
-<div class="summary-stats">
-<div><strong id="qcount">226</strong><span>Questions disponibles</span></div>
-<div><strong>2</strong><span>Matières</span></div>
-<div><strong>2027</strong><span>Session</span></div>
-</div>
+<div class="progress-intro"><div class="progress-icon">▥</div><strong>Ma progression</strong><small>Connecte-toi pour retrouver tes résultats</small></div>
+<div class="progress-ring" aria-label="Progression disponible après connexion"><span>—</span></div>
+<div class="progress-details"><p>✅ <strong id="homeQuizCount">0</strong> quiz enregistrés</p><p>📘 <strong>2</strong> matières</p><p>🎯 Objectif BAC : <em>2027</em></p></div>
 </div>
 <h2 class="section-heading">Réviser et s’entraîner</h2>
 <div class="resource-grid" id="resourceGrid">
-<a class="resource-tile tile-blue" href="exercices.html" data-search="exercices inspection académie histoire géographie sujets corrigés">
-<span class="tile-icon">☑</span><strong>Exercices par inspection</strong><small>Sujets corrigés par académie</small><span class="tile-action">Accéder <b>›</b></span>
-</a>
-<a class="resource-tile tile-gold" href="annales-bac.html" data-search="annales bac blancs sujets académie corrigés">
-<span class="tile-icon">▤</span><strong>Annales BAC et BAC blancs</strong><small>Sujets et corrigés par académie</small><span class="tile-action">Accéder <b>›</b></span>
-</a>
-<a class="resource-tile tile-blue" href="epreuves-bac.html" data-search="épreuves bac histoire géographie examens officiels">
-<span class="tile-icon">▧</span><strong>Épreuves du BAC HG</strong><small>Sujets officiels et corrigés</small><span class="tile-action">Accéder <b>›</b></span>
-</a>
-<a class="resource-tile tile-gold" href="compositions.html" data-search="compositions premier semestre inspection académie devoirs">
-<span class="tile-icon">✎</span><strong>Compositions du 1er semestre</strong><small>Sujets par inspection d’académie</small><span class="tile-action">Accéder <b>›</b></span>
-</a>
-<a class="resource-tile tile-blue" href="supports.html" data-search="supports cours terminales 2027 leçons fiches">
-<span class="tile-icon">▣</span><strong>Supports HG Terminales</strong><small>Cours, leçons, fiches et frises</small><span class="tile-action">Accéder <b>›</b></span>
-</a>
-<a class="resource-tile tile-gold" href="methodologie.html" data-search="méthodologie dissertation commentaire historique histoire géographie">
-<span class="tile-icon">▱</span><strong>Méthodologie en HG</strong><small>Dissertation et commentaire historique</small><span class="tile-action">Accéder <b>›</b></span>
-</a>
-<a class="resource-tile tile-blue" href="ressources.html" data-search="cours leçons frises chronologie histoire géographie">
-<span class="tile-icon">▤</span><strong>Cours, leçons et frises</strong><small>Consolider les connaissances</small><span class="tile-action">Accéder <b>›</b></span>
-</a>
-<a class="resource-tile tile-gold" href="#quiz" data-go="quiz" data-search="quiz questions entraînement test histoire géographie">
-<span class="tile-icon">?</span><strong>Faire un quiz</strong><small>Tester ses connaissances</small><span class="tile-action">Commencer <b>›</b></span>
-</a>
+<a class="resource-tile tile-blue" href="exercices.html" data-search="exercices inspection académie histoire géographie sujets corrigés"><span class="tile-icon">☑</span><strong>Exercices<br>par Inspection</strong></a>
+<a class="resource-tile tile-gold" href="annales-bac.html" data-search="annales bac blancs sujets académie corrigés"><span class="tile-icon">▤</span><strong>Annales BAC<br>et BAC blancs</strong></a>
+<a class="resource-tile tile-blue" href="epreuves-bac.html" data-search="épreuves bac histoire géographie examens officiels"><span class="tile-icon">▧</span><strong>Épreuves<br>du BAC</strong></a>
+<a class="resource-tile tile-gold" href="compositions.html" data-search="compositions premier semestre inspection académie devoirs"><span class="tile-icon">✎</span><strong>Compositions<br>du 1er semestre</strong></a>
+<a class="resource-tile tile-blue" href="supports.html" data-search="supports cours terminales 2027 leçons fiches"><span class="tile-icon">▣</span><strong>Supports HG<br>(Terminales)</strong></a>
+<a class="resource-tile tile-gold" href="methodologie.html" data-search="méthodologie dissertation commentaire historique histoire géographie"><span class="tile-icon">🎓</span><strong>Méthodologie<br>en HG</strong></a>
 </div>
 <p id="noResource" class="notice hidden">Aucune ressource ne correspond à cette recherche.</p>
-<div class="info-strip"><span class="info-symbol">i</span><div><strong>Conseil de préparation</strong><p>Travaille régulièrement, entraîne-toi sur les sujets et prends le temps de comprendre tes erreurs.</p></div></div>
-<div class="panel howto"><h2>Comment utiliser la plateforme ?</h2><ol><li>Crée ton compte élève et conserve ton code personnel.</li><li>Choisis une matière et un thème.</li><li>Réponds aux questions et consulte les explications.</li><li>Retrouve tes résultats dans ton espace élève.</li></ol></div>
+<div class="info-strip"><span class="info-symbol">📣</span><div><strong>Infos utiles</strong><p>BAC 2027 : programme, conseils et sujets d’entraînement.</p></div><span class="info-arrow">›</span></div>
+<div class="quick-links"><a href="ressources.html">Cours, leçons et frises</a><a href="compositions.html">Compositions</a><a href="epreuves-bac.html">Épreuves du BAC</a></div>
 </section>
 <section id="quiz" class="tab hidden">
 <div class="panel"><h2>Faire un quiz</h2><div class="row"><div class="field" style="flex:1;min-width:180px"><label for="subject">Matière</label><select id="subject"><option value="">Toutes les matières</option><option>Histoire</option><option>Géographie</option></select></div><div class="field" style="flex:2;min-width:220px"><label for="theme">Thème</label><select id="theme"><option value="">Tous les thèmes</option></select></div><div class="field" style="width:130px"><label for="limit">Questions</label><select id="limit"><option>10</option><option>15</option><option>20</option><option value="all">Toutes</option></select></div></div><div class="row"><button id="loadQuiz" class="primary">Charger les questions</button><span id="quizStatus" class="muted small">Chargement des thèmes…</span></div></div>
@@ -189,6 +221,13 @@ main{padding:20px 15px 55px}
 </div>
 </section>
 </main>
+<nav class="bottom-nav" aria-label="Navigation principale">
+<button class="active" data-tab="home"><span>⌂</span>Accueil</button>
+<a href="ressources.html"><span>▤</span>Cours</a>
+<button data-tab="quiz"><span>ⓘ</span>Quiz</button>
+<a href="supports.html"><span>♡</span>Favoris</a>
+<button data-tab="student"><span>♙</span>Profil</button>
+</nav>
 <footer>Quiz BAC Histoire-Géographie · Lycée de Niakhène · M. KA · 2026–2027</footer>
 <script src="questions.js?v=20261212"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -241,5 +280,10 @@ fetchQuestions().catch(e=>{$("quizStatus").textContent="Impossible de charger le
 <script src="anim.js?v=1"></script>
 <script src="ui.js"></script><script>
 (()=>{const input=document.getElementById("resourceSearch"),grid=document.getElementById("resourceGrid"),empty=document.getElementById("noResource");if(!input||!grid)return;input.addEventListener("input",()=>{const q=input.value.trim().toLocaleLowerCase("fr");let shown=0;grid.querySelectorAll(".resource-tile").forEach(card=>{const text=(card.innerText+" "+(card.dataset.search||"")).toLocaleLowerCase("fr");const ok=text.includes(q);card.classList.toggle("hidden-resource",!ok);if(ok)shown++;});empty.classList.toggle("hidden",shown>0);});})();
+</script>
+<script>
+(()=>{const input=document.getElementById("resourceSearch"),grid=document.getElementById("resourceGrid"),empty=document.getElementById("noResource");if(input&&grid){input.addEventListener("input",()=>{const q=input.value.trim().toLocaleLowerCase("fr");let shown=0;grid.querySelectorAll(".resource-tile").forEach(card=>{const text=(card.innerText+" "+(card.dataset.search||"")).toLocaleLowerCase("fr");const ok=text.includes(q);card.classList.toggle("hidden",!ok);if(ok)shown++;});if(empty)empty.classList.toggle("hidden",shown>0);});}
+document.querySelectorAll(".bottom-nav [data-tab]").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".bottom-nav button").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".legacy-nav button").forEach(x=>x.classList.toggle("active",x.dataset.tab===b.dataset.tab));}));
+})();
 </script>
 </body></html>
