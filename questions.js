@@ -875,7 +875,7 @@ window.LOCAL_QUESTIONS = [
       "Le plan Young"
     ],
     "bonne_reponse": 0,
-    "explication": "Le plan Marshall est proposé par George C. Marshall en juin 1947. Le programme d’aide est autorisé en avril 1948 et les transferts d’aide s’achèvent à la fin de 1951, avec environ 13,3 milliards de dollars accordés aux pays participants.",
+    "explication": "Le plan Marshall est proposé par George C. Marshall en juin 1947. Le programme est autorisé le 3 avril 1948. L’essentiel de l’aide est distribué entre 1948 et 1951, mais le programme était initialement prévu jusqu’au 30 juin 1952. Il faut donc distinguer la période principale des versements et la durée administrative prévue.",
     "annee": null,
     "niveau": "Terminale"
   },
