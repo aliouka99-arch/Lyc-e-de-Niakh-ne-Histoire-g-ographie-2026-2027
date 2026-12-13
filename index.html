@@ -24,7 +24,32 @@ a{color:#000;text-decoration:none}
 }
 </style>
 <link rel="stylesheet" href="anim.css?v=1">
-<link rel="stylesheet" href="ui.css?v=3"></head>
+<link rel="stylesheet" href="ui.css?v=3"><style id="bac-hg-motion-v4">
+/* Animations intégrées directement dans les pages pour éviter tout problème de chargement CSS externe */
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+header{position:relative;isolation:isolate;overflow:hidden}
+header:before{content:"";position:absolute;z-index:-1;inset:-80% -40%;pointer-events:none;background:linear-gradient(110deg,transparent 40%,#ffffff12 48%,#e4ad4540 50%,#ffffff12 52%,transparent 60%);transform:translateX(-70%);animation:hgSweepV4 7s ease-in-out infinite}
+header:after{content:"";position:absolute;z-index:-1;right:-75px;top:-85px;width:190px;height:190px;border:2px dashed #e4ad4570;border-radius:50%;box-shadow:0 0 0 16px #e4ad4515,0 0 0 34px #e4ad450d;animation:hgSpinV4 20s linear infinite}
+@keyframes hgSweepV4{0%,15%{transform:translateX(-70%)}70%,100%{transform:translateX(70%)}}
+@keyframes hgSpinV4{to{transform:rotate(360deg)}}
+header .wrap,header .w{position:relative;z-index:1}
+header .brand,header h1,header h2{animation:hgTitleV4 .8s ease both}
+@keyframes hgTitleV4{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+nav a,nav button,.navlink,.btn,button,.back,.pd{transition:transform .22s ease,box-shadow .22s ease,filter .22s ease!important}
+nav a:hover,nav button:hover,.navlink:hover,.btn:hover,button:hover,.back:hover,.pd:hover{transform:translateY(-4px) scale(1.015)!important;filter:brightness(1.06);box-shadow:0 9px 22px #061a2c35!important}
+button:active,.btn:active,a:active{transform:scale(.96)!important}
+main .panel,main .card,main .c,main .doc,main article,main .academy,main .item{animation:hgRiseV4 .65s cubic-bezier(.2,.8,.2,1) both}
+main .panel:nth-child(2),main .card:nth-child(2),main .c:nth-child(2),main .doc:nth-child(2),main article:nth-child(2){animation-delay:.12s}
+main .panel:nth-child(3),main .card:nth-child(3),main .c:nth-child(3),main .doc:nth-child(3),main article:nth-child(3){animation-delay:.24s}
+main .panel:nth-child(4),main .card:nth-child(4),main .c:nth-child(4),main .doc:nth-child(4),main article:nth-child(4){animation-delay:.36s}
+@keyframes hgRiseV4{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+main .panel,main .card,main .c,main .doc{transition:transform .25s ease,box-shadow .25s ease!important}
+main .panel:hover,main .card:hover,main .c:hover,main .doc:hover{transform:translateY(-5px)!important;box-shadow:0 14px 30px #102b4625!important}
+@media(max-width:700px){header:after{width:135px;height:135px;right:-58px;top:-60px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
 <body>
 <header><div class="wrap">
 <div class="schoolline"><span>Lycée de Niakhène</span><span class="country">Sénégal</span></div>
