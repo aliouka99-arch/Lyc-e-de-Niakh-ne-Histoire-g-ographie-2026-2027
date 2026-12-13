@@ -2691,7 +2691,7 @@ window.LOCAL_QUESTIONS = [
     "id": "app_h1l_6",
     "matiere": "Histoire",
     "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
-    "question": "Qui qualifie la bombe atomique de « dernier degré de la sauvagerie » ?",
+    "question": "Quel écrivain dénonce la bombe atomique dans un éditorial publié par Combat le 8 août 1945 ?",
     "options": [
       "Albert Camus",
       "Jean-Paul Sartre",
@@ -2699,7 +2699,7 @@ window.LOCAL_QUESTIONS = [
       "Léopold Sédar Senghor"
     ],
     "bonne_reponse": 0,
-    "explication": "Albert Camus condamne les bombardements atomiques d’Hiroshima et de Nagasaki dans un éditorial publié dans Combat en août 1945, où il dénonce une nouvelle forme de barbarie. La formule exacte doit être vérifiée dans la source utilisée avant d’être citée entre guillemets.",
+    "explication": "Albert Camus publie cet éditorial dans Combat le 8 août 1945. Il écrit : « La civilisation mécanique vient de parvenir à son dernier degré de sauvagerie. » La citation exacte désigne la civilisation mécanique, et non directement la bombe.",
     "annee": null,
     "niveau": "Terminale"
   },
