@@ -3411,7 +3411,7 @@ window.LOCAL_QUESTIONS = [
     "id": "app_g1l_13",
     "matiere": "Géographie",
     "theme": "Leçon 1 · Le système-monde",
-    "question": "Quel sommet de 1992 est le premier grand sommet sur l’environnement ?",
+    "question": "Quel sommet de 1992 est consacré à l’environnement et au développement durable ?",
     "options": [
       "Le sommet de la Terre de Rio",
       "Le sommet de Bandung",
