@@ -2091,7 +2091,7 @@ window.LOCAL_QUESTIONS = [
       "Aux fonctionnaires mutés à l’étranger"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours estime la population flottante à plus de 200 millions de personnes et la relie notamment aux migrations rurales vers les centres urbains.",
+    "explication": "La « population flottante » désigne les personnes qui résident temporairement dans une ville ou une région différente de leur lieu d’enregistrement, notamment les migrants ruraux venus travailler en ville. Les estimations de son effectif varient selon les années et les définitions.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2419,7 +2419,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g9a_5",
     "matiere": "Géographie",
     "theme": "Leçon 9 · Les facteurs d’émergence de l’Asie-Pacifique",
-    "question": "Quelle part de la superficie de l’Asie-Pacifique est couverte par les montagnes et les plateaux selon le cours ?",
+    "question": "Quelle part de la superficie de l’Asie-Pacifique est couverte par les montagnes et les plateaux selon les données du cours ?",
     "options": [
       "65 %",
       "20 %",
@@ -2427,7 +2427,7 @@ window.LOCAL_QUESTIONS = [
       "90 %"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours indique que les montagnes et les plateaux couvrent 65 % de la superficie, ce qui réduit l’étendue des terres cultivables.",
+    "explication": "La fiche de cours retient 65 % pour les montagnes et les plateaux. Il faut présenter ce chiffre comme une donnée du support pédagogique et préciser le périmètre géographique retenu pour l’Asie-Pacifique.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3363,7 +3363,7 @@ window.LOCAL_QUESTIONS = [
     "id": "app_g1l_10",
     "matiere": "Géographie",
     "theme": "Leçon 1 · Le système-monde",
-    "question": "Quelle part du PIB mondial les FMN produisent-elles ?",
+    "question": "Quelle estimation parfois retenue dans les cours illustre le poids économique des firmes multinationales ?",
     "options": [
       "Un quart",
       "Un dixième",
@@ -3371,7 +3371,7 @@ window.LOCAL_QUESTIONS = [
       "La moitié"
     ],
     "bonne_reponse": 0,
-    "explication": "Le chiffre d’un quart du PIB mondial est une estimation parfois utilisée dans les cours pour illustrer le poids des firmes multinationales. Il dépend de la définition retenue et de l’année ; il ne constitue pas une proportion universelle et stable.",
+    "explication": "Le quart du PIB mondial est une estimation pédagogique parfois citée pour illustrer le poids des firmes multinationales. Ce n’est pas une mesure universelle : le résultat varie selon la définition retenue et l’année étudiée.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3395,7 +3395,7 @@ window.LOCAL_QUESTIONS = [
     "id": "app_g1l_12",
     "matiere": "Géographie",
     "theme": "Leçon 1 · Le système-monde",
-    "question": "Quelle conséquence les délocalisations ont-elles au Nord ?",
+    "question": "Quelle conséquence les délocalisations peuvent-elles avoir dans certains secteurs des pays du Nord ?",
     "options": [
       "Une hausse du chômage",
       "Une baisse des prix de l’énergie",
@@ -3403,7 +3403,7 @@ window.LOCAL_QUESTIONS = [
       "Une baisse de la population"
     ],
     "bonne_reponse": 0,
-    "explication": "Les délocalisations peuvent entraîner des pertes d’emplois dans certains secteurs industriels des pays d’origine, mais leurs effets sur l’emploi sont variables selon les activités, les territoires et les créations d’emplois associées.",
+    "explication": "Les délocalisations peuvent supprimer des emplois dans les secteurs et territoires d’origine les plus exposés. Leur effet global sur l’emploi reste toutefois variable, car d’autres activités et emplois peuvent se développer.",
     "annee": null,
     "niveau": "Terminale"
   },
