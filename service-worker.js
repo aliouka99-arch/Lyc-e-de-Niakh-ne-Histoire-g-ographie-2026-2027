@@ -1,7 +1,12 @@
-const CACHE_NAME = "bac-hg-reussite-v6";
+const CACHE_NAME = "bac-hg-reussite-v7";
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./exercices.html",
+  "./epreuves-bac.html",
+  "./annales-bac.html",
+  "./methodologie.html",
+  "./compositions.html",
   "./ui.css",
   "./ui.js",
   "./supports.html",
@@ -9,7 +14,7 @@ const APP_SHELL = [
   "./questions.js",
   "./manifest.webmanifest",
   "./icon.svg",
-  "./anim.css?v=1",
+  "./anim.css?v=2",
   "./anim.js?v=1"
 ];
 
