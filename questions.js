@@ -2187,7 +2187,7 @@ window.LOCAL_QUESTIONS = [
       "Environ 3 000 mm"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours estime la moyenne annuelle des pluies à environ 600 mm, soit un volume estimé à 120 milliards de mètres cubes.",
+    "explication": "Le cours retient environ 600 mm par an comme ordre de grandeur national. Cette moyenne masque de fortes différences régionales : les précipitations sont nettement plus élevées au sud qu’au nord et varient selon les années.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2219,7 +2219,7 @@ window.LOCAL_QUESTIONS = [
       "2 500 km"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours indique que le fleuve Sénégal est long de 1 750 km et que son bassin couvre environ 350 000 km² au Mali, en Mauritanie et au Sénégal.",
+    "explication": "Le support de cours retient 1 750 km. Les publications de l’OMVS donnent selon les documents environ 1 750 à 1 800 km (certaines indiquent près de 1 790 km) : il s’agit donc d’une longueur approximative, dépendante des méthodes de mesure.",
     "annee": null,
     "niveau": "Terminale"
   },
