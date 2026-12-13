@@ -54,6 +54,5 @@ const list=document.getElementById("list"),view=document.getElementById("view"),
 function draw(){document.getElementById("items").innerHTML=ITEMS.map(function(a){var t=(cur==="h"?"Histoire":"Géographie")+" · IA de "+a[0];return '<button class="pgbtn" data-k="'+cur+"-"+a[1]+'" data-t="'+t+'"><span>IA de '+a[0]+'</span><span class="muted">Lire ›</span></button>'}).join("");var d=document.getElementById("dl");d.href=PDFS[cur];d.download=NAMES[cur];document.querySelectorAll(".chip").forEach(function(c){c.classList.toggle("on",c.dataset.m===cur)})}
 document.querySelectorAll(".chip").forEach(function(c){c.addEventListener("click",function(){cur=c.dataset.m;draw()})});
 document.getElementById("items").addEventListener("click",function(e){var b=e.target.closest("button");if(b)show(b.dataset.k,b.dataset.t)});
-draw();</script>
-<script src="ui.js"></script></body>
+draw();</script></body>
 </html>
