@@ -83,18 +83,18 @@ window.LOCAL_QUESTIONS = [
     "id": "local_na_6",
     "matiere": "Histoire",
     "theme": "Leçon 2 · I.1 La formation des blocs",
-    "question": "Quel est le montant de l’aide du plan Marshall (1948-1952) ?",
+    "question": "Quel montant d’aide les États-Unis accordent-ils aux pays européens dans le cadre du plan Marshall (1948-1951) ?",
     "options": [
-      "12,5 milliards de dollars",
-      "2,5 milliards de dollars",
-      "50 milliards de dollars",
-      "125 milliards de dollars"
+      "Environ 13,3 milliards de dollars",
+      "Environ 2,5 milliards de dollars",
+      "Environ 50 milliards de dollars",
+      "Environ 125 milliards de dollars"
     ],
     "bonne_reponse": 0,
-    "explication": "Le programme d’aide américain mis en œuvre de 1948 à 1952 représente environ 13 milliards de dollars courants (souvent arrondis à 12,5 ou 13 milliards selon les sources et les conversions retenues). Seize pays européens en bénéficient.",
+    "explication": "Entre 1948 et 1951, les États-Unis consacrent environ 13,3 milliards de dollars courants au plan Marshall. Seize pays européens participent au programme initial. Il faut distinguer ce montant historique en dollars de l’époque de ses équivalents calculés en valeur actuelle.",
     "annee": null,
     "niveau": "Terminale"
-  },
+  }
   {
     "id": "local_na_7",
     "matiere": "Histoire",
