@@ -2227,15 +2227,15 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g18_1",
     "matiere": "Géographie",
     "theme": "Leçon 18 · Les problèmes économiques du Sénégal",
-    "question": "Quelle part de la population active le secteur agricole emploie-t-il selon les données 2024 du cours ?",
+    "question": "Selon le RGPH-5 de 2023, quelle part des actifs occupés relève du secteur primaire ?",
     "options": [
-      "21,6 %",
-      "12,6 %",
-      "35,8 %",
-      "55,8 %"
+      "33,8 %",
+      "16,2 %",
+      "50,0 %",
+      "21,6 %"
     ],
     "bonne_reponse": 0,
-    "explication": "Les données 2024 présentées dans le cours indiquent que l’agriculture emploie 21,6 % de la population active, tout en contribuant à 18,2 % du PIB.",
+    "explication": "Le RGPH-5 de 2023 publié par l’ANSD répartit les actifs occupés entre le secteur primaire (33,8 %), le secondaire (16,2 %) et le tertiaire (50,0 %). Il s’agit de la répartition des actifs occupés, pas de toute la population active.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2259,15 +2259,15 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g18_3",
     "matiere": "Géographie",
     "theme": "Leçon 18 · Les problèmes économiques du Sénégal",
-    "question": "Quelle part de la population active le secteur tertiaire emploie-t-il selon les données 2024 du cours ?",
+    "question": "Selon le RGPH-5 de 2023, quelle part des actifs occupés relève du secteur tertiaire ?",
     "options": [
-      "55,8 %",
-      "18,2 %",
-      "22,6 %",
-      "35,1 %"
+      "50,0 %",
+      "16,2 %",
+      "33,8 %",
+      "55,8 %"
     ],
     "bonne_reponse": 0,
-    "explication": "Selon les données 2024 du cours, les activités tertiaires emploient 55,8 % de la population active et contribuent à 56,5 % du PIB.",
+    "explication": "Le RGPH-5 de 2023 publié par l’ANSD indique que le secteur tertiaire regroupe 50,0 % des actifs occupés, devant le secteur primaire (33,8 %) et le secondaire (16,2 %).",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2467,7 +2467,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g15a_3",
     "matiere": "Géographie",
     "theme": "Leçon 15 · Développement du continent africain",
-    "question": "Quel problème ressort du commerce extérieur africain en 2024 dans le tableau du cours ?",
+    "question": "Selon le rapport EAC 2024 fondé sur les statistiques de l’OMC, quel déséquilibre caractérise le commerce africain de marchandises ?",
     "options": [
       "Un déficit commercial, car les importations dépassent les exportations",
       "Un excédent commercial important",
@@ -2475,7 +2475,7 @@ window.LOCAL_QUESTIONS = [
       "L’absence totale d’échanges avec l’étranger"
     ],
     "bonne_reponse": 0,
-    "explication": "En 2024, les exportations africaines sont de 626,95 milliards de dollars contre 725,7 milliards d’importations : le solde est déficitaire.",
+    "explication": "Le rapport EAC 2024 indique environ 627 milliards de dollars d’exportations africaines de marchandises contre 726 milliards d’importations. Le solde est donc déficitaire d’environ 99 milliards de dollars. Les montants sont arrondis.",
     "annee": null,
     "niveau": "Terminale"
   },
