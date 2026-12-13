@@ -2643,15 +2643,15 @@ window.LOCAL_QUESTIONS = [
     "id": "app_h1l_3",
     "matiere": "Histoire",
     "theme": "Leçon 1 · Conséquences de la 2e guerre mondiale",
-    "question": "Quel pays voit son PNB chuter de 48 % ?",
+    "question": "Aux Pays-Bas, à quel niveau moyen l’indice de production industrielle tombe-t-il au second semestre de 1945 (base 1938 = 100) ?",
     "options": [
-      "Les Pays-Bas",
-      "La France",
-      "L’URSS",
-      "La Grande-Bretagne"
+      "48",
+      "75",
+      "100",
+      "125"
     ],
     "bonne_reponse": 0,
-    "explication": "Les données du cours attribuent aux Pays-Bas une baisse de 48 % du PNB. Ce chiffre est une statistique de référence du document pédagogique ; il doit être conservé avec sa source et sa période pour éviter de le généraliser.",
+    "explication": "Un document économique de la Banque mondiale indique que l’indice général de production industrielle des Pays-Bas, base 1938 = 100, s’établit en moyenne à 48 au second semestre de 1945. Attention : il s’agit de l’indice de production industrielle, et non d’une baisse de 48 % du PNB. Les deux indicateurs ne doivent pas être confondus.",
     "annee": null,
     "niveau": "Terminale"
   },
