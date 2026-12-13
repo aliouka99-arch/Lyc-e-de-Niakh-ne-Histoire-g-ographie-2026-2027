@@ -2078,7 +2078,7 @@ window.LOCAL_QUESTIONS = [
     "explication": "L’annonce politique est rendue publique le 29 octobre 2015, à l’issue du cinquième plénum du Parti communiste chinois. La réforme législative est adoptée le 27 décembre 2015 et entre en vigueur le 1er janvier 2016. Il faut donc distinguer l’annonce de la date d’application effective.",
     "annee": null,
     "niveau": "Terminale"
-  }
+  },
   {
     "id": "local_g11_3",
     "matiere": "Géographie",
