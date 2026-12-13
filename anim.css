@@ -26,5 +26,5 @@ nav button{position:relative;z-index:1}
 #ring{--p:0;width:150px;height:150px;border-radius:50%;margin:10px auto;background:conic-gradient(#e4ad45 calc(var(--p)*1%),#dce4ec 0);display:grid;place-items:center}
 #ring b{background:#fff;width:116px;height:116px;border-radius:50%;display:grid;place-items:center;font-size:2rem;color:#102b46}
 .bit{position:fixed;width:9px;height:14px;z-index:99;pointer-events:none}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+}
 @media print{.ink,#ring,#streak,.bit{display:none!important}}
