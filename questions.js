@@ -3301,13 +3301,13 @@ window.LOCAL_QUESTIONS = [
     "theme": "Leçon 1 · Le système-monde",
     "question": "Quels pays forment les BRICS à l’origine ?",
     "options": [
-      "Brésil, Russie, Inde, Chine, Afrique du Sud",
-      "Brésil, Rwanda, Irak, Cuba, Syrie",
-      "Bolivie, Russie, Inde, Corée, Suède",
-      "Belgique, Roumanie, Italie, Chine, Sénégal"
+      "Brésil, Russie, Inde et Chine",
+      "Brésil, Russie, Inde, Chine et Afrique du Sud",
+      "Brésil, Rwanda, Irak et Cuba",
+      "Belgique, Roumanie, Italie et Chine"
     ],
     "bonne_reponse": 0,
-    "explication": "Les BRICS désignent à l’origine le Brésil, la Russie, l’Inde et la Chine. L’Afrique du Sud rejoint le groupe en 2010 ; elle ne faisait donc pas partie de l’acronyme initial BRIC.",
+    "explication": "L’acronyme BRIC désigne à l’origine le Brésil, la Russie, l’Inde et la Chine. L’Afrique du Sud rejoint le groupe en 2010 : le sigle devient alors BRICS. Il faut donc distinguer la composition initiale du groupe de sa composition élargie.",
     "annee": null,
     "niveau": "Terminale"
   },
