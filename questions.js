@@ -2451,15 +2451,15 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g15a_2",
     "matiere": "Géographie",
     "theme": "Leçon 15 · Développement du continent africain",
-    "question": "En quelle année la ZLECAf entre-t-elle en vigueur selon le cours ?",
+    "question": "En quelle année l’accord de la ZLECAf entre-t-il officiellement en vigueur ?",
     "options": [
-      "2021",
+      "2019",
       "2015",
       "2018",
-      "2025"
+      "2021"
     ],
     "bonne_reponse": 0,
-    "explication": "Signée en mars 2018 à Kigali, la Zone de libre-échange continentale africaine entre en vigueur en janvier 2021.",
+    "explication": "L’accord de la ZLECAf entre officiellement en vigueur le 30 mai 2019. Le 1er janvier 2021 correspond au lancement des échanges commerciaux dans le cadre de la zone : il faut distinguer l’entrée en vigueur juridique du début des échanges.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -2515,15 +2515,15 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g16a_3",
     "matiere": "Géographie",
     "theme": "Leçon 16 · Milieux naturels et populations du Sénégal",
-    "question": "Quelle proportion de la population sénégalaise a moins de 15 ans en 2024 dans le tableau du cours ?",
+    "question": "Selon le RGPH-5 de 2023, quelle proportion de la population sénégalaise a moins de 15 ans ?",
     "options": [
-      "40,69 %",
-      "3,42 %",
-      "18,2 %",
-      "55,8 %"
+      "39,1 %",
+      "3,8 %",
+      "19,0 %",
+      "54,7 %"
     ],
     "bonne_reponse": 0,
-    "explication": "Le tableau sociodémographique du cours indique que les 0-14 ans représentent 40,69 % de la population en 2024.",
+    "explication": "Les résultats du RGPH-5 de 2023 publiés par l’ANSD indiquent que les moins de 15 ans représentent 39,1 % de la population résidente. Les 3,8 % correspondent aux personnes âgées de 65 ans ou plus, et 54,7 % au taux d’urbanisation.",
     "annee": null,
     "niveau": "Terminale"
   },
