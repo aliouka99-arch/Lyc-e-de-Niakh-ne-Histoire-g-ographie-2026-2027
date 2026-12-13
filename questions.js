@@ -1291,7 +1291,7 @@ window.LOCAL_QUESTIONS = [
       "Damas"
     ],
     "bonne_reponse": 0,
-    "explication": "Il part de La Mecque vers Médine.",
+    "explication": "Lors de l’Hégire, en 622, le Prophète Muhammad quitte La Mecque pour rejoindre Yathrib, qui prend ensuite le nom de Médine. Cet événement marque le début du calendrier musulman.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3083,7 +3083,7 @@ window.LOCAL_QUESTIONS = [
       "À Moscou"
     ],
     "bonne_reponse": 0,
-    "explication": "Cette période se traduit par des accords (armistice de Panmunjom, accords de Genève de 1954), des sommets (Genève 1955, visite de Khrouchtchev aux États-Unis en 1959, rencontre avec Kennedy à Vienne en 1961) et la rivalité scientifique (Spoutnik 1 en 1957).",
+    "explication": "Nikita Khrouchtchev, dirigeant soviétique, rencontre le président américain John F. Kennedy à Vienne, en Autriche, les 3 et 4 juin 1961. Cette rencontre ne permet pas de résoudre les principales tensions entre les deux puissances.",
     "annee": null,
     "niveau": "Terminale"
   },
@@ -3419,7 +3419,7 @@ window.LOCAL_QUESTIONS = [
       "Le sommet de Davos"
     ],
     "bonne_reponse": 0,
-    "explication": "Ses conséquences sont inégales : profits mal répartis, chômage au Nord et bas salaires au Sud, risques financiers, dégradation de l’environnement (gaz à effet de serre, perte de biodiversité) et uniformisation culturelle. Ces inégalités expliquent les contestations des altermondialistes et les sommets sur le climat depuis Rio (1992).",
+    "explication": "Le sommet de la Terre de Rio se tient en juin 1992 au Brésil. Il réunit des représentants de nombreux États autour des enjeux environnementaux et du développement durable. Il contribue notamment à l’adoption de la Déclaration de Rio et d’Action 21 (Agenda 21).",
     "annee": null,
     "niveau": "Terminale"
   },
