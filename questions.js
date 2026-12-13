@@ -94,7 +94,7 @@ window.LOCAL_QUESTIONS = [
     "explication": "Entre 1948 et 1951, les États-Unis consacrent environ 13,3 milliards de dollars courants au plan Marshall. Seize pays européens participent au programme initial. Il faut distinguer ce montant historique en dollars de l’époque de ses équivalents calculés en valeur actuelle.",
     "annee": null,
     "niveau": "Terminale"
-  }
+  },
   {
     "id": "local_na_7",
     "matiere": "Histoire",
@@ -366,7 +366,7 @@ window.LOCAL_QUESTIONS = [
     "explication": "Truman veut éviter l’extension de la guerre de Corée à un conflit plus vaste. MacArthur critique publiquement cette stratégie et préconise des actions plus larges contre la Chine. La possibilité d’un recours à l’arme atomique fait partie des inquiétudes, mais elle ne résume pas à elle seule les raisons de son limogeage. Truman rappelle aussi que les commandants militaires doivent respecter la politique définie par le pouvoir civil.",
     "annee": null,
     "niveau": "Terminale"
-  }
+  },
   {
     "id": "local_nb_13",
     "matiere": "Histoire",
@@ -542,7 +542,7 @@ window.LOCAL_QUESTIONS = [
     "explication": "Le 22 octobre 1962, John F. Kennedy annonce une « quarantaine » navale autour de Cuba afin d’empêcher l’arrivée de nouveaux armements soviétiques. Le terme officiel est « quarantaine », même si l’on parle souvent de blocus dans les résumés historiques.",
     "annee": null,
     "niveau": "Terminale"
-  }
+  },
   {
     "id": "local_nc_11",
     "matiere": "Histoire",
@@ -638,7 +638,7 @@ window.LOCAL_QUESTIONS = [
     "explication": "À partir du 24-27 décembre 1979, l’URSS envoie des troupes en Afghanistan, renverse Hafizullah Amin et installe Babrak Karmal à la tête du régime. Cette intervention déclenche une guerre longue et contribue à raviver la guerre froide. Il ne s’agit pas d’une annexion officielle du pays.",
     "annee": null,
     "niveau": "Terminale"
-  }
+  },
   {
     "id": "local_nd_2",
     "matiere": "Histoire",
@@ -654,7 +654,7 @@ window.LOCAL_QUESTIONS = [
     "explication": "Le président Jimmy Carter appelle au boycott des Jeux olympiques de Moscou de 1980 pour protester contre l’intervention soviétique en Afghanistan. Les États-Unis conduisent cette initiative, suivis par plusieurs pays, mais tous les alliés occidentaux ne participent pas au boycott.",
     "annee": null,
     "niveau": "Terminale"
-  }
+  },
   {
     "id": "local_nd_3",
     "matiere": "Histoire",
@@ -2126,7 +2126,7 @@ window.LOCAL_QUESTIONS = [
     "explication": "Selon le RGPH-5 de 2023, les populations sont surtout concentrées dans l’Ouest et le Centre du pays. Les régions du Nord et de l’Est sont globalement moins densément peuplées, avec des contrastes locaux.",
     "annee": null,
     "niveau": "Terminale"
-  }
+  },
   {
     "id": "local_g16_2",
     "matiere": "Géographie",
@@ -2142,7 +2142,7 @@ window.LOCAL_QUESTIONS = [
     "explication": "Le RGPH-5 de 2023 indique environ 23 habitants par km² dans la région de Tambacounda et 15 dans celle de Kédougou. Bakel est un département de la région de Tambacounda, et non une région administrative.",
     "annee": null,
     "niveau": "Terminale"
-  }
+  },
   {
     "id": "local_g17_1",
     "matiere": "Géographie",
@@ -2478,7 +2478,7 @@ window.LOCAL_QUESTIONS = [
     "explication": "Les données de l’OMC pour 2024 reprises dans le cours indiquent environ 627 milliards de dollars d’exportations africaines de marchandises contre 726 milliards d’importations. Le solde est donc déficitaire d’environ 99 milliards de dollars. Les montants sont arrondis.",
     "annee": null,
     "niveau": "Terminale"
-  }
+  },
   {
     "id": "local_g16a_1",
     "matiere": "Géographie",
