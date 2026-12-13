@@ -787,7 +787,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_nd_11",
     "matiere": "Histoire",
     "theme": "Leçon 2 · II.B Guerre fraîche et fin de la bipolarisation",
-    "question": "Qu’est-il dissous en 1991 avec le CAEM ?",
+    "question": "Quel autre organisme militaire du bloc de l’Est est dissous en 1991, avec le CAEM ?",
     "options": [
       "Le Pacte de Varsovie",
       "L’OTAN",
@@ -1955,7 +1955,7 @@ window.LOCAL_QUESTIONS = [
     "id": "local_g7_2",
     "matiere": "Géographie",
     "theme": "Leçon 7 · La construction européenne",
-    "question": "En quelle année la CECA est-elle créée par six pays européens ?",
+    "question": "En quelle année le traité de Paris instituant la CECA est-il signé par six pays européens ?",
     "options": [
       "1951",
       "1945",
