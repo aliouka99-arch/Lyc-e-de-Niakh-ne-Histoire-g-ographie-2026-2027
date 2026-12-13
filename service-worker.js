@@ -1,11 +1,13 @@
-const CACHE_NAME = "bac-hg-reussite-v3";
+const CACHE_NAME = "bac-hg-reussite-v4";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./ressources.html",
   "./questions.js",
   "./manifest.webmanifest",
-  "./icon.svg"
+  "./icon.svg",
+  "./anim.css?v=1",
+  "./anim.js?v=1"
 ];
 
 self.addEventListener("install", event => {

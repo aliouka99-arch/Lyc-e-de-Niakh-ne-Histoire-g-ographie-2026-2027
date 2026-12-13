@@ -1,0 +1,30 @@
+header{position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:28px double #e4ad4540;animation:spin 40s linear infinite;border-style:dashed;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+header .wrap{position:relative;z-index:1}
+nav{position:relative}
+nav button,.navlink{transition:transform .2s,background .3s,color .3s}
+nav button:hover,.navlink:hover{transform:translateY(-3px)}
+nav button.active{background:transparent;color:#102b46}
+.ink{position:absolute;z-index:0;background:#fff;border-radius:10px;transition:all .45s cubic-bezier(.3,1.5,.5,1)}
+nav button{position:relative;z-index:1}
+.tab:not(.hidden){animation:enter .45s ease both}
+@keyframes enter{from{opacity:0;transform:translateX(28px)}}
+#bar{transition:width .6s cubic-bezier(.3,1.4,.5,1);background-image:repeating-linear-gradient(45deg,#e4ad45 0 10px,#f4d28e 10px 20px);background-size:28px 28px;animation:stripes 1s linear infinite}
+@keyframes stripes{to{background-position:28px 0}}
+#questionText{animation:enter .4s ease}
+#options>*{animation:drop .45s ease backwards;transition:transform .15s,border-color .2s,background .3s}
+#options>:nth-child(2){animation-delay:.08s}#options>:nth-child(3){animation-delay:.16s}#options>:nth-child(4){animation-delay:.24s}
+#options>:hover{transform:translateX(6px)}#options>:active{transform:scale(.97)}
+@keyframes drop{from{opacity:0;transform:translateY(18px) scale(.96)}}
+#options>.correct{animation:pop .5s}
+#options>.wrong{animation:shake .45s}
+@keyframes pop{50%{transform:scale(1.05);box-shadow:0 0 0 8px #16794b33}}
+@keyframes shake{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+#streak{font-weight:800;color:#8a5a00;min-height:1.5em}
+#streak.go{animation:pop .5s}
+#ring{--p:0;width:150px;height:150px;border-radius:50%;margin:10px auto;background:conic-gradient(#e4ad45 calc(var(--p)*1%),#dce4ec 0);display:grid;place-items:center}
+#ring b{background:#fff;width:116px;height:116px;border-radius:50%;display:grid;place-items:center;font-size:2rem;color:#102b46}
+.bit{position:fixed;width:9px;height:14px;z-index:99;pointer-events:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.ink,#ring,#streak,.bit{display:none!important}}

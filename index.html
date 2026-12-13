@@ -23,6 +23,7 @@ th,td{border:1px solid #999}
 a{color:#000;text-decoration:none}
 }
 </style>
+<link rel="stylesheet" href="anim.css?v=1">
 </head>
 <body>
 <header><div class="wrap">
@@ -51,7 +52,7 @@ a{color:#000;text-decoration:none}
 <section id="student" class="tab hidden">
 <div class="panel"><h2>Espace élève</h2><div id="studentLoggedOut"><p class="muted">Crée ton compte une seule fois ou connecte-toi avec ton code personnel.</p><div class="row"><button class="primary" id="showRegister">Créer mon compte</button><button class="secondary" id="showLogin">J’ai déjà un code</button></div>
 <div id="registerForm" class="hidden"><hr class="divider"><h3>Créer un compte</h3><div class="field"><label>Prénom</label><input id="firstName" autocomplete="given-name"></div><div class="field"><label>Nom</label><input id="lastName" autocomplete="family-name"></div><div class="field"><label>Classe</label><select id="className"><option value="">Choisir</option><option>Terminale L1</option><option>Terminale L2</option><option>Terminale S1</option><option>Terminale S2</option><option>Autre classe</option></select></div><button class="primary" id="registerBtn">Créer mon compte</button></div>
-<div id="loginForm" class="hidden"><hr class="divider"><h3>Connexion</h3><div class="field"><label>Code personnel à 8 caractères</label><input id="studentCode" maxlength="8" autocomplete="one-time-code"></div><button class="primary" id="loginBtn">Me connecter</button></div><div id="studentMessage"></div></div>
+<div id="loginForm" class="hidden"><hr class="divider"><h3>Connexion</h3><div class="field"><label>Code personnel à 8 caractères</label><input id="studentCode" maxlength="8" autocomplete="one-time-code"></div><button class="primary" id="loginBtn">Me connecter</button><p class="muted">Code oublié ? Signale-le à ton professeur.</p></div><div id="studentMessage"></div></div>
 <div id="studentLoggedIn" class="hidden"><div class="notice success">Connecté : <strong id="studentName"></strong> · <span id="studentClass"></span></div><div class="row"><button id="refreshResults" class="primary">Actualiser mes résultats</button><button id="printStudentResults" class="secondary">Imprimer mes résultats</button><button id="logout" class="secondary">Déconnexion</button></div><div id="myResults" class="tablewrap" style="margin-top:15px"></div></div></div>
 <div id="newCode" class="panel hidden"><h3>Ton code personnel</h3><p>Conserve ce code : il te permettra de te reconnecter depuis un autre appareil.</p><div class="row"><strong id="newCodeValue" style="font-size:1.6rem;letter-spacing:.12em"></strong><button id="copyCode" class="secondary">Copier le code</button></div><p class="small muted">Ce code ne pourra pas être affiché une deuxième fois. Note-le dans un endroit sûr.</p></div>
 </section>
@@ -126,4 +127,5 @@ fetchQuestions().catch(e=>{$("quizStatus").textContent="Impossible de charger le
 })();
 </script>
 <script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(() => {})); }</script>
+<script src="anim.js?v=1"></script>
 </body></html>
