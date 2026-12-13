@@ -49,6 +49,56 @@ main .panel:hover,main .card:hover,main .c:hover,main .doc:hover{transform:trans
 @media(max-width:700px){header:after{width:135px;height:135px;right:-58px;top:-60px}}
 /* Animations maintenues : l’utilisateur a explicitement demandé des effets visuels. */
 </style>
+<style id="bac-hg-dashboard-v1">
+:root{--navy:#082746;--deep:#061d38;--blue:#0c3b63;--gold:#edb83f;--paper:#f2f6fa;--ink:#10263d;--muted:#627489;--line:#dce5ee}
+body{background:var(--paper)}
+header{background:linear-gradient(145deg,#061d38 0%,#0b3b63 72%,#14527b 100%);padding:18px 16px 22px}
+header .wrap,main{max-width:1080px}
+.brand{font-size:clamp(1.8rem,6vw,2.6rem);letter-spacing:-.035em}
+.sub{font-size:1.05rem}
+.year{border-color:#e7c77c88;color:#fff;padding:7px 13px}
+nav{gap:8px}
+nav button{border-radius:24px;padding:10px 15px}
+nav .navlink,nav button[data-tab="print"]{display:none}
+main{padding:20px 15px 55px}
+#home{display:block}
+.dash-search{margin:0 0 14px}
+.searchbox{display:flex;align-items:center;gap:10px;background:white;border:2px solid var(--gold);border-radius:18px;padding:0 14px;box-shadow:0 5px 18px #08274612}
+.searchbox>span{font-size:1.8rem;color:var(--navy);line-height:1}
+.searchbox input{border:0!important;outline:0!important;box-shadow:none!important;padding:14px 0;font-size:1rem;min-width:0}
+.dash-summary{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:23px;box-shadow:0 6px 20px #0827460c}
+.summary-title{display:flex;align-items:center;gap:12px;color:var(--navy);margin-bottom:14px}
+.summary-icon{width:42px;height:42px;border-radius:13px;background:#fff2d0;color:#91610a;display:grid;place-items:center;font-size:1.6rem}
+.summary-title strong{display:block;font-size:1.08rem}
+.summary-title small{display:block;color:var(--muted);font-size:.84rem}
+.summary-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);padding-top:12px;gap:8px}
+.summary-stats>div{text-align:center}
+.summary-stats>div+div{border-left:1px solid var(--line)}
+.summary-stats strong{display:block;color:var(--navy);font-size:1.35rem}
+.summary-stats span{display:block;color:var(--muted);font-size:.76rem;line-height:1.25}
+.section-heading{font-size:1.15rem;color:var(--navy);margin:0 0 13px}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.resource-tile{min-width:0;min-height:190px;border-radius:18px;padding:17px 14px;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;box-shadow:0 6px 16px #08274617;transition:transform .18s ease,box-shadow .18s ease}
+.resource-tile:active{transform:scale(.97)}
+.resource-tile:hover{transform:translateY(-3px);box-shadow:0 11px 22px #08274625}
+.tile-blue{background:linear-gradient(145deg,#082746,#104b76);color:#fff;border:1px solid #1c5c85}
+.tile-gold{background:linear-gradient(145deg,#ffda70,#e9ae2f);color:#172b42;border:1px solid #edc25b}
+.tile-icon{font-size:2.25rem;line-height:1.15;font-weight:800}
+.resource-tile strong{font-size:1rem;line-height:1.25}
+.resource-tile small{font-size:.8rem;line-height:1.25;opacity:.86}
+.tile-action{margin-top:3px;font-size:.83rem;font-weight:800;padding:6px 13px;border-radius:30px;background:#ffffff22}
+.tile-gold .tile-action{background:#fff9}
+.tile-action b{font-size:1.15rem;margin-left:4px}
+.info-strip{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:17px;padding:15px;margin-top:18px;box-shadow:0 4px 15px #0827460a}
+.info-symbol{width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:grid;place-items:center;background:#ffedbd;color:#78520a;font-weight:900}
+.info-strip strong{color:var(--navy)}
+.info-strip p{margin:3px 0 0;color:var(--muted);font-size:.88rem}
+.howto{margin-top:16px}
+.hidden-resource{display:none!important}
+@media(min-width:760px){.resource-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.resource-tile{min-height:205px}.dash-summary{display:flex;align-items:center;justify-content:space-between;gap:20px}.summary-title{margin:0;min-width:240px}.summary-stats{border:0;padding:0;flex:1}.summary-stats>div+div{border-left:1px solid var(--line)}}
+@media(max-width:390px){.resource-grid{gap:9px}.resource-tile{min-height:174px;padding:13px 9px}.resource-tile strong{font-size:.92rem}.resource-tile small{font-size:.74rem}}
+@media(prefers-reduced-motion:reduce){.resource-tile{transition:none}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -62,12 +112,47 @@ main .panel:hover,main .card:hover,main .c:hover,main .doc:hover{transform:trans
 </div></header>
 <main>
 <section id="home" class="tab">
-<div class="hero">
-<div class="panel"><span class="pill">Préparation au baccalauréat</span><h2>Bienvenue dans ton espace de révision</h2><p>Entraîne-toi sur les thèmes d’Histoire et de Géographie, vérifie tes réponses et conserve tes résultats pour mesurer tes progrès.</p><div class="row"><button class="primary" data-go="quiz">Commencer un quiz</button><button class="secondary" data-go="student">Mon espace élève</button></div></div>
-<div class="panel"><div class="statgrid"><div class="stat"><strong id="qcount">226</strong><span class="small muted">questions publiées</span></div><div class="stat"><strong>2</strong><span class="small muted">matières</span></div><div class="stat"><strong>2027</strong><span class="small muted">session</span></div></div><p class="small muted">Les questions sont chargées depuis la base pédagogique de l’établissement.</p></div>
+<div class="dash-search">
+<label class="searchbox"><span aria-hidden="true">⌕</span><input id="resourceSearch" type="search" placeholder="Rechercher un cours, un sujet, un thème…" aria-label="Rechercher une ressource"><span aria-hidden="true">⌕</span></label>
 </div>
-<div class="panel"><h2>Ressources de révision</h2><p class="muted">Cours, sujets, épreuves et exercices à consulter.</p><div class="row"><a class="btn gold" style="text-decoration:none" href="ressources.html">Cours, leçons et frises</a><a class="btn gold" style="text-decoration:none" href="supports.html">Supports HG Terminales · Édition 2027</a><a class="btn gold" style="text-decoration:none" href="compositions.html">Sujets de composition du premier semestre par Inspection d’Académie</a><a class="btn gold" style="text-decoration:none" href="epreuves-bac.html">Compilation des Épreuves du BAC HG</a><a class="btn gold" style="text-decoration:none" href="exercices.html">Exercices par Inspection d’Académie (Histoire et Géographie)</a><a class="btn gold" style="text-decoration:none" href="annales-bac.html">Annales BAC général et BAC blancs par Académie</a></div></div>
-<div class="panel"><h2>Comment utiliser la plateforme ?</h2><ol><li>Crée ton compte élève et conserve ton code personnel.</li><li>Choisis une matière et un thème.</li><li>Réponds aux questions et consulte les explications.</li><li>Retrouve tes résultats dans ton espace élève.</li></ol><div class="notice">Conseil : lis attentivement chaque question avant de sélectionner une réponse. Les résultats enregistrés permettent de suivre tes progrès.</div></div>
+<div class="dash-summary">
+<div class="summary-title"><span class="summary-icon">▥</span><div><strong>Ma préparation au BAC</strong><small>Les ressources pour progresser à ton rythme</small></div></div>
+<div class="summary-stats">
+<div><strong id="qcount">226</strong><span>Questions disponibles</span></div>
+<div><strong>2</strong><span>Matières</span></div>
+<div><strong>2027</strong><span>Session</span></div>
+</div>
+</div>
+<h2 class="section-heading">Réviser et s’entraîner</h2>
+<div class="resource-grid" id="resourceGrid">
+<a class="resource-tile tile-blue" href="exercices.html" data-search="exercices inspection académie histoire géographie sujets corrigés">
+<span class="tile-icon">☑</span><strong>Exercices par inspection</strong><small>Sujets corrigés par académie</small><span class="tile-action">Accéder <b>›</b></span>
+</a>
+<a class="resource-tile tile-gold" href="annales-bac.html" data-search="annales bac blancs sujets académie corrigés">
+<span class="tile-icon">▤</span><strong>Annales BAC et BAC blancs</strong><small>Sujets et corrigés par académie</small><span class="tile-action">Accéder <b>›</b></span>
+</a>
+<a class="resource-tile tile-blue" href="epreuves-bac.html" data-search="épreuves bac histoire géographie examens officiels">
+<span class="tile-icon">▧</span><strong>Épreuves du BAC HG</strong><small>Sujets officiels et corrigés</small><span class="tile-action">Accéder <b>›</b></span>
+</a>
+<a class="resource-tile tile-gold" href="compositions.html" data-search="compositions premier semestre inspection académie devoirs">
+<span class="tile-icon">✎</span><strong>Compositions du 1er semestre</strong><small>Sujets par inspection d’académie</small><span class="tile-action">Accéder <b>›</b></span>
+</a>
+<a class="resource-tile tile-blue" href="supports.html" data-search="supports cours terminales 2027 leçons fiches">
+<span class="tile-icon">▣</span><strong>Supports HG Terminales</strong><small>Cours, leçons, fiches et frises</small><span class="tile-action">Accéder <b>›</b></span>
+</a>
+<a class="resource-tile tile-gold" href="methodologie.html" data-search="méthodologie dissertation commentaire historique histoire géographie">
+<span class="tile-icon">▱</span><strong>Méthodologie en HG</strong><small>Dissertation et commentaire historique</small><span class="tile-action">Accéder <b>›</b></span>
+</a>
+<a class="resource-tile tile-blue" href="ressources.html" data-search="cours leçons frises chronologie histoire géographie">
+<span class="tile-icon">▤</span><strong>Cours, leçons et frises</strong><small>Consolider les connaissances</small><span class="tile-action">Accéder <b>›</b></span>
+</a>
+<a class="resource-tile tile-gold" href="#quiz" data-go="quiz" data-search="quiz questions entraînement test histoire géographie">
+<span class="tile-icon">?</span><strong>Faire un quiz</strong><small>Tester ses connaissances</small><span class="tile-action">Commencer <b>›</b></span>
+</a>
+</div>
+<p id="noResource" class="notice hidden">Aucune ressource ne correspond à cette recherche.</p>
+<div class="info-strip"><span class="info-symbol">i</span><div><strong>Conseil de préparation</strong><p>Travaille régulièrement, entraîne-toi sur les sujets et prends le temps de comprendre tes erreurs.</p></div></div>
+<div class="panel howto"><h2>Comment utiliser la plateforme ?</h2><ol><li>Crée ton compte élève et conserve ton code personnel.</li><li>Choisis une matière et un thème.</li><li>Réponds aux questions et consulte les explications.</li><li>Retrouve tes résultats dans ton espace élève.</li></ol></div>
 </section>
 <section id="quiz" class="tab hidden">
 <div class="panel"><h2>Faire un quiz</h2><div class="row"><div class="field" style="flex:1;min-width:180px"><label for="subject">Matière</label><select id="subject"><option value="">Toutes les matières</option><option>Histoire</option><option>Géographie</option></select></div><div class="field" style="flex:2;min-width:220px"><label for="theme">Thème</label><select id="theme"><option value="">Tous les thèmes</option></select></div><div class="field" style="width:130px"><label for="limit">Questions</label><select id="limit"><option>10</option><option>15</option><option>20</option><option value="all">Toutes</option></select></div></div><div class="row"><button id="loadQuiz" class="primary">Charger les questions</button><span id="quizStatus" class="muted small">Chargement des thèmes…</span></div></div>
@@ -154,4 +239,7 @@ fetchQuestions().catch(e=>{$("quizStatus").textContent="Impossible de charger le
 </script>
 <script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(() => {})); }</script>
 <script src="anim.js?v=1"></script>
-<script src="ui.js"></script></body></html>
+<script src="ui.js"></script><script>
+(()=>{const input=document.getElementById("resourceSearch"),grid=document.getElementById("resourceGrid"),empty=document.getElementById("noResource");if(!input||!grid)return;input.addEventListener("input",()=>{const q=input.value.trim().toLocaleLowerCase("fr");let shown=0;grid.querySelectorAll(".resource-tile").forEach(card=>{const text=(card.innerText+" "+(card.dataset.search||"")).toLocaleLowerCase("fr");const ok=text.includes(q);card.classList.toggle("hidden-resource",!ok);if(ok)shown++;});empty.classList.toggle("hidden",shown>0);});})();
+</script>
+</body></html>
