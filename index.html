@@ -89,9 +89,9 @@ main{padding:20px 15px 55px}
 .tile-action{margin-top:3px;font-size:.83rem;font-weight:800;padding:6px 13px;border-radius:30px;background:#ffffff22}
 .tile-gold .tile-action{background:#fff9}
 .tile-action b{font-size:1.15rem;margin-left:4px}
-.info-strip{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:17px;padding:15px;margin-top:18px;box-shadow:0 4px 15px #0827460a}
+.info-strip{text-decoration:none;color:inherit;cursor:pointer;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:17px;padding:15px;margin-top:18px;box-shadow:0 4px 15px #0827460a}
 .info-symbol{width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:grid;place-items:center;background:#ffedbd;color:#78520a;font-weight:900}
-.info-strip strong{color:var(--navy)}
+.info-strip strong{color:var(--navy)}.info-strip:hover{border-color:var(--gold);box-shadow:0 7px 20px #08274618}.info-strip:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .info-strip p{margin:3px 0 0;color:var(--muted);font-size:.88rem}
 .howto{margin-top:16px}
 .hidden-resource{display:none!important}
@@ -140,7 +140,7 @@ main{padding:15px 14px 30px}
 .tile-gold{background:linear-gradient(145deg,#ffda70,#eab333);color:#102a45;border:1px solid #edc25b}
 .tile-icon{font-size:2.4rem;line-height:1.1;font-weight:800}
 .resource-tile strong{font-size:.98rem;line-height:1.22}
-.info-strip{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:17px;padding:14px;margin-top:17px;box-shadow:0 4px 15px #0827460a}
+.info-strip{text-decoration:none;color:inherit;cursor:pointer;display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:17px;padding:14px;margin-top:17px;box-shadow:0 4px 15px #0827460a}
 .info-symbol{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;background:#ffedbd;font-size:1.25rem}
 .info-strip strong{color:var(--navy);font-size:1rem}
 .info-strip p{margin:3px 0 0;color:var(--muted);font-size:.83rem;line-height:1.3}
@@ -183,7 +183,7 @@ main{padding:15px 14px 30px}
 <a class="resource-tile tile-gold" href="methodologie.html" data-search="méthodologie dissertation commentaire historique histoire géographie"><span class="tile-icon">🎓</span><strong>Méthodologie<br>en HG</strong></a>
 </div>
 <p id="noResource" class="notice hidden">Aucune ressource ne correspond à cette recherche.</p>
-<div class="info-strip"><span class="info-symbol">📣</span><div><strong>Infos utiles</strong><p>BAC 2027 : programme, conseils et sujets d’entraînement.</p></div><span class="info-arrow">›</span></div>
+<a class="info-strip" href="epreuves-bac.html" aria-label="Ouvrir les informations utiles et les épreuves du BAC"><span class="info-symbol">📣</span><div><strong>Infos utiles</strong><p>BAC 2027 : programme, conseils et sujets d’entraînement. Appuie ici pour consulter les épreuves.</p></div><span class="info-arrow">›</span></a>
 <div class="quick-links"><a href="ressources.html">Cours, leçons et frises</a><a href="compositions.html">Compositions du 1er semestre</a><a href="compositions-second-semestre.html">Compositions du 2e semestre</a><a href="epreuves-bac.html">Épreuves du BAC</a></div>
 </section>
 <section id="quiz" class="tab hidden">
