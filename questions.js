@@ -2066,19 +2066,19 @@ window.LOCAL_QUESTIONS = [
   {
     "id": "local_g11_2",
     "matiere": "Géographie",
-    "theme": "Leçon 11 · Les problèmes démographiques de la Chine",
-    "question": "À quelle date la Chine décrète-t-elle la fin de la politique de l’enfant unique pour tous les couples ?",
+    "theme": "Leçon 11 · La Chine",
+    "question": "À quelle date la Chine annonce-t-elle la fin de la politique de l’enfant unique au profit de la politique universelle des deux enfants ?",
     "options": [
       "Le 29 octobre 2015",
-      "Le 1er janvier 2002",
-      "Le 7 février 1992",
-      "Le 12 décembre 2013"
+      "Le 1er janvier 2014",
+      "Le 27 décembre 2016",
+      "Le 1er janvier 2020"
     ],
     "bonne_reponse": 0,
-    "explication": "Le cours précise que le 29 octobre 2015, les autorités chinoises annoncent la fin de la politique de l’enfant unique et autorisent tous les couples à avoir un deuxième enfant.",
+    "explication": "L’annonce politique est rendue publique le 29 octobre 2015, à l’issue du cinquième plénum du Parti communiste chinois. La réforme législative est adoptée le 27 décembre 2015 et entre en vigueur le 1er janvier 2016. Il faut donc distinguer l’annonce de la date d’application effective.",
     "annee": null,
     "niveau": "Terminale"
-  },
+  }
   {
     "id": "local_g11_3",
     "matiere": "Géographie",
