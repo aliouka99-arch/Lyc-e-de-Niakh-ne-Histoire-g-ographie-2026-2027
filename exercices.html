@@ -27,7 +27,7 @@ button,.action{border:0;border-radius:10px;padding:11px 14px;font:inherit;font-w
 <main>
 <section class="panel">
 <h2>Banque de documents disponibles</h2>
-<p class="muted">Choisis une matière, puis ouvre ou télécharge le document correspondant. La liste ci-dessous reprend uniquement les fichiers réellement présents dans l’application.</p>
+<p class="muted">Choisis une matière pour consulter les compositions du premier semestre regroupées par Académie, ainsi que les autres exercices et fascicules disponibles.</p>
 <div class="tabs"><button class="tab active" data-kind="h">Histoire</button><button class="tab" data-kind="g">Géographie</button></div>
 <div id="files"></div>
 <div class="note">Si le lecteur PDF intégré ne s’affiche pas sur ton téléphone, utilise « Télécharger » puis ouvre le fichier avec ton lecteur PDF.</div>
@@ -37,6 +37,7 @@ button,.action{border:0;border-radius:10px;padding:11px 14px;font:inherit;font-w
 <script>
 const docs={
 h:[
+{title:"Compilation des compositions du premier semestre – Histoire",file:"compositions-premier-semestre-histoire.pdf",area:"Terminale · Toutes les Académies · Premier semestre"},
 {title:"Dakar – sujet 2024",file:"dakar-2024-sujet.pdf",area:"Inspection d’Académie de Dakar"},
 {title:"Dakar – corrigé 2024",file:"dakar-2024-corrige.pdf",area:"Inspection d’Académie de Dakar"},
 {title:"Diourbel – 2024",file:"diourbel-2024.pdf",area:"Inspection d’Académie de Diourbel"},
@@ -51,6 +52,7 @@ h:[
 {title:"Thiès – 2024",file:"thies-2024.pdf",area:"Inspection d’Académie de Thiès"}
 ],
 g:[
+{title:"Compilation des compositions du premier semestre – Géographie",file:"compositions-premier-semestre-geographie.pdf",area:"Terminale · Toutes les Académies · Premier semestre"},
 {title:"Fascicule de travaux dirigés de Géographie – Terminale",file:"Fascicule_TD_Geographie_Terminale_IA_Thies_Lycee_Niakhene_2026-2027.pdf",area:"IA de Thiès · Lycée de Niakhène"}
 ]};
 let kind="h";
