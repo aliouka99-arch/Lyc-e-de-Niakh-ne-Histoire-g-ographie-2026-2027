@@ -173,7 +173,7 @@ function r(){
  $("n").textContent=R.length+" sujet(s)";
  $("l").innerHTML=R.map(e=>{
   const pdf=PDFS[e[1]+"|"+e[2]];
-  const action=pdf?'<a class="pd" href="'+pdf+'" target="_blank" rel="noopener">Voir le fichier PDF</a>':'<span class="muted">PDF non disponible pour ce sujet</span>';
+  const action=pdf?'<a class="pd" href="'+pdf+'" target="_blank" rel="noopener">Voir le PDF</a>':'';
   return '<div class="c"><div class="m">'+e[0]+" · "+e[1]+" · "+e[2]+'</div><b>'+(e[3]=="H"?"Histoire":"Géographie")+" – "+(e[4]=="D"?"Dissertation":"Commentaire")+'</b><span>'+e[5]+'</span><div>'+action+'</div></div>';
  }).join("");
 }
