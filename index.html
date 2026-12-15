@@ -294,7 +294,7 @@ fetchQuestions().catch(e=>{const status=$("quizStatus");if(status){status.textCo
 </script>
 <script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(() => {})); }</script>
 <script src="anim.js?v=1"></script>
-<!-- ui.js absent du dépôt : les fonctions de navigation et de recherche sont déjà intégrées à cette page. --><script>
+<script>
 (()=>{const input=document.getElementById("resourceSearch"),grid=document.getElementById("resourceGrid"),empty=document.getElementById("noResource");if(!input||!grid)return;input.addEventListener("input",()=>{const q=input.value.trim().toLocaleLowerCase("fr");let shown=0;grid.querySelectorAll(".resource-tile").forEach(card=>{const text=(card.innerText+" "+(card.dataset.search||"")).toLocaleLowerCase("fr");const ok=text.includes(q);card.classList.toggle("hidden-resource",!ok);if(ok)shown++;});empty.classList.toggle("hidden",shown>0);});})();
 </script>
 <script>
