@@ -205,7 +205,7 @@ const lst=s=>L.filter(l=>l.s===s);
 function lessons(){
   if(S.les){const l=L.find(x=>x.id===S.les),f=FICHES[l.id],ms=M.filter(m=>m.lessons.includes(l.id));
     return '<button class="back" data-a="back">‹ Retour</button><h2>'+(l.s==="H"?"Histoire":"Géographie")+' · Leçon '+l.n+'</h2><p class="q">'+l.t+'</p><small class="s">Durée prévue : '+l.h+' h</small>'+
-    (f?f.map(s=>'<h2>'+s[0]+'</h2><ul>'+s[1].map(p=>'<li>'+p+'</li>').join("")+'</ul>').join(""):'<div class="note">La fiche de cours de cette leçon n’est pas encore ajoutée.</div>')+
+    (f?f.map(s=>'<h2>'+s[0]+'</h2><ul>'+s[1].map(p=>'<li>'+p+'</li>').join("")+'</ul>').join(""):'')+
     '<button class="go alt" data-a="read" data-v="'+l.id+'">'+(P.read[l.id]?"✓ Leçon lue (retirer)":"Marquer comme lue")+'</button>'+
     (ms.length?'<h2>Quiz de cette leçon</h2>'+ms.map(m=>'<button class="th" data-a="qs" data-v="'+m.id+'"><span>'+m.name+'</span><small>'+(P.best[m.id]!=null?P.best[m.id]+" %":m.qs.length+" q.")+'</small></button>').join(""):'');}
   return '<div class="chips">'+[["H","Histoire"],["G","Géographie"]].map(([k,t])=>'<button class="chip" data-a="subj" data-v="'+k+'" aria-pressed="'+(S.subj===k)+'">'+t+'</button>').join("")+'</div><h2>Programme de Terminale</h2>'+
@@ -301,8 +301,8 @@ function docs(){return '<h2>Cartes et documents</h2><p class="sub">Tableaux, gra
 const IAS=[["Dakar","dakar-2024-sujet.pdf"],["Diourbel","diourbel-2024.pdf"],["Fatick","fatick-2024.pdf"],["Kaolack","kaolack-2024.pdf"],["Kolda","kolda-2024.pdf"],["Kolda – 2025","kolda-2025.pdf"],["Louga","louga-2024.pdf"],["Matam","matam-2024.pdf"],["Rufisque","rufisque-2024.pdf"],["Saint-Louis","saint-louis-2024.pdf"],["Thiès","thies-2024.pdf"]];
 const ANS=[["2016","bac-2016.pdf"],["2017","bac-2017.pdf"],["2018","bac-2018.pdf"],["2019","bac-2019.pdf"],["2020","bac-2020.pdf"],["2021","bac-2021.pdf"],["2022","bac-2022.pdf"],["2023","bac-2023.pdf"],["2024","bac-2024.pdf"]];
 const pdfl=(f,t)=>'<button class="th" data-a="pv" data-v="'+f+'" data-t="'+t+'"><span>'+t+'</span><small>Lire le PDF ›</small></button>';
-function viewer(){const v=S.pv;return '<button class="back" data-a="pvx">‹ Retour</button><h2>'+v.t+'</h2><p><a class="btn gold" href="'+v.f+'" target="_blank" rel="noopener">Ouvrir le PDF ›</a></p><p class="note">Si le document ne s’affiche pas dans l’application, utilisez le bouton ci-dessus pour l’ouvrir dans votre navigateur.</p>'}
-function sujets(){if(S.pv&&S.pv.k==="compo")return viewer();return '<h2>Sujets de composition du premier semestre par Inspection d’Académie</h2><p class="sub">Choisissez une académie disposant d’un fichier PDF individuel.</p>'+IAS.map(a=>pdfl(a[1],"IA de "+a[0])).join("")+'<div class="note"><b>Corrigé disponible :</b> <a href="dakar-2024-corrige.pdf" target="_blank" rel="noopener">IA de Dakar – corrigé 2024 (PDF)</a></div>'}
+function viewer(){const v=S.pv;return '<button class="back" data-a="pvx">‹ Retour</button><h2>'+v.t+'</h2><p><a class="btn gold" href="'+v.f+'" target="_blank" rel="noopener">Ouvrir le PDF ›</a></p>'}
+function sujets(){if(S.pv&&S.pv.k==="compo")return viewer();return '<h2>Sujets de composition du premier semestre par Inspection d’Académie</h2><p class="sub">Choisissez une académie pour consulter les sujets.</p>'+IAS.map(a=>pdfl(a[1],"IA de "+a[0])).join("")+'<div class="note"><b>Corrigé disponible :</b> <a href="dakar-2024-corrige.pdf" target="_blank" rel="noopener">IA de Dakar – corrigé 2024 (PDF)</a></div>'}
 function bacs(){if(S.pv&&S.pv.k==="bac")return viewer();return '<h2>Compilation des Épreuves du BAC HG</h2><p class="sub">Choisissez une session pour ouvrir le véritable fichier PDF.</p>'+ANS.map(a=>pdfl(a[1],"BAC "+a[0])).join("")}
 function onu(){return '<h2>Dossier : l’Organisation des Nations Unies</h2>'+ONU.map(s=>'<h2>'+s[0]+'</h2><ul>'+s[1].map(p=>'<li>'+p+'</li>').join("")+'</ul>').join("")+'<button class="go" data-a="qs" data-v="onu">Quiz sur l’ONU</button>'}
 function prog(){
