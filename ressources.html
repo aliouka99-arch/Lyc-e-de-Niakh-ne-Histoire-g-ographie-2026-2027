@@ -407,7 +407,8 @@ document.addEventListener("click",e=>{
   else if(a==="subj"){S.subj=v;S.les=null}
   else if(a==="les")S.les=v;
   else if(a==="back")S.les=null;
-  else if(a==="portrait"){afficherPortrait(+v);return}\n  else if(a==="read"){if(P.read[v])delete P.read[v];else P.read[v]=1;save()}
+  else if(a==="portrait"){afficherPortrait(+v);return}
+  else if(a==="read"){if(P.read[v])delete P.read[v];else P.read[v]=1;save()}
   else if(a==="go"){S.tab=v;S.les=null;S.pv=null;if(b.dataset.s)S.subj=b.dataset.s}
   else if(a==="rv"||(a==="qs"&&v==="rev")){const pl=[...QI.values()].filter(e=>P.err[e.q[0]]).map(e=>e.q);if(!pl.length)return;S.qz={m:{id:"rev",name:"Réviser mes erreurs",subj:"H"},Q:shuf(pl).slice(0,10),i:0,sc:0,miss:[]};ask(S.qz);S.tab="qui"}
   else if(a==="exs"){exStart(v)}
