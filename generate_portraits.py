@@ -50,7 +50,7 @@ for page_index, entries in by_page.items():
             print(f"Zone vide pour {name}")
             continue
         pix = page.get_pixmap(matrix=fitz.Matrix(3, 3), clip=rect, alpha=False)
-        pix.save(OUT / f"personnage-{person_id}.jpg", jpg_quality=94)
+        pix.save(OUT / f"fiche-personnage-{person_id}.jpg", jpg_quality=94)
         created += 1
 
 if created == 0:
