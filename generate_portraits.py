@@ -22,25 +22,38 @@ with urllib.request.urlopen(request, timeout=90) as response, pdf_path.open("wb"
     target.write(response.read())
 
 doc = fitz.open(pdf_path)
-created = 0
+# Regrouper les personnages par page et calculer les bandes horizontales
+# séparant leurs fiches. Chaque image conserve toute la largeur de la fiche :
+# photo à gauche et biographie complète à droite.
+by_page = {}
 for person in data["people"]:
-    person_id, name, dates, role, facts, page_number, crop = person
-    page_index = int(page_number) - 1
-    if page_index < 0 or page_index >= len(doc):
-        print(f"Page invalide pour {name}: {page_number}")
+    if len(person) < 7 or not person[6]:
         continue
-    x, y, width, height = crop
-    rect = fitz.Rect(x, y, x + width, y + height)
+    page_index = int(person[5]) - 1
+    if 0 <= page_index < len(doc):
+        box = person[6]
+        center_y = float(box[1]) + float(box[3]) / 2
+        by_page.setdefault(page_index, []).append((center_y, person))
+
+created = 0
+for page_index, entries in by_page.items():
     page = doc[page_index]
-    rect = rect & page.rect
-    if rect.is_empty:
-        print(f"Zone vide pour {name}")
-        continue
-    pix = page.get_pixmap(matrix=fitz.Matrix(3, 3), clip=rect, alpha=False)
-    pix.save(OUT / f"personnage-{person_id}.jpg", jpg_quality=88)
-    created += 1
+    entries.sort(key=lambda item: item[0])
+    centers = [item[0] for item in entries]
+    for index, (center_y, person) in enumerate(entries):
+        person_id, name = person[0], person[1]
+        top = 0 if index == 0 else (centers[index - 1] + center_y) / 2
+        bottom = page.rect.height if index == len(entries) - 1 else (center_y + centers[index + 1]) / 2
+        # Marges de sécurité limitées aux séparateurs entre fiches.
+        rect = fitz.Rect(0, max(0, top - 2), page.rect.width, min(page.rect.height, bottom + 2))
+        if rect.is_empty:
+            print(f"Zone vide pour {name}")
+            continue
+        pix = page.get_pixmap(matrix=fitz.Matrix(3, 3), clip=rect, alpha=False)
+        pix.save(OUT / f"personnage-{person_id}.jpg", jpg_quality=94)
+        created += 1
 
 if created == 0:
     raise RuntimeError("Aucun portrait n'a été généré")
-print(f"{created} portraits individuels générés.")
+print(f"{created} fiches complètes de personnages générées en haute résolution.")
 pdf_path.unlink(missing_ok=True)
