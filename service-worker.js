@@ -2,6 +2,7 @@ const CACHE_NAME = "niakhene-hg-v2-v26";
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./fiches-revision.html",
   "./infos-utiles.html",
   "./exercices.html",
   "./exercices-ia.html",
