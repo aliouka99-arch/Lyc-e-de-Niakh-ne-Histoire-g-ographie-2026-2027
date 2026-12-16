@@ -25,4 +25,5 @@ jobs:
           git add portraits/
           if git diff --cached --quiet; then echo "No portrait changes"; exit 0; fi
           git commit -m "Add individual historical portrait images"
+          git pull --rebase origin main
           git push
