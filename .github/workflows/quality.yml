@@ -17,3 +17,68 @@ jobs:
           node-version: 22
       - name: Validate educational content and quiz bank
         run: node tests/validate-content.mjs
+
+  validate-bac-pdfs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install PDF inspection library
+        run: pip install pymupdf
+      - name: Inspect BAC and BAC blanc PDF files
+        run: |
+          python - <<'PY'
+          import fitz, json, os, statistics
+          files = [
+              "bac-2023.pdf", "bac-2024.pdf", "dakar-2024-sujet.pdf",
+              "diourbel-2024.pdf", "fatick-2024.pdf", "kaolack-2024.pdf",
+              "kolda-2024.pdf", "kolda-2025.pdf", "louga-2024.pdf",
+              "matam-2024.pdf", "rufisque-2024.pdf", "saint-louis-2024.pdf",
+              "thies-2024.pdf"
+          ]
+          report=[]
+          failed=False
+          for name in files:
+              item={"file":name,"exists":os.path.isfile(name)}
+              if not item["exists"]:
+                  item["status"]="MISSING"; failed=True
+              else:
+                  try:
+                      doc=fitz.open(name)
+                      item["bytes"]=os.path.getsize(name)
+                      item["pages"]=len(doc)
+                      item["encrypted"]=doc.is_encrypted
+                      if not len(doc):
+                          item["status"]="NO_PAGES"; failed=True
+                      else:
+                          page=doc[0]
+                          pix=page.get_pixmap(matrix=fitz.Matrix(0.5,0.5),alpha=False)
+                          samples=list(pix.samples)
+                          stride=max(1,len(samples)//50000)
+                          vals=samples[::stride]
+                          spread=max(vals)-min(vals) if vals else 0
+                          item["first_page_pixel_spread"]=spread
+                          item["first_page_text_chars"]=len(page.get_text().strip())
+                          item["status"]="OK" if spread>8 or item["first_page_text_chars"]>20 else "POSSIBLY_BLANK_FIRST_PAGE"
+                          if item["status"]!="OK": failed=True
+                      doc.close()
+                  except Exception as e:
+                      item["status"]="PDF_READ_ERROR"
+                      item["error"]=str(e)
+                      failed=True
+              print(json.dumps(item,ensure_ascii=False))
+              report.append(item)
+          with open("bac-pdf-report.json","w",encoding="utf-8") as f:
+              json.dump(report,f,ensure_ascii=False,indent=2)
+          if failed:
+              raise SystemExit("Au moins un PDF BAC/BAC blanc nécessite une vérification.")
+          PY
+      - name: Save PDF inspection report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rapport-controle-pdf-bac
+          path: bac-pdf-report.json
+          if-no-files-found: ignore
