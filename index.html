@@ -167,6 +167,29 @@ main{padding:15px 14px 30px}
 <nav class="legacy-nav" aria-label="Navigation interne">
 <button class="active" data-tab="home">Accueil</button><button data-tab="quiz">Faire un quiz</button><button data-tab="student">Espace élève</button><button data-tab="admin">Espace professeur</button><a class="navlink" href="ressources.html">Cours, leçons et frises</a><a class="navlink" href="supports.html">Supports HG Terminales 2027</a><a class="navlink" href="compositions.html">Compositions du 1er semestre</a><a class="navlink" href="compositions-second-semestre.html">Compositions du 2e semestre</a><a class="navlink" href="epreuves-bac.html">Compilation des Épreuves du BAC HG</a><a class="navlink" href="exercices.html">Exercices par inspection</a><a class="navlink" href="annales-bac.html">Annales BAC et BAC blancs par académie</a><a class="navlink" href="methodologie.html">Méthodologie en HG</a><button data-tab="print">Imprimer</button>
 </nav></div></header>
+<!-- Barre flottante d'annonces -->
+<aside id="announcementTicker" class="announcement-ticker" role="region" aria-label="Annonces du lycée">
+  <span class="ticker-label">📢 ANNONCES</span>
+  <div class="ticker-window"><div id="tickerTrack" class="ticker-track"><span>Bienvenue sur BAC HG Réussite. Consulte régulièrement cet espace pour les informations du professeur.</span></div></div>
+  <button id="tickerClose" class="ticker-close" type="button" aria-label="Masquer les annonces">×</button>
+</aside>
+<style>
+.announcement-ticker{position:fixed;z-index:49;left:10px;right:10px;bottom:calc(78px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px;min-height:48px;padding:7px 10px;background:linear-gradient(100deg,#7b1e16,#b83225 55%,#8d211a);color:#fff;border:1px solid #f5c46b;border-radius:14px;box-shadow:0 8px 24px #061f3e45;font-size:.86rem}
+.ticker-label{flex:0 0 auto;background:#f4c45f;color:#39260a;font-weight:900;font-size:.7rem;padding:6px 8px;border-radius:7px;letter-spacing:.04em}
+.ticker-window{overflow:hidden;min-width:0;flex:1;white-space:nowrap}
+.ticker-track{display:inline-flex;align-items:center;gap:55px;min-width:max-content;animation:tickerScroll 24s linear infinite}
+.ticker-track span{font-weight:700}.ticker-track a{color:#ffe6a6;font-weight:900;text-decoration:underline}
+.ticker-close{flex:0 0 auto;background:#ffffff20;color:#fff;border:1px solid #ffffff55;border-radius:50%;width:30px;height:30px;padding:0;font-size:1.25rem;line-height:1}
+@keyframes tickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.announcement-ticker:hover .ticker-track{animation-play-state:paused}
+@media(min-width:760px){.announcement-ticker{left:50%;right:auto;transform:translateX(-50%);width:min(900px,calc(100% - 32px));bottom:14px}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none;white-space:normal}.ticker-window{white-space:normal}}
+@media print{.announcement-ticker{display:none!important}}
+</style>
+<script>
+(()=>{const bar=document.getElementById('announcementTicker'),track=document.getElementById('tickerTrack'),close=document.getElementById('tickerClose');if(!bar||!track)return;try{if(sessionStorage.getItem('niakhene_ticker_hidden')==='1')bar.hidden=true}catch(e){}if(close)close.addEventListener('click',()=>{bar.hidden=true;try{sessionStorage.setItem('niakhene_ticker_hidden','1')}catch(e){}});fetch('./annonces.json?v=1',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('annonces indisponibles');return r.json()}).then(items=>{if(!Array.isArray(items)||!items.length)return;const pieces=items.filter(x=>x&&x.active!==false&&typeof x.text==='string'&&x.text.trim()).map(x=>{const span=document.createElement('span');span.textContent=x.text.trim();if(x.url){const link=document.createElement('a');link.href=x.url;link.textContent=x.label||'En savoir plus';span.append(' · ',link)}return span});if(!pieces.length)return;track.replaceChildren(...pieces,...pieces.map(x=>x.cloneNode(true)));}).catch(()=>{});})();
+</script>
+
 <main>
 <section id="home" class="tab">
 <div class="dash-summary">
