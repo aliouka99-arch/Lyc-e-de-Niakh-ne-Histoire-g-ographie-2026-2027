@@ -5,6 +5,7 @@ on:
     paths:
       - 'index.html'
       - 'ressources.html'
+      - 'portraits/**'
       - 'questions.js'
       - 'manifest.webmanifest'
       - 'icon.svg'
@@ -36,6 +37,8 @@ jobs:
         run: |
           mkdir -p www
           cp index.html ressources.html questions.js manifest.webmanifest icon.svg service-worker.js www/
+          mkdir -p www/portraits
+          cp -R portraits/. www/portraits/
 
       - name: Générer le projet Android
         run: npx cap add android
