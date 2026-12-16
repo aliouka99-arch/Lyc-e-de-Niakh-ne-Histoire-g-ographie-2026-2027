@@ -79,9 +79,9 @@ details p{margin:10px 0}
 .personnage-name{font-weight:750;font-size:.88rem;line-height:1.2;margin:1px 0 4px}
 .personnage-dates{font-size:.72rem;color:var(--mut);margin:0}
 .portrait-fallback{display:block;margin-top:5px}
-.personnage-card details{margin-top:8px;font-size:.78rem}
-.personnage-card details summary{font-size:.76rem}
-.personnage-card details p{margin:7px 0;color:var(--mut)}
+.personnage-biographie{margin-top:9px;padding:9px;border-radius:8px;background:var(--card);font-size:.78rem}
+.personnage-biographie p{margin:6px 0;color:var(--mut)}
+.personnage-biographie a{font-size:.76rem;color:var(--g);font-weight:700}
 .personnage-source{font-size:.68rem;color:var(--mut);margin:7px 0 0}
 .personnages-empty{border:1px dashed var(--line);border-radius:10px;padding:12px;color:var(--mut);font-size:.88rem}
 @media(max-width:380px){.personnages-grid{grid-template-columns:1fr}.personnage-photo{width:72px;height:96px;flex-basis:72px}}
@@ -234,7 +234,7 @@ function personnagesHTML(id){
   const byId=new Map(data.people.map(p=>[p[0],p]));
   const people=ids.map(n=>byId.get(n)).filter(Boolean);
   if(!people.length)return '<section class="personnages-section"><h2>Personnages clés</h2><p class="personnages-empty">Le document de référence ne présente pas de portrait directement associé à cette leçon. Pour ne pas attribuer artificiellement des personnages au sujet, aucun nom n’est ajouté ici.</p><a href="'+HIST_PDF_URL+'" target="_blank" rel="noopener">Consulter le document de référence</a></section>';
-  return '<section class="personnages-section"><div class="personnages-head"><h2>Personnages clés</h2><a href="'+HIST_PDF_URL+'" target="_blank" rel="noopener">Document complet</a></div><div class="personnages-grid">'+people.map(p=>'<article class="personnage-card"><div class="personnage-top"><div><img class="personnage-photo" data-personnage="'+p[0]+'" alt="Portrait de '+hEsc(p[1])+'" loading="lazy"><a class="portrait-fallback" href="'+HIST_PDF_URL+'#page='+p[5]+'" target="_blank" rel="noopener">Voir le portrait · p. '+p[5]+'</a></div><div class="personnage-copy"><p class="personnage-name">'+hEsc(p[1])+'</p><p class="personnage-dates">'+hEsc(p[2])+'</p></div></div><details><summary>Rôle historique</summary><p>'+hEsc(p[3])+'</p>'+(p[4]?'<p>'+hEsc(p[4])+'</p>':'')+'<a href="'+HIST_PDF_URL+'#page='+p[5]+'" target="_blank" rel="noopener">Lire la biographie complète · page '+p[5]+'</a></details><p class="personnage-source">Source : Thierno Abdou Diatta, 2021 · p. '+p[5]+'</p></article>').join("")+'</div></section>';
+  return '<section class="personnages-section"><div class="personnages-head"><h2>Personnages clés</h2><a href="'+HIST_PDF_URL+'" target="_blank" rel="noopener">Document complet</a></div><div class="personnages-grid">'+people.map(p=>'<article class="personnage-card"><div class="personnage-top"><div><img class="personnage-photo" data-personnage="'+p[0]+'" alt="Portrait de '+hEsc(p[1])+'" loading="lazy"><a class="portrait-fallback" href="'+HIST_PDF_URL+'#page='+p[5]+'" target="_blank" rel="noopener">Ouvrir le portrait · p. '+p[5]+'</a></div><div class="personnage-copy"><p class="personnage-name">'+hEsc(p[1])+'</p><p class="personnage-dates">'+hEsc(p[2])+'</p></div></div><div class="personnage-biographie"><p><strong>Rôle historique</strong></p><p>'+hEsc(p[3])+'</p>'+(p[4]?'<p>'+hEsc(p[4])+'</p>':'')+'<a href="'+HIST_PDF_URL+'#page='+p[5]+'" target="_blank" rel="noopener">Lire la biographie complète · page '+p[5]+'</a></div><p class="personnage-source">Source : Thierno Abdou Diatta, 2021 · p. '+p[5]+'</p></article>').join("")+'</div></section>';
 }
 async function hydraterPortraits(){
   const imgs=[...document.querySelectorAll(".personnage-photo[data-personnage]")];
@@ -243,7 +243,13 @@ async function hydraterPortraits(){
     if(!window.pdfjsLib)throw new Error("PDF.js indisponible");
     if(!HIST_PDF_PROMISE){
       pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
-      HIST_PDF_PROMISE=pdfjsLib.getDocument(HIST_PDF_URL).promise;
+      HIST_PDF_PROMISE=(async()=>{
+        try{return await pdfjsLib.getDocument({url:HIST_PDF_URL}).promise;}
+        catch(firstError){
+          const proxy="https://api.allorigins.win/raw?url="+encodeURIComponent(HIST_PDF_URL);
+          return await pdfjsLib.getDocument({url:proxy}).promise;
+        }
+      })();
     }
     const pdf=await HIST_PDF_PROMISE;
     const byId=new Map(window.PERSONNAGES_HISTORIQUES.people.map(p=>[p[0],p]));
@@ -271,7 +277,12 @@ async function hydraterPortraits(){
       if(fallback)fallback.style.display="none";
     }
   }catch(err){
-    imgs.forEach(img=>{img.style.display="none";});
+    console.warn("Portraits historiques : chargement impossible.",err);
+    imgs.forEach(img=>{
+      img.style.display="none";
+      const fallback=img.parentElement.querySelector(".portrait-fallback");
+      if(fallback){fallback.style.display="block";fallback.textContent="Portrait indisponible ici · ouvrir le PDF p. "+(window.PERSONNAGES_HISTORIQUES.people.find(p=>p[0]===Number(img.dataset.personnage))||[])[5];}
+    });
   }
 }
 
