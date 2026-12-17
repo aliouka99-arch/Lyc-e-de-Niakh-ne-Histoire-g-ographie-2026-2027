@@ -15,12 +15,12 @@ main{padding:18px 14px}.tools{background:white;border:1px solid var(--line);bord
 <script src="questions.js?v=20261216"></script><script>
 (()=>{"use strict";const data=Array.isArray(window.LOCAL_QUESTIONS)?window.LOCAL_QUESTIONS:[];const $=id=>document.getElementById(id),search=$("search"),subject=$("subject"),theme=$("theme"),content=$("content"),count=$("count");
 if(!data.length){count.textContent="La banque de questions n’a pas pu être chargée. Vérifiez votre connexion.";return;}
-const themes=[...new Set(data.map(q=>q.theme).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr"));themes.forEach(t=>{const o=document.createElement("option");o.value=t;o.textContent=t;theme.append(o)});
+function updateThemes(){const selectedSubject=subject.value;const available=[...new Set(data.filter(x=>!selectedSubject||x.matiere===selectedSubject).map(x=>x.theme).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"fr"));theme.replaceChildren();const all=document.createElement("option");all.value="";all.textContent="Tous les thèmes";theme.append(all);available.forEach(t=>{const o=document.createElement("option");o.value=t;o.textContent=t;theme.append(o)});}
 function render(){const q=search.value.trim().toLocaleLowerCase("fr"),s=subject.value,t=theme.value;const rows=data.filter(x=>(!s||x.matiere===s)&&(!t||x.theme===t)&&(!q||[x.question,x.explication,x.theme,x.matiere,...(x.options||[])].join(" ").toLocaleLowerCase("fr").includes(q)));
 count.textContent=rows.length+" repère(s) affiché(s) sur "+data.length+" questions disponibles.";
 if(!rows.length){content.innerHTML='<p class="empty">Aucun repère ne correspond à cette recherche.</p>';return;}
 const groups=new Map();rows.forEach(x=>{const k=(x.matiere||"Autre")+" · "+(x.theme||"Thème non précisé");if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x)});
 content.replaceChildren();for(const [label,items] of groups){const h=document.createElement("h2");h.className="group-title";h.textContent=label;content.append(h);items.forEach(x=>{const card=document.createElement("article");card.className="fiche";const tags=document.createElement("div");const tag=document.createElement("span");tag.className="tag";tag.textContent=x.niveau||"Terminale";tags.append(tag);const title=document.createElement("h3");title.textContent=x.question||"Repère";const answer=document.createElement("p");answer.className="answer";answer.textContent=x.explication||"Explication non renseignée dans la banque.";card.append(tags,title,answer);content.append(card);});}}
-[search,subject,theme].forEach(el=>el.addEventListener("input",render));render();
+search.addEventListener("input",render);subject.addEventListener("change",()=>{updateThemes();render();});theme.addEventListener("change",render);updateThemes();render();
 })();
 </script></body></html>
