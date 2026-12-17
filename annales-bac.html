@@ -144,6 +144,9 @@ const E=[
 [X,"Lycée d'Excellence Birago Diop",2025,"G","C","L'Union européenne entre puissance et fragilités (PIB, taux de couverture énergétique, guerre commerciale)."],
 [X,"Lycée Camille Corot (France, corrigé)",2008,"H","D","Émancipation des peuples colonisés et contestation de l'ordre mondial : composition avec corrigé détaillé."]
 ];
+const DOCXS={
+ "Lycée d'Excellence Birago Diop|2025":"birago-2025.docx"
+};
 const PDFS={
  "Office du BAC|2016":"bac-2016.pdf","Office du BAC|2017":"bac-2017.pdf",
  "Office du BAC|2018":"bac-2018.pdf","Office du BAC|2019":"bac-2019.pdf",
@@ -173,7 +176,8 @@ function r(){
  $("n").textContent=R.length+" sujet(s)";
  $("l").innerHTML=R.map(e=>{
   const pdf=PDFS[e[1]+"|"+e[2]];
-  const action=pdf?'<a class="pd" href="'+pdf+'" target="_blank" rel="noopener">Ouvrir le PDF</a><a class="pd" href="'+pdf+'" download>Télécharger</a>':'';
+  const docx=DOCXS[e[1]+"|"+e[2]];
+  const action=pdf?'<a class="pd" href="'+pdf+'" target="_blank" rel="noopener">Ouvrir le PDF</a><a class="pd" href="'+pdf+'" download>Télécharger le PDF</a>':docx?'<a class="pd" href="'+docx+'" download>Télécharger le document Word</a>':'<span class="m">Fichier non disponible</span>';
   return '<div class="c"><div class="m">'+e[0]+" · "+e[1]+" · "+e[2]+'</div><b>'+(e[3]=="H"?"Histoire":"Géographie")+" – "+(e[4]=="D"?"Dissertation":"Commentaire")+'</b><span>'+e[5]+'</span><div>'+action+'</div></div>';
  }).join("");
 }
