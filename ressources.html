@@ -86,7 +86,7 @@ details p{margin:10px 0}
 .personnage-source{font-size:.68rem;color:var(--mut);margin:7px 0 0}
 .personnages-empty{border:1px dashed var(--line);border-radius:10px;padding:12px;color:var(--mut);font-size:.88rem}
 @media(max-width:380px){.personnages-grid{grid-template-columns:1fr}.personnage-photo{width:72px;height:96px;flex-basis:72px}}
-</style><link rel="stylesheet" href="ressources-ui.css"></head><body><main id="app"><p style="padding:24px;text-align:center">Chargement des ressources…</p></main>
+.voice-player{margin:14px 0;padding:13px;border:1px solid var(--g);border-radius:12px;background:var(--gl)}.voice-title{font-weight:750;margin-bottom:9px}.voice-controls{display:flex;gap:7px;flex-wrap:wrap;align-items:center}.voice-controls button,.voice-controls select{border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:9px 11px;font:inherit}.voice-controls button:first-child{background:var(--g);border-color:var(--g);color:#fff}.voice-controls label{display:flex;align-items:center;gap:5px;font-size:.9rem}.voice-status{font-size:.8rem;color:var(--mut);margin:8px 0 0}</style><link rel="stylesheet" href="ressources-ui.css"></head><body><main id="app"><p style="padding:24px;text-align:center">Chargement des ressources…</p></main>
 <script src="personnages-historiques.js"></script>
 <script>
 if(typeof window!=="undefined")window.addEventListener("error",function(e){const a=document.getElementById("app");if(a)a.innerHTML="<section style=\"padding:20px;font:16px system-ui;color:#8b1e1e\"><h2>Erreur de chargement</h2><p>"+String(e.message||"Erreur JavaScript").replace(/[&<>]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})+"</p><p>Rechargez la page. Si le problème persiste, signalez ce message.</p></section>";});
@@ -241,7 +241,8 @@ function personnagesHTML(id){
 function lessons(){
   if(S.les){const l=L.find(x=>x.id===S.les),f=FICHES[l.id],ms=M.filter(m=>m.lessons.includes(l.id));
     return '<button class="back" data-a="back">‹ Retour</button><h2>'+(l.s==="H"?"Histoire":"Géographie")+' · Leçon '+l.n+'</h2><p class="q">'+l.t+'</p><small class="s">Durée prévue : '+l.h+' h</small>'+
-    (f?f.map(s=>'<h2>'+s[0]+'</h2><ul>'+s[1].map(p=>'<li>'+p+'</li>').join("")+'</ul>').join(""):'')+
+    '<section class="voice-player" aria-label="Lecture vocale du cours"><div class="voice-title">🔊 Écouter ce cours</div><div class="voice-controls"><button type="button" data-voice="play">▶ Écouter</button><button type="button" data-voice="pause">Ⅱ Pause</button><button type="button" data-voice="stop">■ Arrêter</button><label>Vitesse <select data-voice="rate" aria-label="Vitesse de lecture"><option value="0.85">Lente</option><option value="1" selected>Normale</option><option value="1.15">Rapide</option></select></label></div><p class="voice-status" aria-live="polite">Lecture vocale en français selon les voix disponibles sur votre appareil.</p></section>'+
+    '<div id="lesson-speech-content">'+(f?f.map(s=>'<h2>'+s[0]+'</h2><ul>'+s[1].map(p=>'<li>'+p+'</li>').join("")+'</ul>').join(""):'')+'</div>'+
     personnagesHTML(l.id)+
     '<button class="go alt" data-a="read" data-v="'+l.id+'">'+(P.read[l.id]?"✓ Leçon lue (retirer)":"Marquer comme lue")+'</button>'+
     (ms.length?'<h2>Quiz de cette leçon</h2>'+ms.map(m=>'<button class="th" data-a="qs" data-v="'+m.id+'"><span>'+m.name+'</span><small>'+(P.best[m.id]!=null?P.best[m.id]+" %":m.qs.length+" q.")+'</small></button>').join(""):'');}
