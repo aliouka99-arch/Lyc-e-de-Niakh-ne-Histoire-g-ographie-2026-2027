@@ -241,7 +241,7 @@ function personnagesHTML(id){
 function lessons(){
   if(S.les){const l=L.find(x=>x.id===S.les),f=FICHES[l.id],ms=M.filter(m=>m.lessons.includes(l.id));
     return '<button class="back" data-a="back">‹ Retour</button><h2>'+(l.s==="H"?"Histoire":"Géographie")+' · Leçon '+l.n+'</h2><p class="q">'+l.t+'</p><small class="s">Durée prévue : '+l.h+' h</small>'+
-    '<section class="voice-player" aria-label="Lecture vocale du cours"><div class="voice-title">🔊 Écouter ce cours</div><div class="voice-controls"><button type="button" data-voice="play">▶ Écouter</button><button type="button" data-voice="pause">Ⅱ Pause</button><button type="button" data-voice="stop">■ Arrêter</button><label>Vitesse <select data-voice="rate" aria-label="Vitesse de lecture"><option value="0.85">Lente</option><option value="1" selected>Normale</option><option value="1.15">Rapide</option></select></label></div><p class="voice-status" aria-live="polite">Lecture vocale en français selon les voix disponibles sur votre appareil.</p></section>'+
+    '<section class="voice-player" aria-label="Lecture vocale du cours"><div class="voice-title">🔊 Écouter ce cours</div><div class="voice-controls"><button type="button" data-voice="play">▶ Écouter</button><button type="button" data-voice="pause">Ⅱ Pause</button><button type="button" data-voice="stop">■ Arrêter</button><label>Voix française <select data-voice="voice" aria-label="Choisir une voix française"><option value="">Automatique</option></select></label><label>Vitesse <select data-voice="rate" aria-label="Vitesse de lecture"><option value="0.85">Lente</option><option value="1" selected>Normale</option><option value="1.15">Rapide</option></select></label></div><p class="voice-status" aria-live="polite">Lecture vocale en français selon les voix disponibles sur votre appareil.</p></section>'+
     '<div id="lesson-speech-content">'+(f?f.map(s=>'<h2>'+s[0]+'</h2><ul>'+s[1].map(p=>'<li>'+p+'</li>').join("")+'</ul>').join(""):'')+'</div>'+
     personnagesHTML(l.id)+
     '<button class="go alt" data-a="read" data-v="'+l.id+'">'+(P.read[l.id]?"✓ Leçon lue (retirer)":"Marquer comme lue")+'</button>'+
@@ -356,7 +356,7 @@ function R(k){
 function ask(z){z.o=shuf(z.Q[z.i].slice(1,5));z.ans=null}
 
 // Lecture vocale des cours (synthèse vocale du navigateur)
-let voiceChunks=[],voiceIndex=0,voiceRate=1,voiceActive=false;
+let voiceChunks=[],voiceIndex=0,voiceRate=1,voiceActive=false,voiceList=[];
 function voiceStatus(message){
   const el=document.querySelector(".voice-status");
   if(el)el.textContent=message;
@@ -365,28 +365,96 @@ function voiceStop(){
   if("speechSynthesis" in window)window.speechSynthesis.cancel();
   voiceChunks=[];voiceIndex=0;voiceActive=false;
 }
+function voiceFrenchVoices(){
+  if(!("speechSynthesis" in window))return [];
+  return window.speechSynthesis.getVoices().filter(v=>(v.lang||"").toLowerCase().startsWith("fr"));
+}
+function voiceFillChoices(){
+  const select=document.querySelector('[data-voice="voice"]');
+  if(!select)return;
+  const previous=select.value||localStorage.getItem("bac-hg-voice")||"";
+  voiceList=voiceFrenchVoices();
+  select.innerHTML='<option value="">Automatique</option>'+voiceList.map((v,i)=>'<option value="'+i+'">'+String(v.name||"Voix française").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))+' · '+v.lang+'</option>').join("");
+  const found=voiceList.findIndex(v=>v.voiceURI===previous);
+  if(found>=0)select.value=String(found);
+  else if(previous==="")select.value="";
+}
+function voiceNumberWords(n){
+  const small=["zéro","un","deux","trois","quatre","cinq","six","sept","huit","neuf","dix","onze","douze","treize","quatorze","quinze","seize"];
+  const under100=x=>{
+    if(x<=16)return small[x];
+    if(x<20)return "dix-"+small[x-10];
+    if(x<70){const d=Math.floor(x/10),u=x%10;return ["","","vingt","trente","quarante","cinquante","soixante"][d]+(u===0?"":u===1?" et un":"-"+small[u])}
+    if(x<80)return "soixante-"+(x===71?"et onze":under100(x-60));
+    if(x<100)return "quatre-vingt"+(x===80?"":"-"+(x-80===1?"un":under100(x-80)));
+    return "";
+  };
+  if(n<100)return under100(n);
+  if(n<1000){const h=Math.floor(n/100),r=n%100;return (h===1?"cent":small[h]+" cent")+(r?(r>0?" "+under100(r):""):"")}
+  if(n<10000){const m=Math.floor(n/1000),r=n%1000;return (m===1?"mille":small[m]+" mille")+(r?" "+voiceNumberWords(r):"")}
+  return String(n);
+}
+function voicePrepareText(raw){
+  let t=raw.replace(/\s+/g," ").trim();
+  const months=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+  t=t.replace(/\b(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})\b/g,(m,d,mo,y)=>{
+    const month=months[Number(mo)-1];return month?"le "+voiceNumberWords(Number(d))+" "+month+" "+voiceNumberWords(Number(y)):m;
+  });
+  t=t.replace(/\b(1[5-9]\d{2}|20\d{2})\b/g,m=>voiceNumberWords(Number(m)));
+  const acronyms={
+    "URSS":"Union des républiques socialistes soviétiques",
+    "RFA":"République fédérale d’Allemagne",
+    "RDA":"République démocratique allemande",
+    "ONU":"Organisation des Nations unies",
+    "USA":"États-Unis",
+    "États-Unis":"États-Unis",
+    "OTAN":"Otan",
+    "OTASE":"O T A S E",
+    "ANZUS":"A N Z U S",
+    "CAEM":"C A E M",
+    "CEE":"C E E",
+    "CECA":"C E C A",
+    "CEDEAO":"Cédéao",
+    "UA":"Union africaine",
+    "NEPAD":"Nepad",
+    "BRICS":"Brics",
+    "IDH":"I D H",
+    "PNB":"P N B",
+    "PIB":"P I B",
+    "FMI":"F M I",
+    "OMVS":"O M V S",
+    "SALT":"Salt",
+    "IDS":"I D S"
+  };
+  Object.keys(acronyms).sort((a,b)=>b.length-a.length).forEach(k=>{
+    t=t.replace(new RegExp("\\b"+k+"\\b","g"),acronyms[k]);
+  });
+  return t;
+}
 function voiceNext(){
   if(!voiceActive||voiceIndex>=voiceChunks.length){
     voiceActive=false;voiceStatus("Lecture terminée.");return;
   }
   const u=new SpeechSynthesisUtterance(voiceChunks[voiceIndex++]);
   u.lang="fr-FR";u.rate=voiceRate;
-  if("speechSynthesis" in window){
-    const voices=window.speechSynthesis.getVoices();
-    const french=voices.find(v=>(v.lang||"").toLowerCase().startsWith("fr"));
-    if(french)u.voice=french;
+  const select=document.querySelector('[data-voice="voice"]');
+  const chosen=select&&select.value!==""?voiceList[Number(select.value)]:null;
+  const voices=voiceList.length?voiceList:voiceFrenchVoices();
+  if(chosen)u.voice=chosen;
+  else if(voices.length){
+    const preferred=voices.find(v=>/google français|français.*(france|french)|fr-fr/i.test(v.name+" "+v.lang))||voices[0];
+    u.voice=preferred;
   }
   u.onend=()=>{if(voiceActive)voiceNext()};
   u.onerror=(event)=>{
     voiceActive=false;
-    voiceStatus(event.error==="canceled"?"Lecture arrêtée.":"La lecture vocale a rencontré une erreur. Vérifie que la synthèse vocale est activée sur ton appareil.");
+    voiceStatus(event.error==="canceled"?"Lecture arrêtée.":"La lecture vocale a rencontré une erreur. Vérifie les voix installées sur ton appareil.");
   };
   window.speechSynthesis.speak(u);
 }
 function voicePlay(){
   if(!("speechSynthesis" in window)){
-    voiceStatus("La lecture vocale n’est pas prise en charge par ce navigateur. Essaie avec Google Chrome.");
-    return;
+    voiceStatus("La lecture vocale n’est pas prise en charge par ce navigateur. Essaie avec Google Chrome.");return;
   }
   const content=document.getElementById("lesson-speech-content");
   if(!content){voiceStatus("Le texte du cours est introuvable.");return}
@@ -394,11 +462,10 @@ function voicePlay(){
     window.speechSynthesis.resume();voiceActive=true;voiceStatus("Lecture en cours…");return;
   }
   voiceStop();
-  const raw=content.innerText.replace(/\\s+/g," ").trim();
+  const raw=voicePrepareText(content.innerText);
   if(!raw){voiceStatus("Aucun texte à lire dans cette leçon.");return}
   const sentences=raw.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[raw];
-  voiceChunks=[];
-  let part="";
+  voiceChunks=[];let part="";
   sentences.forEach(sentence=>{
     const t=sentence.trim();if(!t)return;
     if((part+" "+t).trim().length>220&&part){voiceChunks.push(part.trim());part=t}
@@ -408,30 +475,33 @@ function voicePlay(){
   const rate=document.querySelector('[data-voice="rate"]');
   voiceRate=rate?Number(rate.value)||1:1;
   voiceIndex=0;voiceActive=true;voiceStatus("Lecture en cours…");
-  window.speechSynthesis.cancel();
-  voiceNext();
+  window.speechSynthesis.cancel();voiceNext();
 }
 document.addEventListener("click",e=>{
-  const b=e.target.closest("[data-voice]");
-  if(!b)return;
+  const b=e.target.closest("[data-voice]");if(!b)return;
   e.preventDefault();e.stopPropagation();
   const action=b.dataset.voice;
   if(action==="play")voicePlay();
   else if(action==="pause"){
-    if("speechSynthesis" in window&&window.speechSynthesis.speaking){
-      window.speechSynthesis.pause();voiceStatus("Lecture en pause.");
-    }else voiceStatus("Aucune lecture en cours.");
-  }else if(action==="stop"){
-    voiceStop();voiceStatus("Lecture arrêtée.");
-  }
+    if("speechSynthesis" in window&&window.speechSynthesis.speaking){window.speechSynthesis.pause();voiceStatus("Lecture en pause.")}
+    else voiceStatus("Aucune lecture en cours.");
+  }else if(action==="stop"){voiceStop();voiceStatus("Lecture arrêtée.")}
 },true);
 document.addEventListener("change",e=>{
   if(e.target.matches('[data-voice="rate"]')){
-    voiceRate=Number(e.target.value)||1;
-    voiceStatus("Vitesse modifiée. Elle sera appliquée à la prochaine lecture.");
+    voiceRate=Number(e.target.value)||1;voiceStatus("Vitesse modifiée. Elle sera appliquée à la prochaine lecture.");
+  }
+  if(e.target.matches('[data-voice="voice"]')){
+    const selected=e.target.value!==""?voiceList[Number(e.target.value)]:null;
+    localStorage.setItem("bac-hg-voice",selected?selected.voiceURI:"");
+    voiceStatus(selected?"Voix sélectionnée : "+selected.name+".":"Voix française automatique sélectionnée.");
   }
 });
-
+if("speechSynthesis" in window){
+  voiceFillChoices();
+  window.speechSynthesis.onvoiceschanged=voiceFillChoices;
+  setTimeout(voiceFillChoices,700);
+}
 document.addEventListener("click",e=>{
   const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,v=b.dataset.v,z=S.qz;
   if(a==="tab"){S.tab=v;S.les=null;S.pv=null}
