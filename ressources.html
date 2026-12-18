@@ -351,6 +351,7 @@ function prog(){
 function R(k){
   const v={suj:sujets,bac:bacs,doc:docs,acc:acc,lec:lessons,qui:quiz,fri:frise,onu:onu,exa:exam,rev:revue,pro:()=>stats()+prog()}[S.tab]();
   $.innerHTML='<div class="band"></div><h1>Quiz BAC Histoire-Géographie</h1><p class="sub">Lycée de Niakhène · M. KA · Académie de Thiès · 2026-2027</p><p class="sub"><a href="index.html" style="color:var(--g)">‹ Accueil du site</a></p>'+(["fri","onu","rev","doc","suj","bac"].includes(S.tab)?'<button class="back" data-a="tab" data-v="acc">‹ Accueil</button>':"")+v+'<nav>'+TABS.map(t=>'<button data-a="tab" data-v="'+t[0]+'" aria-current="'+(S.tab===t[0])+'">'+t[1]+'</button>').join("")+'</nav>';
+  if(S.tab==="lec"&&S.les)voiceFillChoices();
   if(!k)window.scrollTo(0,0);if(S.pv&&S.pv.p){const e=document.getElementById("pg"+S.pv.p);if(e)e.scrollIntoView();S.pv.p=0}
 }
 function ask(z){z.o=shuf(z.Q[z.i].slice(1,5));z.ans=null}
