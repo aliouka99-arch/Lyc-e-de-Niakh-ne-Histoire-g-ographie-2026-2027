@@ -182,6 +182,53 @@ p,small,.muted,.resource-tile small,.progress-details p{color:#43566b}
 </style>
 
 <style id="bac-hg-classroom-bg">.app-header{background-image:linear-gradient(115deg,rgba(5,25,49,.38),rgba(9,53,86,.22)),url("./classroom-bg.webp")!important;background-position:center;background-size:cover;background-repeat:no-repeat}</style>
+
+<style id="bac-hg-mobile-fix-v1">
+/* Corrections ciblées : lisibilité de l’en-tête et tableau de progression sur mobile */
+.app-header{
+  background-image:linear-gradient(145deg,rgba(4,22,43,.76),rgba(5,35,59,.66)),url("./classroom-bg.webp")!important;
+  background-position:center 43%!important;
+}
+.app-header .brand-copy{min-width:0}
+.app-header .brand{white-space:normal;overflow-wrap:normal;text-wrap:balance}
+.announcement-ticker{min-width:0;gap:8px;padding:7px 9px}
+.ticker-label{white-space:nowrap;flex-shrink:0}
+.ticker-window{min-width:0;flex:1 1 auto}
+.ticker-track{animation-duration:var(--ticker-duration,85s)!important}
+.ticker-track span{white-space:nowrap}
+.ticker-close{width:34px;height:34px;flex:0 0 34px}
+.progress-icon{font-family:system-ui,"Segoe UI Emoji",sans-serif;line-height:1.15}
+@media(max-width:600px){
+  .dash-summary{grid-template-columns:minmax(0,1fr) 76px;align-items:center;gap:10px;padding:15px 13px}
+  .progress-intro{align-items:flex-start;text-align:left;min-width:0;gap:5px}
+  .progress-intro strong{font-size:1rem;line-height:1.25;white-space:normal}
+  .progress-intro small{font-size:.76rem;line-height:1.35}
+  .progress-icon{font-size:1.8rem}
+  .progress-ring{width:72px;height:72px;justify-self:center}
+  .progress-ring:before{inset:8px}
+  .progress-ring span{font-size:1.25rem}
+  .progress-details{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);padding:10px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .progress-details p{min-width:0;margin:0;font-size:.75rem;line-height:1.35;overflow-wrap:anywhere}
+}
+@media(max-width:390px){
+  .app-header{padding:16px 12px 18px}
+  .brand-row{gap:7px;margin:15px 0 10px}
+  .brand-art{font-size:2.25rem}
+  .brand-art span{font-size:1.4rem}
+  .app-header .brand{font-size:clamp(1.45rem,7vw,1.7rem);letter-spacing:-.035em}
+  .app-header .sub{font-size:1rem}
+  .tagline{font-size:.78rem}
+  .app-header .year{font-size:.76rem;line-height:1.4}
+  .announcement-ticker{font-size:14px;gap:6px;padding:6px}
+  .ticker-label{font-size:10px;padding:6px}
+  .ticker-track span{font-size:14px}
+  .ticker-close{width:30px;height:30px;flex-basis:30px}
+  .dash-summary{gap:8px;padding:12px 10px}
+  .progress-details{gap:6px}
+  .progress-details p{font-size:.7rem}
+}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none!important}}
+</style>
 </head>
 <body>
 <header class="app-header"><div class="wrap">
@@ -215,7 +262,7 @@ p,small,.muted,.resource-tile small,.progress-details p{color:#43566b}
 <main>
 <section id="home" class="tab">
 <div class="dash-summary">
-<div class="progress-intro"><div class="progress-icon">▥</div><strong>Ma progression</strong><small>Connecte-toi pour retrouver tes résultats</small></div>
+<div class="progress-intro"><div class="progress-icon" aria-hidden="true">📊</div><strong>Ma progression</strong><small>Connecte-toi pour retrouver tes résultats</small></div>
 <div class="progress-ring" aria-label="Progression disponible après connexion"><span>—</span></div>
 <div class="progress-details"><p>✅ Quiz réalisés : <strong id="homeQuizCount">Connecte-toi pour consulter</strong></p><p>📘 <strong>2</strong> matières</p><p>🎯 Objectif BAC : <em>2027</em></p></div>
 </div>
