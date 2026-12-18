@@ -156,14 +156,38 @@ main{padding:15px 14px 30px}
 @media(min-width:760px){body{padding-bottom:0}.app-header{padding:28px 24px}.brand-row{margin:24px 0}.resource-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.resource-tile{min-height:190px}.bottom-nav{position:static;max-width:980px;margin:20px auto 0;border-radius:18px;grid-template-columns:repeat(6,1fr)}}
 @media(prefers-reduced-motion:reduce){.resource-tile{transition:none}}
 </style>
+
+<style id="bac-hg-readability-mic-v1">
+/* Lisibilité renforcée et micro redessiné */
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+p,small,.muted,.resource-tile small,.progress-details p{color:#43566b}
+.resource-tile strong,.section-heading,.dash-summary strong{letter-spacing:-.012em}
+.header-search{min-height:62px;gap:12px}
+.header-search input{font-size:1.08rem!important;font-weight:500;color:#102a45!important;letter-spacing:.005em}
+.header-search input::placeholder{color:#657386;opacity:1}
+.header-search>span:first-child{font-size:1.9rem;font-weight:700}
+.search-mic{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#123e65,#071f3d);color:#fff!important;box-shadow:0 4px 12px #071f3d35;position:relative}
+.search-mic:before{content:"";position:absolute;inset:-4px;border:2px solid #edb83f;border-radius:17px;opacity:.75;animation:micHalo 2.4s ease-out infinite}
+.search-mic svg{width:25px;height:25px;display:block;filter:drop-shadow(0 1px 1px #0004);animation:micFloat 2.8s ease-in-out infinite}
+@keyframes micHalo{0%{transform:scale(.88);opacity:.75}75%,100%{transform:scale(1.22);opacity:0}}
+@keyframes micFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+.ticker-track{font-weight:650;letter-spacing:.005em}
+.ticker-label{font-size:.76rem;padding:7px 10px}
+.info-strip strong{font-size:1rem}
+.info-strip p{color:#43566b;font-size:.92rem;line-height:1.45}
+.bottom-nav button,.bottom-nav a{font-weight:700;letter-spacing:.005em}
+@media(max-width:390px){.header-search{min-height:58px;padding:0 11px}.header-search input{font-size:1rem!important}.search-mic{width:39px;height:39px;flex-basis:39px}}
+@media(prefers-reduced-motion:reduce){.search-mic:before,.search-mic svg{animation:none!important}}
+</style>
+
 </head>
 <body>
 <header class="app-header"><div class="wrap">
 <div class="schoolline"><span>🎓 Lycée de Niakhène</span><span class="country">Sénégal 🇸🇳</span></div>
 <div class="brand-row"><div class="brand-art" aria-hidden="true">🌍<span>📚</span></div><div class="brand-copy"><div class="brand"><span>BAC HG</span> RÉUSSITE</div><p class="sub">Histoire-Géographie</p><p class="tagline">Apprendre <b>·</b> S’entraîner <b>·</b> Réussir le BAC</p></div></div>
 <span class="year">Une initiative pédagogique de M. KA · Lycée de Niakhène · 2026–2027</span>
-<aside id="announcementTicker" class="announcement-ticker" role="region" aria-label="Annonces du lycée"><span class="ticker-label">📢 ANNONCES</span><div class="ticker-window"><div id="tickerTrack" class="ticker-track"><span>Bienvenue sur BAC HG Réussite. Consulte régulièrement cet espace pour les informations du professeur.</span></div></div><button id="tickerClose" class="ticker-close" type="button" aria-label="Masquer les annonces">×</button></aside>
-<label class="searchbox header-search"><span aria-hidden="true">⌕</span><input id="resourceSearch" type="search" placeholder="Rechercher un cours, un sujet, un thème…" aria-label="Rechercher une ressource"><span aria-hidden="true">🎙</span></label>
+<aside id="announcementTicker" class="announcement-ticker" role="region" aria-label="Annonces du lycée"><span class="ticker-label">📢 ANNONCES</span><div class="ticker-window"><div id="tickerTrack" class="ticker-track"><span>Bienvenue sur BAC HG Réussite. Consulte régulièrement cet espace pour les infos du professeur.</span></div></div><button id="tickerClose" class="ticker-close" type="button" aria-label="Masquer les annonces">×</button></aside>
+<label class="searchbox header-search"><span aria-hidden="true">⌕</span><input id="resourceSearch" type="search" placeholder="Rechercher un cours, un sujet, un thème…" aria-label="Rechercher une ressource"><span class="search-mic" aria-hidden="true"><svg viewBox="0 0 24 24" role="img"><rect x="9" y="2.5" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5M8.5 21.5h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></label>
 <nav class="legacy-nav" aria-label="Navigation interne">
 <button class="active" data-tab="home">Accueil</button><button data-tab="quiz">Faire un quiz</button><button data-tab="student">Espace élève</button><button data-tab="admin">Espace professeur</button><a class="navlink" href="ressources.html">Cours, leçons et frises</a><a class="navlink" href="supports.html">Supports HG Terminales 2027</a><a class="navlink" href="compositions.html">Compositions du 1er semestre</a><a class="navlink" href="compositions-second-semestre.html">Compositions du 2e semestre</a><a class="navlink" href="epreuves-bac.html">Compilation des Épreuves du BAC HG</a><a class="navlink" href="exercices.html">Exercices par inspection</a><a class="navlink" href="annales-bac.html">Annales académiques et BAC blancs</a><a class="navlink" href="methodologie.html">Méthodologie en HG</a><button data-tab="print">Imprimer</button>
 </nav></div></header>
@@ -207,7 +231,7 @@ main{padding:15px 14px 30px}
 <a class="resource-tile tile-gold" href="methodologie.html" data-search="méthodologie dissertation commentaire historique histoire géographie"><span class="tile-icon">🎓</span><strong>Méthodologie<br>en HG</strong></a>
 </div>
 <p id="noResource" class="notice hidden">Aucune ressource ne correspond à cette recherche.</p>
-<a class="info-strip" href="infos-utiles.html" aria-label="Ouvrir la rubrique Infos utiles"><span class="info-symbol">📣</span><div><strong>Infos utiles</strong><p>BAC 2027 : programme, conseils et sujets d’entraînement. Appuie ici pour consulter les informations utiles.</p></div><span class="info-arrow">›</span></a>
+<a class="info-strip" href="infos-utiles.html" aria-label="Ouvrir la rubrique Infos utiles"><span class="info-symbol">📣</span><div><strong>Infos utiles</strong><p>BAC 2027 : programme, conseils et sujets d’entraînement. Appuie ici pour consulter les infos utiles.</p></div><span class="info-arrow">›</span></a>
 <div class="quick-links"><a href="ressources.html">Cours, leçons et frises</a><a href="compositions.html">Compositions du 1er semestre</a><a href="compositions-second-semestre.html">Compositions du 2e semestre</a><a href="epreuves-bac.html">Épreuves du BAC</a></div>
 </section>
 <section id="quiz" class="tab hidden">
