@@ -354,6 +354,84 @@ function R(k){
   if(!k)window.scrollTo(0,0);if(S.pv&&S.pv.p){const e=document.getElementById("pg"+S.pv.p);if(e)e.scrollIntoView();S.pv.p=0}
 }
 function ask(z){z.o=shuf(z.Q[z.i].slice(1,5));z.ans=null}
+
+// Lecture vocale des cours (synthèse vocale du navigateur)
+let voiceChunks=[],voiceIndex=0,voiceRate=1,voiceActive=false;
+function voiceStatus(message){
+  const el=document.querySelector(".voice-status");
+  if(el)el.textContent=message;
+}
+function voiceStop(){
+  if("speechSynthesis" in window)window.speechSynthesis.cancel();
+  voiceChunks=[];voiceIndex=0;voiceActive=false;
+}
+function voiceNext(){
+  if(!voiceActive||voiceIndex>=voiceChunks.length){
+    voiceActive=false;voiceStatus("Lecture terminée.");return;
+  }
+  const u=new SpeechSynthesisUtterance(voiceChunks[voiceIndex++]);
+  u.lang="fr-FR";u.rate=voiceRate;
+  if("speechSynthesis" in window){
+    const voices=window.speechSynthesis.getVoices();
+    const french=voices.find(v=>(v.lang||"").toLowerCase().startsWith("fr"));
+    if(french)u.voice=french;
+  }
+  u.onend=()=>{if(voiceActive)voiceNext()};
+  u.onerror=(event)=>{
+    voiceActive=false;
+    voiceStatus(event.error==="canceled"?"Lecture arrêtée.":"La lecture vocale a rencontré une erreur. Vérifie que la synthèse vocale est activée sur ton appareil.");
+  };
+  window.speechSynthesis.speak(u);
+}
+function voicePlay(){
+  if(!("speechSynthesis" in window)){
+    voiceStatus("La lecture vocale n’est pas prise en charge par ce navigateur. Essaie avec Google Chrome.");
+    return;
+  }
+  const content=document.getElementById("lesson-speech-content");
+  if(!content){voiceStatus("Le texte du cours est introuvable.");return}
+  if(window.speechSynthesis.paused){
+    window.speechSynthesis.resume();voiceActive=true;voiceStatus("Lecture en cours…");return;
+  }
+  voiceStop();
+  const raw=content.innerText.replace(/\\s+/g," ").trim();
+  if(!raw){voiceStatus("Aucun texte à lire dans cette leçon.");return}
+  const sentences=raw.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[raw];
+  voiceChunks=[];
+  let part="";
+  sentences.forEach(sentence=>{
+    const t=sentence.trim();if(!t)return;
+    if((part+" "+t).trim().length>220&&part){voiceChunks.push(part.trim());part=t}
+    else part+=(part?" ":"")+t;
+  });
+  if(part.trim())voiceChunks.push(part.trim());
+  const rate=document.querySelector('[data-voice="rate"]');
+  voiceRate=rate?Number(rate.value)||1:1;
+  voiceIndex=0;voiceActive=true;voiceStatus("Lecture en cours…");
+  window.speechSynthesis.cancel();
+  voiceNext();
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-voice]");
+  if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  const action=b.dataset.voice;
+  if(action==="play")voicePlay();
+  else if(action==="pause"){
+    if("speechSynthesis" in window&&window.speechSynthesis.speaking){
+      window.speechSynthesis.pause();voiceStatus("Lecture en pause.");
+    }else voiceStatus("Aucune lecture en cours.");
+  }else if(action==="stop"){
+    voiceStop();voiceStatus("Lecture arrêtée.");
+  }
+},true);
+document.addEventListener("change",e=>{
+  if(e.target.matches('[data-voice="rate"]')){
+    voiceRate=Number(e.target.value)||1;
+    voiceStatus("Vitesse modifiée. Elle sera appliquée à la prochaine lecture.");
+  }
+});
+
 document.addEventListener("click",e=>{
   const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,v=b.dataset.v,z=S.qz;
   if(a==="tab"){S.tab=v;S.les=null;S.pv=null}
