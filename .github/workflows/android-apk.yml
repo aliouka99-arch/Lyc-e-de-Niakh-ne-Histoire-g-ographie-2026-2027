@@ -41,6 +41,7 @@ jobs:
             mkdir -p "android/app/src/main/res/mipmap-$density"
             convert www/icon.svg -background none -resize ${size}x${size} "android/app/src/main/res/mipmap-$density/ic_launcher.png"
             cp "android/app/src/main/res/mipmap-$density/ic_launcher.png" "android/app/src/main/res/mipmap-$density/ic_launcher_round.png"
+            cp "android/app/src/main/res/mipmap-$density/ic_launcher.png" "android/app/src/main/res/mipmap-$density/ic_launcher_foreground.png"
           done
       - name: Configurer Java
         uses: actions/setup-java@v4
