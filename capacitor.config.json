@@ -1,8 +1,6 @@
 {
   "appId": "sn.lycee.niakhene.quizbac",
-  "appName": "Quiz BAC HG Niakhène",
+  "appName": "Prépa BAC HG",
   "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  }
+  "server": {"androidScheme": "https"}
 }
