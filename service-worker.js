@@ -1,4 +1,4 @@
-const CACHE_NAME = "niakhene-hg-v2-v70";
+const CACHE_NAME = "niakhene-hg-v2-v71";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -69,7 +69,6 @@ self.addEventListener("fetch", event => {
     return;
   }
 
-  // En ligne, récupérer les fichiers récents ; hors ligne, utiliser le cache.
   event.respondWith(
     fetch(request).then(response => {
       if (response && response.ok) {
