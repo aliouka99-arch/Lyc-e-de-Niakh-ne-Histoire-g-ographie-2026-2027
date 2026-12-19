@@ -16,7 +16,7 @@ canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 2px 12px #0002}
 <header><div class="top"><a href="javascript:history.back()">← Retour</a><div id="title">Document PDF</div><a id="download" href="#" download>Télécharger</a></div>
 <div class="controls"><button id="prev">‹ Précédente</button><span id="pageInfo">Page — / —</span><button id="next">Suivante ›</button><button id="minus">−</button><button id="plus">+</button></div></header>
 <div id="status">Chargement du document…</div><div class="page"><canvas id="pdf"></canvas></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="vendor/pdfjs/pdf.min.js"></script>
 <script>
 (function(){
  const params=new URLSearchParams(location.search), file=params.get("file");
@@ -26,7 +26,7 @@ canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 2px 12px #0002}
  const dl=document.getElementById("download");dl.href=file||"#";dl.download=(file||"document.pdf").split("/").pop().split("?")[0];
  if(!file){status.textContent="Aucun fichier PDF n’a été indiqué.";return;}
  if(!window.pdfjsLib){status.textContent="Le lecteur PDF n’a pas pu être chargé. Vérifiez la connexion Internet puis réessayez.";return;}
- pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+ pdfjsLib.GlobalWorkerOptions.workerSrc="vendor/pdfjs/pdf.worker.min.js";
  let doc=null,page=1,scale=1,task=null;
  async function render(){if(!doc)return;try{if(task)task.cancel();const p=await doc.getPage(page),v=p.getViewport({scale:scale*(window.devicePixelRatio||1)});canvas.width=v.width;canvas.height=v.height;canvas.style.width=(v.width/(window.devicePixelRatio||1))+"px";canvas.style.height=(v.height/(window.devicePixelRatio||1))+"px";task=p.render({canvasContext:ctx,viewport:v});await task.promise;document.getElementById("pageInfo").textContent="Page "+page+" / "+doc.numPages;document.getElementById("prev").disabled=page<=1;document.getElementById("next").disabled=page>=doc.numPages;status.textContent="";}catch(e){if(e.name!=="RenderingCancelledException")status.textContent="Erreur pendant l’affichage de cette page.";}}
  pdfjsLib.getDocument({url:file}).promise.then(d=>{doc=d;render();}).catch(e=>{console.error(e);status.textContent="Impossible de lire ce PDF. Vérifiez que le fichier existe et réessayez.";});
