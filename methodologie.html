@@ -116,7 +116,7 @@ main .panel:hover,main .card:hover,main .c:hover,main .doc:hover{transform:trans
 </section>
 </main>
 <footer>BAC HG RÉUSSITE · Lycée de Niakhène · M. KA</footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="vendor/pdfjs/pdf.min.js"></script>
 <script>
 const docs=[
 {title:"Contexte historique, intérêt historique et portée historique",url:"Contexte_interet_portee_historique_corrige.pdf"},
@@ -125,7 +125,7 @@ const docs=[
 ];
 let pdfDoc=null,pageNum=1,scale=1,renderTask=null;
 const el=id=>document.getElementById(id);
-if(window.pdfjsLib){pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";}
+if(window.pdfjsLib){pdfjsLib.GlobalWorkerOptions.workerSrc="vendor/pdfjs/pdf.worker.min.js";}
 async function openPdf(index){
  el("viewer").classList.add("active");el("viewerTitle").textContent=docs[index].title;el("status").textContent="Chargement du document…";el("pdfCanvas").width=0;el("pdfCanvas").height=0;el("pageInfo").textContent="Page — / —";
  el("prev").disabled=true;el("next").disabled=true;pdfDoc=null;pageNum=1;scale=1;
