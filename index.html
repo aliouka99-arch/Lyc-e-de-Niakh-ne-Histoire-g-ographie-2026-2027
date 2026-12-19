@@ -240,6 +240,43 @@ p,small,.muted,.resource-tile small,.progress-details p{color:#43566b}
 .app-header .year{background:rgba(2,20,38,.78)!important;border:2px solid #48e9df!important;color:#ffe45c!important;font-weight:850!important;text-shadow:0 2px 4px #001b2b!important;box-shadow:0 3px 12px rgba(0,0,0,.35)!important}
 </style>
 
+
+<style id="bac-hg-announcement-glow-v1">
+/* Badge Annonces : pulsation lumineuse et reflet animé */
+.urgent-info-badge{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  border-radius:15px;
+  animation:urgentBadgeGlow 1.25s ease-in-out infinite;
+  transform-origin:center;
+}
+.urgent-info-badge::after{
+  content:"";
+  position:absolute;
+  z-index:2;
+  inset:3px;
+  border-radius:12px;
+  pointer-events:none;
+  background:linear-gradient(112deg,transparent 28%,rgba(255,255,255,.08) 40%,rgba(255,255,255,.82) 49%,rgba(255,255,255,.12) 57%,transparent 70%);
+  transform:translateX(-145%);
+  animation:urgentBadgeShine 2.8s ease-in-out infinite;
+  mix-blend-mode:screen;
+}
+@keyframes urgentBadgeGlow{
+  0%,100%{filter:brightness(.96) drop-shadow(0 0 3px #ffb900) drop-shadow(0 0 5px #ff7b00);transform:scale(1)}
+  50%{filter:brightness(1.28) drop-shadow(0 0 8px #ffe45c) drop-shadow(0 0 15px #ff9d00);transform:scale(1.035)}
+}
+@keyframes urgentBadgeShine{
+  0%,18%{transform:translateX(-145%);opacity:0}
+  28%{opacity:1}
+  62%,100%{transform:translateX(145%);opacity:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .urgent-info-badge,.urgent-info-badge::after{animation:none!important}
+}
+</style>
+
 </head>
 <body>
 <header class="app-header"><div class="wrap">
