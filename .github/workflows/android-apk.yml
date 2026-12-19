@@ -2,17 +2,6 @@ name: Construire l'APK Android
 on:
   push:
     branches: [main]
-    paths:
-      - 'index.html'
-      - 'ressources.html'
-      - 'portraits/**'
-      - 'questions.js'
-      - 'manifest.webmanifest'
-      - 'icon.svg'
-      - 'service-worker.js'
-      - 'package.json'
-      - 'capacitor.config.json'
-      - '.github/workflows/android-apk.yml'
   workflow_dispatch:
 
 permissions:
@@ -33,12 +22,17 @@ jobs:
       - name: Installer les dépendances
         run: npm install
 
-      - name: Préparer les fichiers web
+      - name: Préparer tous les fichiers de l'application
         run: |
           mkdir -p www
-          cp index.html ressources.html questions.js manifest.webmanifest icon.svg service-worker.js www/
-          mkdir -p www/portraits
-          cp -R portraits/. www/portraits/
+          rsync -av ./ www/ \
+            --exclude='/.git/' \
+            --exclude='/.github/' \
+            --exclude='/node_modules/' \
+            --exclude='/android/' \
+            --exclude='/www/' \
+            --exclude='/*.zip' \
+            --exclude='/package-lock.json'
 
       - name: Générer le projet Android
         run: npx cap add android
@@ -60,10 +54,10 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: android-latest
-          name: APK Android – Quiz BAC HG Niakhène
+          name: APK Android – BAC HG RÉUSSITE
           body: |
-            Version Android installable de Quiz BAC Histoire-Géographie / Lycée de Niakhène / 2026-2027.
-            APK de test signé en mode debug. Pour installation directe sur Android.
+            Version Android installable de BAC HG RÉUSSITE – Lycée de Niakhène – 2026-2027.
+            APK de test signé en mode debug.
           files: android/app/build/outputs/apk/debug/app-debug.apk
           make_latest: false
           overwrite_files: true
