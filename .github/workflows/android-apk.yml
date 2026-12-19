@@ -33,6 +33,9 @@ jobs:
             --exclude='/www/' \
             --exclude='/*.zip' \
             --exclude='/package-lock.json'
+          mkdir -p www/vendor/pdfjs
+          cp node_modules/pdfjs-dist/build/pdf.min.js www/vendor/pdfjs/
+          cp node_modules/pdfjs-dist/build/pdf.worker.min.js www/vendor/pdfjs/
 
       - name: Générer le projet Android
         run: npx cap add android
