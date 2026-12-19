@@ -95,9 +95,14 @@ main .panel:hover,main .card:hover,main .c:hover,main .doc:hover{transform:trans
 <div class="actions"><button class="btn consult" onclick="openPdf(1)">Consulter dans l’application</button><a class="btn download" href="https://github.com/aliouka99-arch/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/raw/refs/heads/main/Fascicule_methodologie_dissertation_HG_BAC_UEMOA_2026_2027%281%29.pdf" download>Télécharger</a></div>
 </article>
 <article class="doc">
-<div class="num">03</div><h2>Formules et calculs statistiques en géographie</h2>
-<p>Fiche complète : démographie, migrations, évolution, indicateurs économiques et conversions pour construire les graphiques, avec formules et exemples corrigés.</p>
-<div class="actions"><a class="btn consult" href="formules-geographie.html">Consulter les formules</a><a class="btn download" href="javascript:window.print()">Imprimer la fiche</a></div>
+<div class="num">03</div><h2>Formules de calcul en géographie</h2>
+<p>Fiche de formules et méthodes de calcul pour traiter les exercices de géographie.</p>
+<div class="actions"><button class="btn consult" onclick="openPdf(3)">Consulter dans l’application</button><a class="btn download" href="https://raw.githubusercontent.com/aliouka99-arch/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/main/Formules%20calculs%20HGC-1.pdf" target="_blank" rel="noopener">Ouvrir / télécharger</a></div>
+</article>
+<article class="doc">
+<div class="num">04</div><h2>Formules statistiques en géographie</h2>
+<p>Fiche de référence pour les calculs statistiques et l’exploitation des données géographiques.</p>
+<div class="actions"><button class="btn consult" onclick="openPdf(4)">Consulter dans l’application</button><a class="btn download" href="https://raw.githubusercontent.com/aliouka99-arch/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/main/FORMULES%20%20STATISTIQUES%20S.pdf" target="_blank" rel="noopener">Ouvrir / télécharger</a></div>
 </article>
 <article class="doc">
 <div class="num">04</div><h2>Méthodologie du commentaire historique – M. KA</h2>
@@ -122,6 +127,9 @@ const docs=[
 {title:"Contexte historique, intérêt historique et portée historique",url:"https://raw.githubusercontent.com/aliouka99-arch/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/main/Contexte_interet_portee_historique_corrige.pdf"},
 {title:"Fascicule de méthodologie de la dissertation – BAC UEMOA 2026-2027",url:"https://raw.githubusercontent.com/aliouka99-arch/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/main/Fascicule_methodologie_dissertation_HG_BAC_UEMOA_2026_2027%281%29.pdf"},
 {title:"Méthodologie du commentaire historique – M. KA",url:"https://raw.githubusercontent.com/aliouka99-arch/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/main/Methodologie_commentaire_historique_M_KA%20%281%29.pdf"}
+,
+{title:"Formules de calcul en géographie",url:"https://raw.githubusercontent.com/aliouka99-arch/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/main/Formules%20calculs%20HGC-1.pdf"},
+{title:"Formules statistiques en géographie",url:"https://raw.githubusercontent.com/aliouka99-arch/Lyc-e-de-Niakh-ne-Histoire-g-ographie-2026-2027/main/FORMULES%20%20STATISTIQUES%20S.pdf"}
 ];
 let pdfDoc=null,pageNum=1,scale=1,renderTask=null;
 const el=id=>document.getElementById(id);
