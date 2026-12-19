@@ -619,4 +619,55 @@ html body #announcementTicker.announcement-ticker .ticker-track span{
 }
 </style>
 
+
+<style id="bac-hg-announcement-micro-v1">
+/* Format micro du bandeau sur téléphone */
+html body #announcementTicker.announcement-ticker{
+  box-sizing:border-box!important;
+  height:38px!important;
+  min-height:38px!important;
+  max-height:38px!important;
+  padding:2px 5px!important;
+  margin:5px auto 6px!important;
+  gap:5px!important;
+  overflow:hidden!important;
+}
+html body #announcementTicker.announcement-ticker .urgent-info-badge{
+  box-sizing:border-box!important;
+  width:48px!important;
+  min-width:48px!important;
+  max-width:48px!important;
+  height:30px!important;
+  min-height:30px!important;
+  max-height:30px!important;
+  flex:0 0 48px!important;
+}
+html body #announcementTicker.announcement-ticker .urgent-info-badge svg{
+  width:100%!important;height:100%!important;
+}
+html body #announcementTicker.announcement-ticker .ticker-track span{
+  font-size:10px!important;line-height:1!important;
+}
+html body #announcementTicker.announcement-ticker .ticker-close{
+  width:20px!important;height:20px!important;
+  min-width:20px!important;flex:0 0 20px!important;
+  font-size:.85rem!important;
+}
+@media(max-width:390px){
+  html body #announcementTicker.announcement-ticker{
+    height:34px!important;min-height:34px!important;max-height:34px!important;
+    padding:1px 4px!important;gap:4px!important;
+  }
+  html body #announcementTicker.announcement-ticker .urgent-info-badge{
+    width:42px!important;min-width:42px!important;max-width:42px!important;
+    height:26px!important;min-height:26px!important;max-height:26px!important;
+    flex-basis:42px!important;
+  }
+  html body #announcementTicker.announcement-ticker .ticker-track span{font-size:9px!important}
+  html body #announcementTicker.announcement-ticker .ticker-close{
+    width:18px!important;height:18px!important;min-width:18px!important;flex-basis:18px!important;
+  }
+}
+</style>
+
 </body></html>
