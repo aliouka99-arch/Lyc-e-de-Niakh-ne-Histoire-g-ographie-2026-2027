@@ -179,7 +179,7 @@ function r(){
   const docx=DOCXS[e[1]+"|"+e[2]];
   const docxUrl=docx?'https://'+location.host+location.pathname.replace(/[^/]*$/,'')+docx:'';
   const docxViewer=docx?'https://docs.google.com/gview?embedded=1&url='+encodeURIComponent(docxUrl):'';
-  const action=pdf?'<a class="pd" href="'+pdf+'" target="_blank" rel="noopener">Ouvrir le PDF</a><a class="pd" href="'+pdf+'" download>Télécharger le PDF</a>':docx?'<a class="pd" href="'+docxViewer+'" target="_blank" rel="noopener">Ouvrir le document</a><a class="pd" href="'+docx+'" download>Télécharger le document</a>':'<span class="m">Fichier non disponible</span>';
+  const action=pdf?'<a class="pd" href="pdf-viewer.html?file='+encodeURIComponent(pdf)+'">Ouvrir le PDF</a><a class="pd" href="'+pdf+'" download>Télécharger le PDF</a>':docx?'<a class="pd" href="'+docxViewer+'" target="_blank" rel="noopener">Ouvrir le document</a><a class="pd" href="'+docx+'" download>Télécharger le document</a>':'<span class="m">Fichier non disponible</span>';
   return '<div class="c"><div class="m">'+e[0]+" · "+e[1]+" · "+e[2]+'</div><b>'+(e[3]=="H"?"Histoire":"Géographie")+" – "+(e[4]=="D"?"Dissertation":"Commentaire")+'</b><span>'+e[5]+'</span><div>'+action+'</div></div>';
  }).join("");
 }
