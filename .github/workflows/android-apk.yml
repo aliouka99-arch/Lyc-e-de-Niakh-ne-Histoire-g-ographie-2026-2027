@@ -13,53 +13,50 @@ jobs:
     steps:
       - name: Récupérer le projet
         uses: actions/checkout@v4
-
       - name: Installer Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
-
       - name: Installer les dépendances
         run: npm install
-
       - name: Préparer tous les fichiers de l'application
         run: |
           mkdir -p www
-          rsync -av ./ www/ \
-            --exclude='/.git/' \
-            --exclude='/.github/' \
-            --exclude='/node_modules/' \
-            --exclude='/android/' \
-            --exclude='/www/' \
-            --exclude='/*.zip' \
-            --exclude='/package-lock.json'
+          rsync -av ./ www/ --exclude='/.git/' --exclude='/.github/' --exclude='/node_modules/' --exclude='/android/' --exclude='/www/' --exclude='/*.zip' --exclude='/package-lock.json'
           mkdir -p www/vendor/pdfjs
           cp node_modules/pdfjs-dist/build/pdf.min.js www/vendor/pdfjs/
           cp node_modules/pdfjs-dist/build/pdf.worker.min.js www/vendor/pdfjs/
-
       - name: Générer le projet Android
         run: npx cap add android
-
       - name: Synchroniser Capacitor
         run: npx cap sync android
-
+      - name: Générer les icônes Android
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick
+          for spec in "mdpi 48" "hdpi 72" "xhdpi 96" "xxhdpi 144" "xxxhdpi 192"; do
+            set -- $spec
+            density=$1
+            size=$2
+            mkdir -p "android/app/src/main/res/mipmap-$density"
+            convert www/icon.svg -background none -resize ${size}x${size} "android/app/src/main/res/mipmap-$density/ic_launcher.png"
+            cp "android/app/src/main/res/mipmap-$density/ic_launcher.png" "android/app/src/main/res/mipmap-$density/ic_launcher_round.png"
+          done
       - name: Configurer Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
-
       - name: Construire l'APK installable
         working-directory: android
         run: ./gradlew assembleDebug
-
       - name: Publier l'APK dans les téléchargements GitHub
         uses: softprops/action-gh-release@v2
         with:
           tag_name: android-latest
-          name: APK Android – BAC HG RÉUSSITE
+          name: Prépa BAC HG — APK Android
           body: |
-            Version Android installable de BAC HG RÉUSSITE – Lycée de Niakhène – 2026-2027.
+            Prépa BAC HG — Histoire-Géographie, Lycée de Niakhène, 2026-2027.
             APK de test signé en mode debug.
           files: android/app/build/outputs/apk/debug/app-debug.apk
           make_latest: false
