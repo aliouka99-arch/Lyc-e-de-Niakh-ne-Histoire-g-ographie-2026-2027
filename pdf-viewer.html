@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lecture du PDF – BAC HG RÉUSSITE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef2f6;color:#172033;font-family:Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#12345a;color:#fff;padding:12px;box-shadow:0 2px 8px #0002}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.top a,.top button{border:0;border-radius:8px;padding:9px 12px;background:#fff;color:#12345a;text-decoration:none;font-weight:700}
+#title{font-size:15px;font-weight:700;flex:1;min-width:140px}.controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.controls button{border:0;border-radius:7px;padding:8px 11px;background:#e8b33b;color:#172033;font-weight:700}
+#status{padding:18px;text-align:center;color:#34445b}.page{display:flex;justify-content:center;padding:12px}
+canvas{max-width:100%;height:auto;background:#fff;box-shadow:0 2px 12px #0002}
+</style>
+</head><body>
+<header><div class="top"><a href="javascript:history.back()">← Retour</a><div id="title">Document PDF</div><a id="download" href="#" download>Télécharger</a></div>
+<div class="controls"><button id="prev">‹ Précédente</button><span id="pageInfo">Page — / —</span><button id="next">Suivante ›</button><button id="minus">−</button><button id="plus">+</button></div></header>
+<div id="status">Chargement du document…</div><div class="page"><canvas id="pdf"></canvas></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+(function(){
+ const params=new URLSearchParams(location.search), file=params.get("file");
+ const status=document.getElementById("status"), canvas=document.getElementById("pdf"),ctx=canvas.getContext("2d");
+ const title=params.get("title")||((file||"Document PDF").split("/").pop());
+ document.getElementById("title").textContent=title;
+ const dl=document.getElementById("download");dl.href=file||"#";dl.download=(file||"document.pdf").split("/").pop().split("?")[0];
+ if(!file){status.textContent="Aucun fichier PDF n’a été indiqué.";return;}
+ if(!window.pdfjsLib){status.textContent="Le lecteur PDF n’a pas pu être chargé. Vérifiez la connexion Internet puis réessayez.";return;}
+ pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+ let doc=null,page=1,scale=1,task=null;
+ async function render(){if(!doc)return;try{if(task)task.cancel();const p=await doc.getPage(page),v=p.getViewport({scale:scale*(window.devicePixelRatio||1)});canvas.width=v.width;canvas.height=v.height;canvas.style.width=(v.width/(window.devicePixelRatio||1))+"px";canvas.style.height=(v.height/(window.devicePixelRatio||1))+"px";task=p.render({canvasContext:ctx,viewport:v});await task.promise;document.getElementById("pageInfo").textContent="Page "+page+" / "+doc.numPages;document.getElementById("prev").disabled=page<=1;document.getElementById("next").disabled=page>=doc.numPages;status.textContent="";}catch(e){if(e.name!=="RenderingCancelledException")status.textContent="Erreur pendant l’affichage de cette page.";}}
+ pdfjsLib.getDocument({url:file}).promise.then(d=>{doc=d;render();}).catch(e=>{console.error(e);status.textContent="Impossible de lire ce PDF. Vérifiez que le fichier existe et réessayez.";});
+ document.getElementById("prev").onclick=()=>{if(doc&&page>1){page--;render();}};
+ document.getElementById("next").onclick=()=>{if(doc&&page<doc.numPages){page++;render();}};
+ document.getElementById("plus").onclick=()=>{scale=Math.min(2.5,scale+.2);render();};
+ document.getElementById("minus").onclick=()=>{scale=Math.max(.6,scale-.2);render();};
+})();
+</script></body></html>
