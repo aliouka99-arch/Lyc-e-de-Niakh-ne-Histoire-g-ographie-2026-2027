@@ -722,21 +722,35 @@ html body #announcementTicker.announcement-ticker .ticker-track span{
 </style>
 
 
-<style id="announcement-word-cycle-v2">
-/* Animation explicite du texte, sans modifier la taille du bandeau */
+<style id="announcement-word-cycle-v3">
+/* Mise en évidence nette et successive des trois bandes, sans changer les dimensions. */
+#announcementTicker .urgent-info-badge svg rect:nth-of-type(2),
+#announcementTicker .urgent-info-badge svg rect:nth-of-type(3),
+#announcementTicker .urgent-info-badge svg rect:nth-of-type(4),
 #announcementTicker .urgent-info-badge svg text{
-  transform-box:fill-box!important;
-  transform-origin:center!important;
-  animation:announcementTextCycle 3s ease-in-out infinite!important;
+  animation-duration:3s!important;
+  animation-timing-function:ease-in-out!important;
+  animation-iteration-count:infinite!important;
 }
-#announcementTicker .urgent-info-badge svg text:nth-of-type(1){animation-delay:0s!important}
-#announcementTicker .urgent-info-badge svg text:nth-of-type(2){animation-delay:-1s!important}
-#announcementTicker .urgent-info-badge svg text:nth-of-type(3){animation-delay:-2s!important}
-@keyframes announcementTextCycle{
-  0%,24%{opacity:1;filter:drop-shadow(0 0 5px #fff) drop-shadow(0 0 8px #ffe45c);transform:scale(1.13)}
-  34%,100%{opacity:.78;filter:none;transform:scale(1)}
+#announcementTicker .urgent-info-badge svg rect:nth-of-type(2),
+#announcementTicker .urgent-info-badge svg text:nth-of-type(1){
+  animation-name:announcementPanelFlash!important;
+  animation-delay:0s!important;
 }
-/* L'animation du badge reste active même si le téléphone réduit les animations globales. */
+#announcementTicker .urgent-info-badge svg rect:nth-of-type(3),
+#announcementTicker .urgent-info-badge svg text:nth-of-type(2){
+  animation-name:announcementPanelFlash!important;
+  animation-delay:1s!important;
+}
+#announcementTicker .urgent-info-badge svg rect:nth-of-type(4),
+#announcementTicker .urgent-info-badge svg text:nth-of-type(3){
+  animation-name:announcementPanelFlash!important;
+  animation-delay:2s!important;
+}
+@keyframes announcementPanelFlash{
+  0%,22%{opacity:1;filter:brightness(1.8) saturate(1.5) drop-shadow(0 0 7px #fff36b)}
+  30%,100%{opacity:1;filter:brightness(1) saturate(1) drop-shadow(0 0 0 transparent)}
+}
 </style>
 
 </body></html>
