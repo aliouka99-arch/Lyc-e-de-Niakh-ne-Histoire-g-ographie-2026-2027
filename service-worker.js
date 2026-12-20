@@ -1,4 +1,4 @@
-const CACHE_NAME = "niakhene-hg-v2-v82";
+const CACHE_NAME = "niakhene-hg-v2-v83";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -19,7 +19,7 @@ const APP_SHELL = [
   "./compositions.html",
   "./compositions-second-semestre.html",
   "./Compilation_second_semestre_pages_1_a_38.pdf",
-  "./ui.css",
+  "./ui.css?v=6",
   "./supports.html",
   "./ressources.html",
   "./personnages-historiques.js",
