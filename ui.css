@@ -25,5 +25,39 @@ main button.primary,main a.gold,.consult{position:relative;overflow:hidden}
 main button.primary:after,main a.gold:after,.consult:after{content:"";position:absolute;top:-40%;bottom:-40%;left:-55%;width:28%;background:#ffffff55;transform:skewX(-22deg);animation:hgButtonShine 5s ease-in-out infinite}
 @keyframes hgButtonShine{0%,55%{left:-55%}85%,100%{left:130%}}
 :focus-visible{outline:3px solid var(--hg-gold)!important;outline-offset:3px}
-@media(max-width:700px){header:after{width:145px;height:145px;right:-65px;top:-65px}nav a,nav button{min-height:42px}}
+@media(max-width:700px){header:after{width:145px;height:145px;right:-65px;top:-65px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Le badge garde exactement son encombrement : les trois mots s'illuminent à tour de rôle. */
+.urgent-info-badge svg text{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:announcementWordFocus 3.6s ease-in-out infinite;
+}
+.urgent-info-badge svg text:nth-of-type(1){animation-delay:0s}
+.urgent-info-badge svg text:nth-of-type(2){animation-delay:-1.2s}
+.urgent-info-badge svg text:nth-of-type(3){animation-delay:-2.4s}
+.urgent-info-badge svg rect:nth-of-type(2),
+.urgent-info-badge svg rect:nth-of-type(3),
+.urgent-info-badge svg rect:nth-of-type(4){
+  animation:announcementPanelFocus 3.6s ease-in-out infinite;
+  transform-box:fill-box;
+  transform-origin:center;
+}
+.urgent-info-badge svg rect:nth-of-type(2){animation-delay:0s}
+.urgent-info-badge svg rect:nth-of-type(3){animation-delay:-1.2s}
+.urgent-info-badge svg rect:nth-of-type(4){animation-delay:-2.4s}
+@keyframes announcementWordFocus{
+  0%,20%{opacity:1;filter:drop-shadow(0 0 4px #fff);transform:scale(1.08)}
+  27%,100%{opacity:.88;filter:none;transform:scale(1)}
+}
+@keyframes announcementPanelFocus{
+  0%,20%{filter:brightness(1.28) saturate(1.12)}
+  27%,100%{filter:brightness(1) saturate(1)}
+}
+@media(prefers-reduced-motion:reduce){
+  .urgent-info-badge svg text,
+  .urgent-info-badge svg rect:nth-of-type(2),
+  .urgent-info-badge svg rect:nth-of-type(3),
+  .urgent-info-badge svg rect:nth-of-type(4){animation:none!important}
+}
