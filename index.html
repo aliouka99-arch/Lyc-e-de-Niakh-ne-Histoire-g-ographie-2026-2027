@@ -740,9 +740,9 @@ html body #announcementTicker.announcement-ticker .ticker-track span{
   animation:announcementLabelCycle 3.6s steps(1,end) infinite;
 }
 @keyframes announcementLabelCycle{
-  0%,32%{content:"ANNONCES";color:#fff}
-  33%,65%{content:"URGENT";color:#fff36b}
-  66%,99.9%{content:"INFO";color:#fff}
+  0%,32%{content:"ANNONCES";color:#fff;background:#1769aa;text-shadow:0 1px 2px #062747}
+  33%,65%{content:"URGENT";color:#fff;background:#d62828;text-shadow:0 1px 2px #650909}
+  66%,99.9%{content:"INFO";color:#fff;background:#16834a;text-shadow:0 1px 2px #064326}
 }
 @media(prefers-reduced-motion:reduce){
   #announcementTicker .urgent-info-badge::before{animation:none!important;content:"ANNONCES"}
