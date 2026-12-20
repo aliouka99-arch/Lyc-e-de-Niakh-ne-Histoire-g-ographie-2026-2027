@@ -1,4 +1,4 @@
-const CACHE_NAME = "niakhene-hg-v2-v87-fascicule1";
+const CACHE_NAME = "niakhene-hg-v2-v88-neon-tiles";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -22,6 +22,7 @@ const APP_SHELL = [
   "./compositions-second-semestre.html",
   "./Compilation_second_semestre_pages_1_a_38.pdf",
   "./ui.css?v=6",
+  "./tile-effects.css?v=1",
   "./supports.html",
   "./ressources.html",
   "./personnages-historiques.js",
