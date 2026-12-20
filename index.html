@@ -725,9 +725,8 @@ html body #announcementTicker.announcement-ticker .ticker-track span{
 <style id="announcement-word-cycle-v4">
 /* Rotation réelle des libellés dans le badge existant, sans modifier sa boîte ni le bandeau. */
 #announcementTicker .urgent-info-badge{position:relative!important;isolation:isolate!important}
-#announcementTicker .urgent-info-badge svg rect:nth-of-type(2),
-#announcementTicker .urgent-info-badge svg rect:nth-of-type(3),
-#announcementTicker .urgent-info-badge svg rect:nth-of-type(4),
+/* Le fond SVG d'origine ne doit pas masquer les couleurs du libellé animé. */
+#announcementTicker .urgent-info-badge svg rect,
 #announcementTicker .urgent-info-badge svg text{opacity:0!important}
 #announcementTicker .urgent-info-badge::before{
   content:"ANNONCES";
