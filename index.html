@@ -722,34 +722,30 @@ html body #announcementTicker.announcement-ticker .ticker-track span{
 </style>
 
 
-<style id="announcement-word-cycle-v3">
-/* Mise en évidence nette et successive des trois bandes, sans changer les dimensions. */
+<style id="announcement-word-cycle-v4">
+/* Rotation réelle des libellés dans le badge existant, sans modifier sa boîte ni le bandeau. */
+#announcementTicker .urgent-info-badge{position:relative!important;isolation:isolate!important}
 #announcementTicker .urgent-info-badge svg rect:nth-of-type(2),
 #announcementTicker .urgent-info-badge svg rect:nth-of-type(3),
 #announcementTicker .urgent-info-badge svg rect:nth-of-type(4),
-#announcementTicker .urgent-info-badge svg text{
-  animation-duration:3s!important;
-  animation-timing-function:ease-in-out!important;
-  animation-iteration-count:infinite!important;
+#announcementTicker .urgent-info-badge svg text{opacity:0!important}
+#announcementTicker .urgent-info-badge::before{
+  content:"ANNONCES";
+  position:absolute;z-index:1;inset:0;
+  display:grid;place-items:center;
+  color:#fff;font-size:clamp(5px,1.65vw,10px);
+  line-height:1;font-weight:950;letter-spacing:.015em;
+  text-shadow:0 1px 2px #00152b;
+  pointer-events:none;
+  animation:announcementLabelCycle 3.6s steps(1,end) infinite;
 }
-#announcementTicker .urgent-info-badge svg rect:nth-of-type(2),
-#announcementTicker .urgent-info-badge svg text:nth-of-type(1){
-  animation-name:announcementPanelFlash!important;
-  animation-delay:0s!important;
+@keyframes announcementLabelCycle{
+  0%,32%{content:"ANNONCES";color:#fff}
+  33%,65%{content:"URGENT";color:#fff36b}
+  66%,99.9%{content:"INFO";color:#fff}
 }
-#announcementTicker .urgent-info-badge svg rect:nth-of-type(3),
-#announcementTicker .urgent-info-badge svg text:nth-of-type(2){
-  animation-name:announcementPanelFlash!important;
-  animation-delay:1s!important;
-}
-#announcementTicker .urgent-info-badge svg rect:nth-of-type(4),
-#announcementTicker .urgent-info-badge svg text:nth-of-type(3){
-  animation-name:announcementPanelFlash!important;
-  animation-delay:2s!important;
-}
-@keyframes announcementPanelFlash{
-  0%,22%{opacity:1;filter:brightness(1.8) saturate(1.5) drop-shadow(0 0 7px #fff36b)}
-  30%,100%{opacity:1;filter:brightness(1) saturate(1) drop-shadow(0 0 0 transparent)}
+@media(prefers-reduced-motion:reduce){
+  #announcementTicker .urgent-info-badge::before{animation:none!important;content:"ANNONCES"}
 }
 </style>
 
