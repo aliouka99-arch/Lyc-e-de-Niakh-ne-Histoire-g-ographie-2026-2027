@@ -61,3 +61,7 @@ main button.primary:after,main a.gold:after,.consult:after{content:"";position:a
   .urgent-info-badge svg rect:nth-of-type(3),
   .urgent-info-badge svg rect:nth-of-type(4){animation:none!important}
 }
+
+/* Masquer la rubrique Favoris sur l’accueil et dans la navigation basse, à la demande du professeur. */
+.resource-grid a.resource-tile[href="mes-favoris.html"],
+.bottom-nav a[href="mes-favoris.html"]{display:none!important}
