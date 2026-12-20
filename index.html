@@ -736,9 +736,7 @@ html body #announcementTicker.announcement-ticker .ticker-track span{
   0%,24%{opacity:1;filter:drop-shadow(0 0 5px #fff) drop-shadow(0 0 8px #ffe45c);transform:scale(1.13)}
   34%,100%{opacity:.78;filter:none;transform:scale(1)}
 }
-@media(prefers-reduced-motion:reduce){
-  #announcementTicker .urgent-info-badge svg text{animation:none!important;opacity:1!important;filter:none!important;transform:none!important}
-}
+/* L'animation du badge reste active même si le téléphone réduit les animations globales. */
 </style>
 
 </body></html>
