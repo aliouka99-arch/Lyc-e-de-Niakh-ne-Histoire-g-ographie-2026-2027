@@ -24,7 +24,7 @@ try{
 const saved=JSON.parse(sessionStorage.getItem("niakhene_admin")||"null");
 if(saved?.access_token&&saved?.refresh_token){
 const restored=await db.auth.setSession({access_token:saved.access_token,refresh_token:saved.refresh_token});
-if(!restored.error)session=restored.data.session;
+if(!restored.error){session=restored.data.session;if(session)sessionStorage.setItem("niakhene_admin",JSON.stringify(session));}
 }
 }catch(e){console.warn("Restauration de session professeur impossible :",e)}
 }
