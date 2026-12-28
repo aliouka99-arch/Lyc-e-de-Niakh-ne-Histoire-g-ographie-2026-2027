@@ -530,4 +530,15 @@ document.addEventListener("click",e=>{
   R();
 });
 R();
+const requestedQuiz=new URLSearchParams(window.location.search).get("quiz");
+if(requestedQuiz){
+  const selectedQuiz=M.find(item=>item.id===requestedQuiz);
+  if(selectedQuiz){
+    S.tab="qui";
+    S.les=null;
+    S.qz={m:selectedQuiz,Q:shuf(selectedQuiz.qs).slice(0,10),i:0,sc:0,miss:[]};
+    ask(S.qz);
+    R();
+  }
+}
 try{if("serviceWorker" in navigator&&location.protocol.indexOf("http")===0)window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}))}catch(e){}</script></body></html>
