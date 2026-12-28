@@ -1,4 +1,4 @@
-const CACHE_NAME = "niakhene-hg-v2-v91-admin-course-api";
+const CACHE_NAME = "niakhene-hg-v2-v92-video-validation";
 const APP_SHELL = [
   "./",
   "./index.html",
