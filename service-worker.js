@@ -1,4 +1,4 @@
-const CACHE_NAME = "niakhene-hg-v2-v95-playlist-support";
+const CACHE_NAME = "niakhene-hg-v2-v96-lesson7-fallback";
 const APP_SHELL = [
   "./",
   "./index.html",
